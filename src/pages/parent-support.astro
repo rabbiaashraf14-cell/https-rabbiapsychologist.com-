@@ -4,12 +4,16 @@ import Breadcrumbs from '../components/global/Breadcrumbs.astro';
 import PriceDisplay from '../components/global/PriceDisplay.astro';
 
 const breadcrumbs = [
-  { name: 'Services', href: '/services' },
-  { name: 'Online Parent Guidance Consultation', href: '/parent-support' }
+  { name: 'Services', href: '/services/' },
+  { name: 'Online Parent Guidance Consultation', href: '/parent-support/' }
 ];
 ---
 
-<BaseLayout title="Online Parent Guidance Consultation | Rabbia Psychologist" description="Online sessions for parents seeking expert guidance on child development and behaviour.">
+<BaseLayout
+  title="Pediatric Behavioral Consultation & Online Parent Guidance | Rabbia Psychologist"
+  description="Online child psychologist parent guidance and pediatric behavioral consultation for ADHD, autism, emotional regulation, and school IEP support—no GP referral required."
+  canonicalURL="https://www.rabbiapsychologist.com/parent-support/"
+>
   <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-4xl">
     <Breadcrumbs paths={breadcrumbs} />
 

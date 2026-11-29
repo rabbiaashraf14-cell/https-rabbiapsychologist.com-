@@ -2125,7 +2125,7 @@ export const tier1Cities: CityLocation[] = [
     "timeZone": "Asia/Riyadh",
     "currency": "SAR",
     "publicationBatch": "Batch 1",
-    "seoTitle": "Online Parent Guidance in Riyadh | Rabbia Psychologist",
+    "seoTitle": "Child Psychologist Online Guidance in Riyadh | Rabbia Psychologist",
     "metaDescription": "Specialized parent guidance and child development support for families in Riyadh, Saudi Arabia. Practical online telehealth strategies for ADHD, autism, behaviour, and school meetings.",
     "pageHeading": "Online Parent Guidance for Families in Riyadh",
     "introductorySummary": "Families in Riyadh, Saudi Arabia, can access structured online parent guidance designed to address attention difficulties, emotional dysregulation, autism spectrum profiles, and school collaboration. Delivered via secure telehealth, our consultations equip parents with evidence-based behavioral routines and report review support from the comfort of home. Services are strictly educational and parent-directed; we do not provide in-person clinical evaluations or formal cross-border diagnoses.",

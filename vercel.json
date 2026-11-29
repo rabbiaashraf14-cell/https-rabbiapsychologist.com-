@@ -3,6 +3,16 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/press/neuronest-child-development-centre-launch",
+      "destination": "/press/rabbia-psychologist-child-development-services-launch/",
+      "permanent": true
+    },
+    {
+      "source": "/press/neuronest-child-development-centre-launch/",
+      "destination": "/press/rabbia-psychologist-child-development-services-launch/",
+      "permanent": true
+    },
+    {
       "source": "/booking",
       "destination": "/book/",
       "permanent": true
