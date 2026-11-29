@@ -1,0 +1,158 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/global/Breadcrumbs.astro';
+
+const title = "Free IEP, 504, EHCP & SEN School Accommodation Generator | Rabbia Psychologist";
+const description = "Generate evidence-based classroom accommodations and a polite teacher email script tailored to US IEP/504, UK SEND/EHCP, Gulf International Schools, and Singapore MOE.";
+const canonicalURL = "https://www.rabbiapsychologist.com/tools/school-accommodation-generator/";
+
+const breadcrumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Resources', href: '/resources/' },
+  { name: 'School Accommodation Generator', href: '/tools/school-accommodation-generator/' }
+];
+---
+
+<BaseLayout title={title} description={description} canonicalURL={canonicalURL}>
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-4xl">
+    <Breadcrumbs paths={breadcrumbs} />
+
+    <header class="mt-8 mb-10 text-center">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold uppercase tracking-wider mb-3">
+        Free Interactive Parent &amp; SENCO Tool
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-3">
+        IEP, 504, EHCP &amp; SEN Accommodation Generator
+      </h1>
+      <p class="text-base text-gray-700 max-w-2xl mx-auto">
+        Select your child's primary classroom challenge and school framework to generate neurodiversity-affirming accommodations and a ready-to-send teacher email.
+      </p>
+    </header>
+
+    <section class="bg-white rounded-3xl border border-[#E6DFD3] p-6 sm:p-8 shadow-sm mb-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        <div>
+          <label for="challenge-select" class="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-2">
+            1. Primary Classroom Challenge
+          </label>
+          <select id="challenge-select" class="w-full rounded-xl border border-gray-300 px-4 py-3 text-sm text-brand-navy bg-[#FAF7F2] focus:outline-none focus:ring-2 focus:ring-brand-navy">
+            <option value="adhd-focus">ADHD Task Initiation &amp; Executive Dysfunction</option>
+            <option value="sensory-overload">Sensory Overload &amp; Cafeteria/Assembly Distress</option>
+            <option value="restraint-collapse">After-School Restraint Collapse &amp; Masking</option>
+            <option value="selective-mutism">Selective Mutism / Social Communication Freeze</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="system-select" class="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-2">
+            2. School System / Country
+          </label>
+          <select id="system-select" class="w-full rounded-xl border border-gray-300 px-4 py-3 text-sm text-brand-navy bg-[#FAF7F2] focus:outline-none focus:ring-2 focus:ring-brand-navy">
+            <option value="usa">USA (IEP / Section 504 Plan)</option>
+            <option value="uk">UK (SEN Support / EHCP)</option>
+            <option value="gulf">Saudi Arabia / UAE (International School / MoE)</option>
+            <option value="singapore">Singapore (MOE Allied Educator / International)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="bg-[#FAF7F2] rounded-2xl border border-[#E6DFD3] p-5 sm:p-6 mb-6">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h2 class="text-lg font-bold text-brand-navy">Recommended Classroom Accommodations</h2>
+          <button id="copy-accom-btn" type="button" class="px-3 py-1.5 rounded-lg bg-brand-navy text-white text-xs font-bold hover:bg-slate-800 transition-colors cursor-pointer">
+            Copy List
+          </button>
+        </div>
+        <ul id="accom-output" class="space-y-2 text-sm text-gray-800 list-disc pl-5"></ul>
+      </div>
+
+      <div class="bg-slate-50 rounded-2xl border border-slate-200 p-5 sm:p-6">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h2 class="text-lg font-bold text-brand-navy">Ready-to-Send Teacher / SENCO Email</h2>
+          <button id="copy-email-btn" type="button" class="px-3 py-1.5 rounded-lg bg-emerald-800 text-white text-xs font-bold hover:bg-emerald-900 transition-colors cursor-pointer">
+            Copy Email
+          </button>
+        </div>
+        <pre id="email-output" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-gray-700 leading-relaxed bg-white p-4 rounded-xl border border-gray-200"></pre>
+      </div>
+    </section>
+
+    <div class="bg-brand-navy text-white rounded-3xl p-8 text-center shadow-md mb-10">
+      <h2 class="text-2xl font-extrabold mb-2">Need Help Preparing for Your School Meeting?</h2>
+      <p class="text-sm text-gray-200 max-w-2xl mx-auto mb-5">
+        Book a Report Review &amp; School Advocacy Session to translate your child's assessment report into a customized 1-page classroom accommodation brief.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="/book/" class="px-6 py-3 rounded-xl bg-brand-gold text-brand-navy font-bold text-sm hover:bg-yellow-400 transition-colors">Book Consultation</a>
+        <a href="/report-review/" class="px-6 py-3 rounded-xl bg-white/10 text-white border border-white/20 font-semibold text-sm hover:bg-white/20 transition-colors">Explore Report Review</a>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const accommodations = {
+        'adhd-focus': [
+          'Chunk multi-step assignments into 10-minute visual micro-tasks with a discreet desk checklist.',
+          'Provide preferential seating away from high-traffic doors/windows and near calm instruction.',
+          'Allow scheduled 2-minute proprioceptive movement breaks (e.g., delivering a folder) before sustained writing.',
+          'Use non-verbal cueing (gentle tap on desk) rather than public verbal redirection.',
+          'Grant 25–50% extended time or reduced-distraction space for timed assessments.'
+        ],
+        'sensory-overload': [
+          'Allow noise-reducing headphones or ear defenders during noisy independent work, cafeteria, or assembly transitions.',
+          'Provide a designated quiet decompression pass (5 minutes in a calm corner) before meltdown escalation.',
+          'Offer flexible seating (wobble cushion or resistance band on chair legs) for sensory-seeking regulation.',
+          'Minimize harsh fluorescent glare near the student\'s desk where feasible.'
+        ],
+        'restraint-collapse': [
+          'Provide predictable visual transition warnings 5 minutes before subject or classroom switches.',
+          'Reduce punitive homework volume on days with heavy emotional or sensory classroom demands.',
+          'Establish a calm morning/afternoon check-in with a trusted adult or SENCO.',
+          'Avoid withholding physical recess/movement breaks as a consequence for unfinished work.'
+        ],
+        'selective-mutism': [
+          'Never force public speaking or cold-call the student; offer non-verbal participation (thumbs up, mini whiteboard, pointing).',
+          'Allow 1-on-1 or small-group warm-ups before expecting verbal responses.',
+          'Accept recorded audio/video responses from home for oral reading or presentations.',
+          'Use declarative, low-pressure narration rather than direct rapid-fire questioning.'
+        ]
+      };
+
+      const systemContext = {
+        usa: { role: 'IEP / Section 504 Coordinator & Classroom Teacher', framework: 'Section 504 / IDEA functional support' },
+        uk: { role: 'SENCO & Class Teacher', framework: 'UK SEND Code of Practice Graduated Approach' },
+        gulf: { role: 'Learning Support Coordinator / SENCO', framework: 'School Inclusion & IEP Policy' },
+        singapore: { role: 'Form Teacher & SEN Officer / Allied Educator (LBS)', framework: 'MOE SEN classroom support' }
+      };
+
+      const challengeEl = document.getElementById('challenge-select');
+      const systemEl = document.getElementById('system-select');
+      const accomOut = document.getElementById('accom-output');
+      const emailOut = document.getElementById('email-output');
+
+      function render() {
+        const c = challengeEl.value;
+        const s = systemEl.value;
+        const items = accommodations[c] || [];
+        const sys = systemContext[s];
+
+        accomOut.innerHTML = items.map(i => `<li>${i}</li>`).join('');
+        emailOut.textContent = `Subject: Collaborative Classroom Support Request for [Child's Name]\n\nDear ${sys.role},\n\nThank you for your continued support with [Child's Name]. To help them stay regulated and engaged in class under ${sys.framework}, we would be grateful to collaborate on implementing these low-cost adjustments:\n\n${items.map((i, idx) => `${idx + 1}. ${i}`).join('\n')}\n\nWe are happy to track how these support their focus and transitions at home over the next 4–6 weeks and check in briefly.\n\nWarm regards,\n[Your Name]`;
+      }
+
+      challengeEl?.addEventListener('change', render);
+      systemEl?.addEventListener('change', render);
+
+      document.getElementById('copy-accom-btn')?.addEventListener('click', () => {
+        const text = Array.from(accomOut.querySelectorAll('li')).map(li => '• ' + li.textContent).join('\n');
+        navigator.clipboard?.writeText(text);
+      });
+      document.getElementById('copy-email-btn')?.addEventListener('click', () => {
+        navigator.clipboard?.writeText(emailOut.textContent || '');
+      });
+
+      render();
+    })();
+  </script>
+</BaseLayout>

@@ -861,6 +861,239 @@ export const nationalComparisons: ComparisonItem[] = [
       }
     ],
     heroImage: '/images/blog/screen-time-hero.jpg'
+  },
+  {
+    slug: 'iep-vs-section-504-plan-usa',
+    title: 'US IEP (IDEA) vs. Section 504 Plan: Eligibility, Accommodations & Parent Guide',
+    metaDescription: 'Compare a US Individualized Education Program (IEP under IDEA) vs. a Section 504 Plan for ADHD, autism, and learning differences—plus how to prepare for ARD/504 meetings.',
+    category: 'Regional Care Pathways',
+    badgeText: 'USA School Law Guide',
+    readTime: '8 min read',
+    evidenceGrade: 'US IDEA (20 U.S.C. § 1400) / Section 504 Rehabilitation Act',
+    clinicalGuidelines: [
+      'Individuals with Disabilities Education Act (IDEA) Evaluation & IEP Standards',
+      'Section 504 of the Rehabilitation Act: Equal Access & Classroom Accommodations'
+    ],
+    peerReviewedCitations: [
+      { citation: 'U.S. Department of Education. (2023). Protecting Students With Disabilities: Section 504 & IDEA Guidance.', doiOrUrl: 'https://www2.ed.gov/about/offices/list/ocr/504faq.html' }
+    ],
+    subjectA: {
+      name: 'IEP (Individualized Education Program under IDEA)',
+      subheading: 'Specialized Instruction & Measurable Annual Goals',
+      underlyingNeurology: 'A legally binding special education plan under federal IDEA law for students whose disability adversely affects educational performance and requires specialized instruction.',
+      primarySymptoms: [
+        'Includes specialized instruction (speech, OT, resource support) plus accommodations',
+        'Requires a formal multi-disciplinary school evaluation across 13 IDEA categories',
+        'Includes measurable annual goals, progress reporting, and formal ARD/IEP team reviews'
+      ],
+      whatHelps: [
+        'Submitting a written request for a Full Individual Evaluation (FIE) to your school district',
+        'Translating external clinical psychology reports into specific classroom goals'
+      ],
+      whatHarms: [
+        'Verbal-only requests that leave no legal timeline trail',
+        'Relying on generic goals without measurable executive-function or sensory supports'
+      ]
+    },
+    subjectB: {
+      name: 'Section 504 Accommodation Plan',
+      subheading: 'Equal Classroom Access Without Specialized Instruction',
+      underlyingNeurology: 'A civil-rights accommodation plan under Section 504 for students with ADHD, anxiety, or autism who can access the general curriculum with environmental modifications.',
+      primarySymptoms: [
+        'Focuses on accommodations (extra time, movement breaks, preferential seating, chunked tasks)',
+        'Broader eligibility threshold than IDEA; faster to implement in many districts',
+        'Does not provide specialized remedial instruction or speech/OT minutes'
+      ],
+      whatHelps: [
+        'Presenting concrete functional triggers (homework fatigue, sensory overwhelm, time blindness)',
+        'Pairing 504 school accommodations with structured home executive-function routines'
+      ],
+      whatHarms: [
+        'Accepting a 504 plan when a child actually needs specialized reading/executive instruction under an IEP'
+      ]
+    },
+    keyDifferencesTable: [
+      {
+        domain: 'Core Purpose',
+        subjectAObservation: 'Specialized instruction + measurable goals + accommodations.',
+        subjectBObservation: 'Classroom & testing accommodations for equal access.',
+        clinicalSignificance: 'Match the plan to whether your child needs modified teaching or environmental access.'
+      },
+      {
+        domain: 'Eligibility Threshold',
+        subjectAObservation: 'Must meet 1 of 13 IDEA categories AND need specialized instruction.',
+        subjectBObservation: 'Any physical or mental impairment substantially limiting a major life activity (learning, concentrating).',
+        clinicalSignificance: 'High-achieving ADHD/autistic students often qualify for 504 even with passing grades.'
+      }
+    ],
+    atHomeDifferentiatorProtocol: [
+      {
+        stepNumber: 1,
+        title: 'Submit a Written Evaluation Request',
+        action: 'Email your school principal and special education coordinator requesting a formal evaluation in writing (starts the statutory district timeline).',
+        observationTip: 'Attach 2 weeks of home homework-duration logs and teacher emails.'
+      }
+    ],
+    clinicalVerdict: 'If your child needs specialized instruction or behavioral goals, pursue an IEP; if they are keeping up academically with extra effort and need sensory/focus accommodations, a Section 504 plan is often the fastest bridge.',
+    whenToSeekSpecialist: [
+      'Your US school district denied an evaluation because your child gets passing grades',
+      'You need help translating an external clinical report into concrete IEP/504 accommodations'
+    ],
+    faqList: [
+      {
+        question: 'Can an international parent-coaching consultation help prepare for a US IEP or 504 meeting?',
+        answer: 'Yes. We review existing clinical/school reports and draft clear, practical classroom accommodation briefs and parent-meeting scripts, while formal legal eligibility remains with your local US school district team.'
+      }
+    ],
+    heroImage: '/images/press/rabbia-ashraf-university-of-colorado-adhd-autism-school-certificate.webp'
+  },
+  {
+    slug: 'fba-vs-bip-school-behavior-plan-usa',
+    title: 'US School FBA vs. BIP: Functional Behavioral Assessment vs. Behavior Intervention Plan',
+    metaDescription: 'Understand the difference between a Functional Behavioral Assessment (FBA) and a Behavior Intervention Plan (BIP) in US schools—and how to prevent punitive suspensions.',
+    category: 'Regional Care Pathways',
+    badgeText: 'USA Behavior Advocacy',
+    readTime: '7 min read',
+    evidenceGrade: 'US IDEA Positive Behavioral Interventions & Supports (PBIS)',
+    clinicalGuidelines: [
+      'US IDEA Requirement for FBA & BIP in Behavioral Escalation & Manifestation Determination'
+    ],
+    peerReviewedCitations: [
+      { citation: 'Center on PBIS. (2023). Supporting and Responding to Student Behavior: Evidence-Based Classroom Strategies.', doiOrUrl: 'https://www.pbis.org/' }
+    ],
+    subjectA: {
+      name: 'FBA (Functional Behavioral Assessment)',
+      subheading: 'Data-Driven Root Cause Investigation',
+      underlyingNeurology: 'A systematic evaluation identifying the antecedent triggers, sensory environment, and function (Escape, Sensory, Attention, Tangible) driving challenging behavior.',
+      primarySymptoms: [
+        'Collects ABC (Antecedent-Behavior-Consequence) data across classrooms and transitions',
+        'Answers WHY the behavior is occurring before prescribing consequences',
+        'Must be completed before designing an effective BIP'
+      ],
+      whatHelps: [
+        'Tracking whether meltdowns peak during loud transitions, unstructured recess, or writing demands'
+      ],
+      whatHarms: [
+        'Skipping the FBA and jumping straight to detention, suspension, or reward charts'
+      ]
+    },
+    subjectB: {
+      name: 'BIP (Behavior Intervention Plan)',
+      subheading: 'Proactive Environmental & Replacement-Skill Plan',
+      underlyingNeurology: 'A written action plan built from FBA data that modifies classroom triggers, teaches replacement self-regulation skills, and trains staff on calm de-escalation.',
+      primarySymptoms: [
+        'Specifies proactive sensory breaks, visual cues, and non-punitive de-escalation steps',
+        'Replaces punitive exclusions with skill-building and co-regulation',
+        'Becomes legally enforceable when attached to an IEP'
+      ],
+      whatHelps: [
+        'Ensuring the BIP includes adult de-escalation steps—not just consequences for the child'
+      ],
+      whatHarms: [
+        'Cookie-cutter BIPs that punish sensory meltdowns or executive-function overwhelm'
+      ]
+    },
+    keyDifferencesTable: [
+      {
+        domain: 'Role in School Support',
+        subjectAObservation: 'Diagnostic data-gathering (the "Why").',
+        subjectBObservation: 'Written intervention roadmap (the "What we do differently").',
+        clinicalSignificance: 'A BIP without a thorough FBA rarely reduces meltdowns.'
+      }
+    ],
+    atHomeDifferentiatorProtocol: [
+      {
+        stepNumber: 1,
+        title: 'Run a 7-Day Home ABC Log',
+        action: 'Record what happened right before, during, and after each after-school outburst using a simple ABC tracker.',
+        observationTip: 'Bring this log to your US school team to request a formal FBA.'
+      }
+    ],
+    clinicalVerdict: 'If your child is being sent home or suspended in a US school, request a formal FBA in writing immediately so the resulting BIP addresses root sensory and executive triggers rather than punishing nervous-system overwhelm.',
+    whenToSeekSpecialist: [
+      'Your child is facing repeated disciplinary referrals, in-school suspension, or shortened school days'
+    ],
+    faqList: [
+      {
+        question: 'When should US parents request an FBA?',
+        answer: 'Any time classroom behaviors interfere with learning or lead to repeated disciplinary removals—ideally before a Manifestation Determination Review (MDR) becomes necessary.'
+      }
+    ],
+    heroImage: '/images/blog/adhd-vs-hyperactivity-hero.jpg'
+  },
+  {
+    slug: 'ebsa-school-refusal-vs-truancy-uk',
+    title: 'UK EBSA (Emotionally Based School Avoidance) vs. Truancy: Clinical Differences & SEN Support',
+    metaDescription: 'Is your child refusing school due to anxiety, autism, or ADHD burnout? Compare UK Emotionally Based School Avoidance (EBSA) vs. truancy and learn SEND support steps.',
+    category: 'Regional Care Pathways',
+    badgeText: 'UK SEND & EBSA Guide',
+    readTime: '7 min read',
+    evidenceGrade: 'UK SEND Code of Practice / NICE Guidelines',
+    clinicalGuidelines: [
+      'UK Department for Education Working Together to Improve School Attendance (Mental Health & EBSA)',
+      'UK SEND Code of Practice: Graduated Approach (Assess, Plan, Do, Review)'
+    ],
+    peerReviewedCitations: [
+      { citation: 'National Institute for Health and Care Excellence (NICE). (2017). Autism spectrum disorder in under 19s (CG128).', doiOrUrl: 'https://www.nice.org.uk/guidance/cg128' }
+    ],
+    subjectA: {
+      name: 'EBSA (Emotionally Based School Avoidance)',
+      subheading: 'Nervous-System Threat & Sensory Burnout',
+      underlyingNeurology: 'Severe emotional distress, sensory overload, or autistic/ADHD masking exhaustion that triggers genuine physiological panic (stomachaches, freeze response, meltdowns) at the prospect of school.',
+      primarySymptoms: [
+        'Child wants to succeed but physically freezes or panics at the school gate',
+        'Often affects masked, bright, or quiet neurodivergent learners',
+        'Escalates when met with attendance fines or punitive pressure'
+      ],
+      whatHelps: [
+        'Graduated re-entry plans, quiet morning arrival rooms, and SENCO Assess-Plan-Do-Review adjustments'
+      ],
+      whatHarms: [
+        'Threatening parents with UK council attendance fines while ignoring sensory/anxiety triggers'
+      ]
+    },
+    subjectB: {
+      name: 'Behavioral Truancy',
+      subheading: 'Non-Anxious Avoidance of Rules',
+      underlyingNeurology: 'Intentional skipping of school without underlying panic, sensory distress, or physiological overwhelm.',
+      primarySymptoms: [
+        'Child leaves home normally and spends the day elsewhere without separation or sensory panic',
+        'Absence of morning somatic distress or masking exhaustion'
+      ],
+      whatHelps: [
+        'Clear boundaries, mentoring, and engagement-focused routines'
+      ],
+      whatHarms: [
+        'Mislabeling genuine EBSA as truancy, which deepens school trauma'
+      ]
+    },
+    keyDifferencesTable: [
+      {
+        domain: 'Morning Presentation',
+        subjectAObservation: 'Severe somatic panic (nausea, crying, freeze) despite parent encouragement.',
+        subjectBObservation: 'Calm departure followed by unexcused absence.',
+        clinicalSignificance: 'EBSA requires SEN/mental-health accommodations, not punitive fines.'
+      }
+    ],
+    atHomeDifferentiatorProtocol: [
+      {
+        stepNumber: 1,
+        title: 'Document Morning Somatic & Sensory Triggers',
+        action: 'Log exact physical symptoms, sensory complaints (uniform, assembly noise, cafeteria), and recovery time for 10 days.',
+        observationTip: 'Share this log with your UK SENCO and GP to document EBSA formally.'
+      }
+    ],
+    clinicalVerdict: 'EBSA is a nervous-system distress response—not bad parenting or truancy. Documenting sensory and anxiety triggers unlocks collaborative UK SENCO support and gentle re-entry.',
+    whenToSeekSpecialist: [
+      'Your child has missed multiple school days due to morning panic or sensory exhaustion'
+    ],
+    faqList: [
+      {
+        question: 'Do UK schools have to support EBSA without an EHCP?',
+        answer: 'Yes. Under the UK SEND Code of Practice, schools must provide SEN Support via the graduated approach based on functional need without waiting for an EHCP or NHS diagnosis.'
+      }
+    ],
+    heroImage: '/images/blog/screen-time-hero.jpg'
   }
 ];
 
@@ -1235,6 +1468,79 @@ export const nationalAlternatives: AlternativeItem[] = [
       }
     ],
     heroImage: '/images/press/rabbia-ashraf-ablls-r-professional-workshop-certificate.webp'
+  },
+  {
+    slug: 'alternatives-to-us-developmental-pediatrician-waitlists',
+    title: 'Alternatives to 6–12 Month US Developmental Pediatrician Waitlists',
+    metaDescription: 'Stuck on a 6–12 month waitlist for a US developmental pediatrician? Explore immediate home scaffolding, IDEA Child Find school evaluations, and online parent coaching.',
+    category: 'Assessment & Waitlist Navigation',
+    badgeText: 'USA Waitlist Guide',
+    readTime: '8 min read',
+    evidenceGrade: 'AAP Early Intervention / US IDEA Child Find Guidelines',
+    targetDilemma: 'US families routinely face 6 to 12+ month waitlists at university medical centers and developmental pediatricians, losing valuable months while homework and school behavior struggles escalate.',
+    whyFamiliesSeekAlternatives: [
+      'Children enter elementary school without 504 or IEP accommodations while waiting for medical slots',
+      'Out-of-pocket private neuropsych evaluations can cost $3,000–$6,000+ USD',
+      'Parents need immediate, evidence-based routines tonight—not a 9-month countdown'
+    ],
+    clinicalGuidelines: [
+      'American Academy of Pediatrics (AAP): Initiate behavioral parent training and school support without delaying for subspecialty confirmation',
+      'US IDEA Child Find Mandate: Public school districts must evaluate suspected disabilities at no cost to families'
+    ],
+    peerReviewedCitations: [
+      { citation: 'French, L., & Kennedy, E. M. (2018). Early intervention for infants and young children with, or at risk of, ASD. J Child Psychol Psychiatry.', doiOrUrl: 'https://pubmed.ncbi.nlm.nih.gov/29193083/' }
+    ],
+    alternativesMatrix: [
+      {
+        name: 'US School District "Child Find" Evaluation (Free)',
+        categoryType: 'Statutory Educational Evaluation',
+        costLevel: 'Free / Low Cost',
+        timeframe: '45 to 60 School Days',
+        clinicalEvidence: 'Federal IDEA Child Find Statutory Mandate',
+        bestSuitedFor: 'Children ages 3–18 struggling in school or preschool.',
+        keyStrengths: [
+          'Completely free through your local US public school district (even if enrolled in private school)',
+          'Directly unlocks IEP or Section 504 classroom accommodations'
+        ],
+        limitations: [
+          'Determines educational eligibility rather than a medical diagnosis'
+        ],
+        recommendedFirstStep: 'Submit a dated written request for a Full Individual Evaluation to your school principal.'
+      },
+      {
+        name: 'Online Parent-Mediated Coaching & Report Review',
+        categoryType: 'Immediate Telehealth Coaching',
+        costLevel: '$',
+        timeframe: '3 to 7 Days',
+        clinicalEvidence: 'Parent-Mediated Behavioral & Executive Function Frameworks',
+        bestSuitedFor: 'US parents needing immediate evening routines, meltdown de-escalation, and IEP/504 meeting preparation.',
+        keyStrengths: [
+          'Zero waitlist with morning US-time slots available',
+          'Includes 1-page Home & School Action Brief within 48 hours'
+        ],
+        limitations: [
+          'Educational parent guidance only; does not replace local US state-licensed medical diagnosis or insurance billing'
+        ],
+        recommendedFirstStep: 'Book a 50-minute strategy session with your 2-week trigger log and teacher notes.'
+      }
+    ],
+    decisionPathwayFlowchart: [
+      {
+        condition: 'Waitlist at US children\'s hospital exceeds 4 months',
+        action: 'Keep hospital queue + submit written IDEA Child Find request + start online parent coaching this week'
+      }
+    ],
+    specialistPerspective: 'In the US, parents often think they must wait for a developmental pediatrician before their school can help or before home life gets calmer. Federal Child Find evaluations and immediate parent-led routines can start this week.',
+    whenToSeekSpecialist: [
+      'Your US hospital waitlist is 6+ months and school or home stress is escalating'
+    ],
+    faqList: [
+      {
+        question: 'Does starting parent coaching affect our US hospital waitlist?',
+        answer: 'No. You keep your exact spot on the developmental pediatrician waitlist while implementing calm home routines and school prep immediately.'
+      }
+    ],
+    heroImage: '/images/blog/adhd-vs-hyperactivity-hero.jpg'
   }
 ];
 

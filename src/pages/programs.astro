@@ -15,11 +15,56 @@ const breadcrumbs = [
   <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
     <Breadcrumbs paths={breadcrumbs} />
 
-    <div class="max-w-4xl mx-auto mt-8 mb-16 text-center">
-      <h1 class="text-4xl md:text-5xl font-bold text-brand-navy mb-6">Programs</h1>
-      <p class="text-xl text-gray-700">
-        Structured, comprehensive packages designed to equip you with the knowledge and tools needed for lasting positive change.
+    <div class="max-w-4xl mx-auto mt-8 mb-12 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-brand-navy mb-4">Structured Programs &amp; Coaching Bundles</h1>
+      <p class="text-lg sm:text-xl text-gray-700">
+        Clear, transparent remote packages with defined deliverables and 48-hour written action plans—designed for busy families worldwide.
       </p>
+    </div>
+
+    <!-- Transparent 3-Tier Package Comparison -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto mb-16">
+      <div class="bg-white rounded-3xl border border-gray-200 p-7 shadow-xs flex flex-col">
+        <span class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-2">Tier 1 &bull; Immediate Triage</span>
+        <h2 class="text-2xl font-bold text-brand-navy mb-2">Single 50-Min Strategy Session</h2>
+        <p class="text-sm text-gray-600 mb-4 flex-1">Focused parent-mediated consultation for urgent meltdowns, morning chaos, or waitlist triage.</p>
+        <ul class="text-xs text-gray-700 space-y-2 mb-6 border-t border-gray-100 pt-4">
+          <li>&#10003; 50-minute 1-on-1 parent video call</li>
+          <li>&#10003; Pre-session intake &amp; trigger review</li>
+          <li>&#10003; 1-Page Home Action Brief within 48 hours</li>
+        </ul>
+        <a href="/book/" class="block text-center py-3 px-4 rounded-xl bg-brand-navy text-white font-bold text-sm hover:bg-slate-800 transition-colors">Book Strategy Session</a>
+      </div>
+
+      <div class="bg-brand-navy text-white rounded-3xl border border-brand-navy p-7 shadow-lg flex flex-col">
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-gold mb-2">Tier 2 &bull; Most Popular for Schools</span>
+        <h2 class="text-2xl font-bold mb-2">Report Review + School Advocacy Brief</h2>
+        <p class="text-sm text-gray-200 mb-4 flex-1">Decode a 10–25 page WISC-V, ADOS-2, or BAS-3 report into actionable classroom accommodations.</p>
+        <ul class="text-xs text-gray-100 space-y-2 mb-6 border-t border-white/15 pt-4">
+          <li>&#10003; Full pre-call audit of your child's report</li>
+          <li>&#10003; 60-minute parent explanation session</li>
+          <li>&#10003; Written IEP / 504 / EHCP / SEN Accommodation Brief</li>
+          <li>&#10003; Word-for-word parent-teacher meeting script</li>
+        </ul>
+        <a href="/report-review/" class="block text-center py-3 px-4 rounded-xl bg-brand-gold text-brand-navy font-bold text-sm hover:bg-yellow-400 transition-colors">Start Report Review</a>
+      </div>
+
+      <div class="bg-white rounded-3xl border border-gray-200 p-7 shadow-xs flex flex-col">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">Tier 3 &bull; Ongoing Carryover</span>
+        <h2 class="text-2xl font-bold text-brand-navy mb-2">4-Week Parent Coaching Bundle</h2>
+        <p class="text-sm text-gray-600 mb-4 flex-1">Structured weekly implementation for ADHD executive function, autism home routines, or school refusal.</p>
+        <ul class="text-xs text-gray-700 space-y-2 mb-6 border-t border-gray-100 pt-4">
+          <li>&#10003; 4 weekly 50-minute parent coaching calls</li>
+          <li>&#10003; Custom visual schedules &amp; sensory routine kit</li>
+          <li>&#10003; Weekly ABC behavior log review &amp; adjustments</li>
+          <li>&#10003; School carryover alignment notes</li>
+        </ul>
+        <a href="/between-session-programs/" class="block text-center py-3 px-4 rounded-xl bg-emerald-800 text-white font-bold text-sm hover:bg-emerald-900 transition-colors">Explore 4-Week Support</a>
+      </div>
+    </div>
+
+    <div class="max-w-5xl mx-auto mb-12 text-center">
+      <p class="text-xs text-gray-500">All international programs are educational and parent-directed. They do not replace locally licensed in-person medical diagnosis or emergency care.</p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">

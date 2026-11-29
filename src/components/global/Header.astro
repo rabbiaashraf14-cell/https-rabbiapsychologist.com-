@@ -1,45 +1,45 @@
 ---
-import { mainNav } from '../../data/navigation';
-
 const servicesNav = [
   { label: 'ADHD Support', href: '/services/adhd-support/' },
   { label: 'ASD Support', href: '/services/asd-support/' },
   { label: 'Behaviour Planning', href: '/services/behaviour-planning/' },
-  { label: 'Speech Delay vs Autism', href: '/blog/speech-delay-vs-autism-two-way-communication/' },
-  { label: 'Learning Support', href: '/services/learning-difficulties/' },
-  { label: 'Local Assessment (PK)', href: '/services/local-assessment/' },
   { label: 'Report Review', href: '/report-review/' },
-  { label: 'Parent Guidance', href: '/parent-support/' }
+  { label: 'Parent Guidance', href: '/parent-support/' },
+  { label: 'Structured Programs', href: '/programs/' },
+  { label: 'Between-Session Support', href: '/between-session-programs/' },
+  { label: 'Learning Support', href: '/services/learning-difficulties/' },
+  { label: 'Local Assessment (PK)', href: '/services/local-assessment/' }
+];
+
+const schoolsNav = [
+  { label: 'School Partnerships Overview', href: '/school-partnerships/' },
+  { label: 'Autism Centers & Enterprise RFQ', href: '/enterprise/' },
+  { label: 'Teacher Training & Staff CPD', href: '/school-partnerships/#teacher-training' },
+  { label: 'SENCO Retainers & IEP Audits', href: '/school-partnerships/#senco-retainer' },
+  { label: 'Corporate HR & ERG Programs', href: '/corporate/' },
+  { label: 'Nursery Early Years Triage', href: '/services/school-consultation/' },
+  { label: 'Clinical Governance & SLA', href: '/credentials/' }
 ];
 
 const resourcesNav = [
   { label: 'Consultation Screener (60s)', href: '/screener/' },
+  { label: 'School Accommodation Generator', href: '/tools/school-accommodation-generator/' },
   { label: 'Clinical Comparisons', href: '/compare/' },
   { label: 'Waitlist Alternatives', href: '/alternatives/' },
   { label: 'Parent Dilemmas (Q&A)', href: '/parent-dilemmas/' },
-  { label: 'Clinical Credentials & Governance', href: '/credentials/' },
-  { label: 'International Regulations', href: '/credentials/#international-governance' },
+  { label: 'Clinical Case Studies', href: '/use-cases/' },
+  { label: 'Workshops & Webinars', href: '/webinars/' },
   { label: 'Free Downloads & Checklists', href: '/free-downloads/' },
   { label: 'Knowledge Hub (Research)', href: '/knowledge-hub/' },
-  { label: 'Resource Vault', href: '/resource-vault/' },
   { label: 'Parent FAQs', href: '/faqs/' }
 ];
-
-const b2bNav = [
-  { label: 'School Partnerships Overview', href: '/school-partnerships/' },
-  { label: 'Autism Centers & Enterprise RFQ', href: '/enterprise/' },
-  { label: 'Teacher Training & Staff CPD', href: '/school-partnerships/#teacher-training' },
-  { label: 'SENCO Retainer & IEP Audits', href: '/school-partnerships/#senco-retainer' },
-  { label: 'Nursery Early Years Triage', href: '/services/school-consultation/' },
-  { label: 'ADOS 2 Hospital Battery', href: '/blog/ados-autism-assessment-gold-standard-hospital/' },
-  { label: 'Institutional Credentials & SLA', href: '/credentials/' }
-];
 ---
+
 <header class="sticky top-0 z-50 bg-[#FAF7F2]/95 backdrop-blur-xl border-b border-[#E6DFD3] transition-all duration-300">
-  <div class="max-w-7xl mx-auto px-4 lg:px-6 h-[76px] flex items-center justify-between gap-3">
-    
+  <div class="max-w-7xl mx-auto px-4 lg:px-6 h-[76px] flex items-center justify-between gap-4">
+
     <!-- Brand Logo -->
-    <a href="/" class="z-50 shrink-0 flex items-center" aria-label="Rabbia Psychologist Home">
+    <a href="/" class="z-50 shrink-0 flex items-center gap-2.5" aria-label="Rabbia Psychologist Home">
       <picture>
         <source type="image/webp" srcset="/logo-120.webp 120w, /logo.webp 300w" sizes="(max-width: 768px) 44px, 52px" />
         <img
@@ -54,39 +54,12 @@ const b2bNav = [
       </picture>
     </a>
 
-    <!-- Dual Mode Audience Switcher Segment (Desktop & Tablet) -->
-    <div id="portal-switcher-container" class="hidden sm:inline-flex items-center shrink-0 p-1 bg-[#EFE8DC] rounded-full border border-[#DFD6C7] text-xs font-semibold select-none shadow-2xs whitespace-nowrap">
-      <button
-        id="portal-btn-parents"
-        type="button"
-        aria-pressed="true"
-        class="portal-btn px-3 py-1.5 rounded-full transition-all duration-200 text-brand-navy bg-white shadow-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap cursor-pointer"
-        data-mode="parents"
-        title="View services for parents and families"
-      >
-        <span class="w-2 h-2 rounded-full bg-brand-sage shrink-0"></span>
-        <span>For Parents</span>
-      </button>
-      
-      <button
-        id="portal-btn-schools"
-        type="button"
-        aria-pressed="false"
-        class="portal-btn px-3 py-1.5 rounded-full transition-all duration-200 text-gray-600 hover:text-brand-navy font-medium inline-flex items-center gap-1.5 whitespace-nowrap cursor-pointer"
-        data-mode="schools"
-        title="View services for schools, clinics and organizations"
-      >
-        <span class="w-2 h-2 rounded-full bg-brand-gold opacity-75 shrink-0"></span>
-        <span>For Schools &amp; Clinics</span>
-      </button>
-    </div>
-
-    <!-- Desktop Navigation: Parents View (B2C Default) -->
-    <nav id="nav-parents-view" aria-label="Parents navigation" class="hidden lg:flex items-center gap-3 xl:gap-5 whitespace-nowrap">
-      <!-- Services Dropdown -->
+    <!-- Singular Unified Desktop Navigation -->
+    <nav id="main-desktop-nav" aria-label="Main navigation" class="hidden lg:flex items-center gap-4 xl:gap-6 whitespace-nowrap">
+      <!-- For Parents / Services Dropdown -->
       <div class="relative group">
         <a href="/services/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors inline-flex items-center gap-1 py-2 focus:outline-none focus:ring-2 focus:ring-brand-navy rounded px-1 text-[13px] xl:text-sm whitespace-nowrap">
-          <span>Services</span>
+          <span>For Parents</span>
           <svg class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 transition-opacity shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </a>
         <div class="absolute left-0 mt-1 w-64 bg-[#FAF7F2]/98 backdrop-blur-xl border border-[#E6DFD3] shadow-xl rounded-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
@@ -98,12 +71,22 @@ const b2bNav = [
         </div>
       </div>
 
-      <!-- ADOS-2 Hospital Gold Standard Article -->
-      <a href="/blog/ados-autism-assessment-gold-standard-hospital/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
-        ADOS 2 Assessment
-      </a>
+      <!-- For Schools & Clinics Dropdown -->
+      <div class="relative group">
+        <a href="/school-partnerships/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors inline-flex items-center gap-1 py-2 focus:outline-none focus:ring-2 focus:ring-brand-navy rounded px-1 text-[13px] xl:text-sm whitespace-nowrap">
+          <span>For Schools &amp; Clinics</span>
+          <svg class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 transition-opacity shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </a>
+        <div class="absolute left-0 mt-1 w-72 bg-[#FAF7F2]/98 backdrop-blur-xl border border-[#E6DFD3] shadow-xl rounded-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
+          <ul class="py-2.5">
+            {schoolsNav.map(subItem => (
+              <li><a href={subItem.href} class="block px-4 py-2 text-sm text-gray-700 hover:bg-[#EBF3EE] hover:text-brand-navy transition-colors">{subItem.label}</a></li>
+            ))}
+          </ul>
+        </div>
+      </div>
 
-      <!-- Clinical Insights / Blog -->
+      <!-- Clinical Blog -->
       <a href="/blog/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         Clinical Blog
       </a>
@@ -119,7 +102,7 @@ const b2bNav = [
           <span>Resources</span>
           <svg class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 transition-opacity shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </a>
-        <div class="absolute left-0 mt-1 w-64 bg-[#FAF7F2]/98 backdrop-blur-xl border border-[#E6DFD3] shadow-xl rounded-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
+        <div class="absolute left-0 mt-1 w-72 bg-[#FAF7F2]/98 backdrop-blur-xl border border-[#E6DFD3] shadow-xl rounded-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
           <ul class="py-2.5">
             {resourcesNav.map(subItem => (
               <li><a href={subItem.href} class="block px-4 py-2 text-sm text-gray-700 hover:bg-[#EBF3EE] hover:text-brand-navy transition-colors">{subItem.label}</a></li>
@@ -134,53 +117,14 @@ const b2bNav = [
       </a>
 
       <!-- Action Elements -->
-      <div class="flex items-center gap-2 pl-3 border-l border-[#E6DFD3] shrink-0">
-        <div class="hidden 2xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-800 whitespace-nowrap">
+      <div class="flex items-center gap-2.5 pl-3 border-l border-[#E6DFD3] shrink-0">
+        <div class="hidden xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-800 whitespace-nowrap">
           <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
           <span>48h Telehealth</span>
         </div>
         <a href="/book/" class="apple-btn apple-btn-primary !py-2 !px-4 !text-xs font-bold shadow-sm inline-flex items-center gap-1.5 whitespace-nowrap">
           <span>Book Consultation</span>
           <svg class="w-3.5 h-3.5 text-brand-gold shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
-        </a>
-      </div>
-    </nav>
-
-    <!-- Desktop Navigation: Schools & Clinics View (B2B Active) -->
-    <nav id="nav-schools-view" aria-label="Schools and clinics navigation" class="hidden lg:flex items-center gap-2.5 xl:gap-4 whitespace-nowrap !hidden">
-      <a href="/school-partnerships/" class="text-gray-700 hover:text-brand-navy font-semibold transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
-        School Partnerships
-      </a>
-
-      <a href="/enterprise/" class="text-emerald-700 hover:text-brand-navy font-bold transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
-        Autism Centers
-      </a>
-
-      <a href="/school-partnerships/#teacher-training" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
-        Teacher CPD
-      </a>
-
-      <a href="/school-partnerships/#senco-retainer" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
-        SENCO Retainers
-      </a>
-
-      <a href="/corporate/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
-        Corporate HR
-      </a>
-
-      <a href="/credentials/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
-        Governance
-      </a>
-
-      <!-- Action Elements for B2B -->
-      <div class="flex items-center gap-2 pl-3 border-l border-[#E6DFD3] shrink-0">
-        <div class="hidden 2xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-[11px] font-bold text-amber-900 whitespace-nowrap">
-          <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse shrink-0"></span>
-          <span>KHDA &amp; IDEA Aligned</span>
-        </div>
-        <a href="/enterprise/#rfq-form" class="bg-brand-navy hover:bg-slate-900 text-white py-2 px-4 text-xs font-bold rounded-xl shadow-sm inline-flex items-center gap-1.5 transition-colors whitespace-nowrap">
-          <span>Submit RFQ</span>
-          <svg class="w-3.5 h-3.5 text-brand-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
       </div>
     </nav>
@@ -200,65 +144,51 @@ const b2bNav = [
   <!-- Mobile Overlay -->
   <div id="mobile-menu-overlay" class="hidden fixed inset-0 bg-brand-navy/50 z-40 lg:hidden" aria-hidden="true"></div>
 
-  <!-- Mobile Menu Drawer -->
-  <div id="mobile-menu" class="hidden absolute top-[80px] left-0 w-full bg-[#FAF7F2] shadow-xl z-50 border-t border-[#E6DFD3] max-h-[calc(100vh-80px)] overflow-y-auto lg:hidden" role="dialog" aria-modal="true" aria-label="Mobile navigation">
-    <div class="px-5 py-4 border-b border-[#E6DFD3] bg-[#F4EFEB]">
-      <span class="text-xs font-bold uppercase tracking-wider text-gray-500 block mb-2">Select Your View</span>
-      <div class="grid grid-cols-2 gap-2 bg-[#E6DFD3] p-1 rounded-xl text-xs font-bold">
-        <button id="mobile-portal-parents" type="button" class="py-2 rounded-lg bg-white text-brand-navy shadow-xs transition-all text-center">
-          For Parents
-        </button>
-        <button id="mobile-portal-schools" type="button" class="py-2 rounded-lg text-gray-600 hover:text-brand-navy transition-all text-center">
-          For Schools &amp; Clinics
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Menu Content: Parents Mode -->
-    <nav id="mobile-parents-nav" class="px-5 py-4 flex flex-col">
+  <!-- Unified Mobile Menu Drawer -->
+  <div id="mobile-menu" class="hidden absolute top-[76px] left-0 w-full bg-[#FAF7F2] shadow-xl z-50 border-t border-[#E6DFD3] max-h-[calc(100vh-76px)] overflow-y-auto lg:hidden" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <nav class="px-5 py-4 flex flex-col">
       <ul class="space-y-1">
         <li><a href="/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Home</a></li>
         <li><a href="/start-here/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Start Here</a></li>
-        
+
         <li class="py-2.5 border-b border-gray-100">
-          <span class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1">Parent Services</span>
-          <ul class="space-y-2 pl-2">
+          <span class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1.5">For Parents &amp; Families</span>
+          <ul class="space-y-1.5 pl-2">
             {servicesNav.map(item => (
               <li><a href={item.href} class="block text-gray-700 hover:text-brand-navy py-1 text-sm font-medium">{item.label}</a></li>
             ))}
           </ul>
         </li>
 
-        <li><a href="/blog/ados-autism-assessment-gold-standard-hospital/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">ADOS 2 Hospital Assessment</a></li>
+        <li class="py-2.5 border-b border-gray-100">
+          <span class="block text-xs font-bold uppercase tracking-wider text-emerald-800 mb-1.5">For Schools, Clinics &amp; Organizations</span>
+          <ul class="space-y-1.5 pl-2">
+            {schoolsNav.map(item => (
+              <li><a href={item.href} class="block text-gray-700 hover:text-brand-navy py-1 text-sm font-medium">{item.label}</a></li>
+            ))}
+          </ul>
+        </li>
+
+        <li class="py-2.5 border-b border-gray-100">
+          <span class="block text-xs font-bold uppercase tracking-wider text-gray-500 mb-1.5">Tools &amp; Guides</span>
+          <ul class="space-y-1.5 pl-2">
+            {resourcesNav.map(item => (
+              <li><a href={item.href} class="block text-gray-700 hover:text-brand-navy py-1 text-sm font-medium">{item.label}</a></li>
+            ))}
+          </ul>
+        </li>
+
         <li><a href="/blog/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Clinical Blog</a></li>
-        <li><a href="/pricing/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Pricing &amp; Telehealth Tiers</a></li>
+        <li><a href="/pricing/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Pricing &amp; Packages</a></li>
         <li><a href="/about/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">About Rabbia Ashraf</a></li>
-        <li><a href="/credentials/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Credentials &amp; Governance</a></li>
       </ul>
 
-      <div class="mt-6 pt-2 pb-8">
+      <div class="mt-6 pt-2 pb-8 flex flex-col gap-2.5">
         <a href="/book/" class="bg-brand-navy text-white px-4 py-3.5 text-center rounded-xl font-bold block w-full text-base shadow-md">
-          Book 50 Minute Consultation
+          Book Parent Consultation
         </a>
-      </div>
-    </nav>
-
-    <!-- Mobile Menu Content: Schools Mode -->
-    <nav id="mobile-schools-nav" class="px-5 py-4 flex flex-col hidden">
-      <ul class="space-y-1">
-        <li><a href="/school-partnerships/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">School Partnerships Overview</a></li>
-        <li><a href="/enterprise/" class="block text-emerald-700 font-extrabold py-2.5 border-b border-gray-100 text-base">Enterprise &amp; Autism Centers (RFQ)</a></li>
-        <li><a href="/school-partnerships/#teacher-training" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Teacher CPD &amp; Inclusion Training</a></li>
-        <li><a href="/school-partnerships/#senco-retainer" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">SENCO Retainers &amp; IEP Audits</a></li>
-        <li><a href="/corporate/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Corporate HR &amp; ERG Programs</a></li>
-        <li><a href="/services/school-consultation/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Nursery Early Years Screening</a></li>
-        <li><a href="/blog/ados-autism-assessment-gold-standard-hospital/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">ADOS 2 Hospital Battery</a></li>
-        <li><a href="/credentials/" class="block text-brand-navy font-bold py-2.5 border-b border-gray-100 text-base">Institutional Credentials &amp; Standards</a></li>
-      </ul>
-
-      <div class="mt-6 pt-2 pb-8">
-        <a href="/enterprise/#rfq-form" class="bg-brand-navy text-white px-4 py-3.5 text-center rounded-xl font-bold block w-full text-base shadow-md">
-          Request Institutional RFQ / RFP
+        <a href="/enterprise/#rfq-form" class="bg-white text-brand-navy border border-[#E6DFD3] px-4 py-3 text-center rounded-xl font-bold block w-full text-sm">
+          Submit School / Clinic RFQ
         </a>
       </div>
     </nav>
@@ -266,148 +196,9 @@ const b2bNav = [
 </header>
 
 <script>
-  function initPortalSwitcher() {
-    const btnParents = document.getElementById('portal-btn-parents');
-    const btnSchools = document.getElementById('portal-btn-schools');
-    const navParents = document.getElementById('nav-parents-view');
-    const navSchools = document.getElementById('nav-schools-view');
-
-    const mobBtnParents = document.getElementById('mobile-portal-parents');
-    const mobBtnSchools = document.getElementById('mobile-portal-schools');
-    const mobNavParents = document.getElementById('mobile-parents-nav');
-    const mobNavSchools = document.getElementById('mobile-schools-nav');
-    const mobQuickCta = document.getElementById('mobile-quick-cta');
-
-    // Ribbon Elements
-    const ribbonParentsMsg = document.getElementById('ribbon-message-parents');
-    const ribbonSchoolsMsg = document.getElementById('ribbon-message-schools');
-    const ribbonParentsCta = document.getElementById('ribbon-cta-parents');
-    const ribbonSchoolsCta = document.getElementById('ribbon-cta-schools');
-    const ribbonFeeBadge = document.getElementById('ribbon-fee-badge');
-    const ribbonStatusLabel = document.getElementById('ribbon-status-label');
-
-    // Auto-detect if user is on school or organizational pages
+  function initHeaderNav() {
     const pathname = window.location.pathname;
-    const isSchoolPage =
-      pathname.includes('school-partnerships') ||
-      pathname.includes('school-consultation') ||
-      pathname.includes('corporate') ||
-      pathname.includes('enterprise');
-
-    // Read saved preference or derive from page
-    let currentMode = isSchoolPage ? 'schools' : (localStorage.getItem('rabbia_portal_mode') || 'parents');
-
-    function applyPortalMode(mode: string, persist = false) {
-      currentMode = mode;
-      if (persist) {
-        localStorage.setItem('rabbia_portal_mode', mode);
-      }
-
-      if (mode === 'schools') {
-        // Desktop Switcher Styling
-        btnParents?.classList.remove('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
-        btnParents?.classList.add('text-gray-600', 'font-medium');
-        btnParents?.setAttribute('aria-pressed', 'false');
-        btnSchools?.classList.remove('text-gray-600', 'font-medium');
-        btnSchools?.classList.add('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
-        btnSchools?.setAttribute('aria-pressed', 'true');
-
-        // Desktop Nav Visibility
-        navParents?.classList.add('!hidden');
-        navSchools?.classList.remove('!hidden');
-
-        // Mobile Switcher Styling
-        mobBtnParents?.classList.remove('bg-white', 'text-brand-navy', 'shadow-xs');
-        mobBtnParents?.classList.add('text-gray-600');
-        mobBtnSchools?.classList.remove('text-gray-600');
-        mobBtnSchools?.classList.add('bg-white', 'text-brand-navy', 'shadow-xs');
-
-        // Mobile Nav Visibility
-        mobNavParents?.classList.add('hidden');
-        mobNavSchools?.classList.remove('hidden');
-
-        // Mobile Quick CTA
-        if (mobQuickCta) {
-          mobQuickCta.textContent = 'School RFP';
-          mobQuickCta.setAttribute('href', '/school-partnerships/#rfp');
-        }
-
-        // Top Ribbon Synchronization
-        if (ribbonParentsMsg && ribbonSchoolsMsg) {
-          ribbonParentsMsg.classList.add('hidden');
-          ribbonSchoolsMsg.classList.remove('hidden');
-        }
-        if (ribbonParentsCta && ribbonSchoolsCta) {
-          ribbonParentsCta.classList.add('hidden');
-          ribbonSchoolsCta.classList.remove('hidden');
-          ribbonSchoolsCta.classList.add('inline-flex');
-        }
-        if (ribbonFeeBadge) ribbonFeeBadge.classList.add('hidden');
-        if (ribbonStatusLabel) ribbonStatusLabel.textContent = 'Institutional SEN Retainers';
-
-      } else {
-        // Desktop Switcher Styling
-        btnSchools?.classList.remove('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
-        btnSchools?.classList.add('text-gray-600', 'font-medium');
-        btnSchools?.setAttribute('aria-pressed', 'false');
-        btnParents?.classList.remove('text-gray-600', 'font-medium');
-        btnParents?.classList.add('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
-        btnParents?.setAttribute('aria-pressed', 'true');
-
-        // Desktop Nav Visibility
-        navSchools?.classList.add('!hidden');
-        navParents?.classList.remove('!hidden');
-
-        // Mobile Switcher Styling
-        mobBtnSchools?.classList.remove('bg-white', 'text-brand-navy', 'shadow-xs');
-        mobBtnSchools?.classList.add('text-gray-600');
-        mobBtnParents?.classList.remove('text-gray-600');
-        mobBtnParents?.classList.add('bg-white', 'text-brand-navy', 'shadow-xs');
-
-        // Mobile Nav Visibility
-        mobNavSchools?.classList.add('hidden');
-        mobNavParents?.classList.remove('hidden');
-
-        // Mobile Quick CTA
-        if (mobQuickCta) {
-          mobQuickCta.textContent = 'Book Consultation';
-          mobQuickCta.setAttribute('href', '/book/');
-        }
-
-        // Top Ribbon Synchronization
-        if (ribbonParentsMsg && ribbonSchoolsMsg) {
-          ribbonSchoolsMsg.classList.add('hidden');
-          ribbonParentsMsg.classList.remove('hidden');
-        }
-        if (ribbonParentsCta && ribbonSchoolsCta) {
-          ribbonSchoolsCta.classList.add('hidden');
-          ribbonSchoolsCta.classList.remove('inline-flex');
-          ribbonParentsCta.classList.remove('hidden');
-        }
-        if (ribbonFeeBadge) ribbonFeeBadge.classList.remove('hidden');
-        if (ribbonStatusLabel) ribbonStatusLabel.textContent = 'Live Intake Open';
-      }
-    }
-
-    if (btnParents && !btnParents.dataset.bound) {
-      btnParents.dataset.bound = 'true';
-      btnParents.addEventListener('click', () => applyPortalMode('parents', true));
-    }
-    if (btnSchools && !btnSchools.dataset.bound) {
-      btnSchools.dataset.bound = 'true';
-      btnSchools.addEventListener('click', () => applyPortalMode('schools', true));
-    }
-    if (mobBtnParents && !mobBtnParents.dataset.bound) {
-      mobBtnParents.dataset.bound = 'true';
-      mobBtnParents.addEventListener('click', () => applyPortalMode('parents', true));
-    }
-    if (mobBtnSchools && !mobBtnSchools.dataset.bound) {
-      mobBtnSchools.dataset.bound = 'true';
-      mobBtnSchools.addEventListener('click', () => applyPortalMode('schools', true));
-    }
-
-    // Highlight active nav links
-    const allNavLinks = document.querySelectorAll('#nav-parents-view a[href], #nav-schools-view a[href]');
+    const allNavLinks = document.querySelectorAll('#main-desktop-nav a[href]');
     allNavLinks.forEach((link) => {
       const href = link.getAttribute('href');
       if (href && href !== '/' && !href.includes('#') && pathname.startsWith(href)) {
@@ -415,11 +206,6 @@ const b2bNav = [
       }
     });
 
-    applyPortalMode(currentMode, false);
-  }
-
-  // Mobile menu open / close logic
-  function initMobileMenu() {
     const btn = document.getElementById('mobile-menu-btn');
     const menu = document.getElementById('mobile-menu');
     const overlay = document.getElementById('mobile-menu-overlay');
@@ -427,7 +213,8 @@ const b2bNav = [
     const iconClose = document.getElementById('icon-close');
     const links = menu?.querySelectorAll('a');
 
-    if (btn && menu && overlay && iconMenu && iconClose) {
+    if (btn && menu && overlay && iconMenu && iconClose && !btn.dataset.bound) {
+      btn.dataset.bound = 'true';
       const toggleMenu = () => {
         const isExpanded = btn.getAttribute('aria-expanded') === 'true';
         btn.setAttribute('aria-expanded', (!isExpanded).toString());
@@ -435,12 +222,7 @@ const b2bNav = [
         overlay.classList.toggle('hidden');
         iconMenu.classList.toggle('hidden');
         iconClose.classList.toggle('hidden');
-
-        if (!isExpanded) {
-          document.body.style.overflow = 'hidden';
-        } else {
-          document.body.style.overflow = '';
-        }
+        document.body.style.overflow = !isExpanded ? 'hidden' : '';
       };
 
       const closeMenu = () => {
@@ -454,18 +236,10 @@ const b2bNav = [
 
       btn.addEventListener('click', toggleMenu);
       overlay.addEventListener('click', closeMenu);
-
-      links?.forEach(link => {
-        link.addEventListener('click', closeMenu);
-      });
+      links?.forEach(link => link.addEventListener('click', closeMenu));
     }
   }
 
-  // Initialize on DOM load and Astro client transitions
-  initPortalSwitcher();
-  initMobileMenu();
-  document.addEventListener('astro:page-load', () => {
-    initPortalSwitcher();
-    initMobileMenu();
-  });
+  initHeaderNav();
+  document.addEventListener('astro:page-load', initHeaderNav);
 </script>

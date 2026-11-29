@@ -17,6 +17,7 @@ const categories = ['All', 'Diagnostic & Symptoms', 'Assessment & Testing', 'The
 function getRegionGroup(slug: string, category: string) {
   if (category !== 'Regional Care Pathways') return 'clinical';
   if (slug.includes('singapore')) return 'singapore';
+  if (slug.includes('-usa') || slug.includes('-uk')) return 'usa-uk';
   return 'saudi-arabia';
 }
 ---
@@ -62,6 +63,9 @@ function getRegionGroup(slug: string, category: string) {
       </button>
       <button type="button" data-filter="clinical" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-brand-navy border border-gray-200 hover:border-brand-navy transition-all cursor-pointer">
         Clinical &amp; Diagnostic
+      </button>
+      <button type="button" data-filter="usa-uk" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-brand-navy border border-gray-200 hover:border-brand-navy transition-all cursor-pointer">
+        USA &amp; UK
       </button>
       <button type="button" data-filter="saudi-arabia" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-brand-navy border border-gray-200 hover:border-brand-navy transition-all cursor-pointer">
         Saudi Arabia (All 15 Cities)
