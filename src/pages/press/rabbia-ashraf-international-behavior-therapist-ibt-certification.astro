@@ -1,0 +1,252 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pressReleases } from '../../data/pressReleases';
+
+const release = pressReleases.find(p => p.slug === 'rabbia-ashraf-international-behavior-therapist-ibt-certification')!;
+
+const title = "Rabbia Ashraf Completes 40-Hour International Behavior Therapist (IBT) Professional Certification";
+const description = "Clinical Child Psychologist Rabbia Ashraf achieves international accreditation as an International Behavior Therapist (IBT) through Behavior Webinars LLC and IBAO, elevating compassionate, neurodiversity-informed pediatric care.";
+const canonicalURL = "https://www.rabbiapsychologist.com/press/rabbia-ashraf-international-behavior-therapist-ibt-certification/";
+const ogImage = release.image;
+---
+
+<BaseLayout title={title} description={description} canonicalURL={canonicalURL} image={ogImage}>
+  <div class="bg-gradient-to-b from-brand-sky/15 via-white to-brand-cream/30 py-8 border-b border-gray-100">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <nav class="flex items-center gap-2 text-xs text-gray-500 mb-6">
+        <a href="/" class="hover:text-brand-navy transition-colors">Home</a>
+        <span>/</span>
+        <a href="/press/" class="hover:text-brand-navy transition-colors">Press Releases &amp; News</a>
+        <span>/</span>
+        <span class="text-brand-navy font-medium truncate">IBT International Certification</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-3 py-1 bg-brand-trust text-white text-xs font-bold rounded-full uppercase tracking-wider">
+          Official Press Release
+        </span>
+        <span class="px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-semibold rounded-full">
+          Behavioral Accreditation
+        </span>
+        <span class="px-3 py-1 bg-blue-50 text-blue-800 text-xs font-medium rounded-full">
+          40:01 Clock Hours
+        </span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-bold text-brand-navy mb-4 leading-tight tracking-tight">
+        Rabbia Ashraf Completes 40-Hour International Behavior Therapist (IBT) Certification
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-600 mb-6 font-normal leading-relaxed">
+        Advanced international credential certified by Dr. Jaime Flowers, BCBA, reinforces clinical dedication to assent-based, family-centered behavioral support for children with ADHD and Autism Spectrum differences.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-gray-200/80 text-xs text-gray-500">
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-brand-navy">DATELINE: GLOBAL TELEHEALTH &amp; CLINICAL PRACTICE</span>
+          <span>•</span>
+          <time datetime={release.date}>{release.displayDate}</time>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-gray-400">Issued by:</span>
+          <span class="font-semibold text-brand-navy">Rabbia Psychologist Media Office</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- Certificate Visual Showcase Card -->
+    <div class="mb-12 bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden">
+      <div class="bg-[#12365B] text-white px-6 py-3.5 flex flex-wrap items-center justify-between gap-2 text-xs font-medium">
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Credential Verification: International Behavior Therapist (IBT)
+        </span>
+        <span class="text-gray-300">Behavior Webinars, LLC • IBAO Approved Content Provider</span>
+      </div>
+      <div class="p-6 md:p-8 bg-gray-50 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-full md:w-1/2 flex justify-center">
+          <a href={release.image} target="_blank" rel="noopener noreferrer" class="group relative block rounded-xl overflow-hidden shadow-lg border border-gray-200 bg-white hover:shadow-2xl transition-all duration-300">
+            <img 
+              src={release.image} 
+              alt={release.imageAlt}
+              width="600"
+              height="450"
+              class="w-full max-h-[380px] object-contain group-hover:scale-[1.02] transition-transform duration-300"
+              loading="eager"
+            />
+            <div class="absolute inset-0 bg-brand-navy/0 group-hover:bg-brand-navy/10 transition-colors flex items-center justify-center pointer-events-none">
+              <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-brand-navy/90 text-white text-xs px-3 py-1.5 rounded-full shadow font-semibold">
+                Click to View High-Resolution Certificate
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2 space-y-4 text-xs md:text-sm">
+          <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-xs space-y-2">
+            <h4 class="font-bold text-brand-navy text-sm uppercase tracking-wider text-gray-500">Credential Verification Details</h4>
+            <div class="divide-y divide-gray-100 text-gray-700">
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Recipient:</span>
+                <span class="font-bold text-brand-navy">Rabbia Ashraf</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Curriculum:</span>
+                <span class="font-medium">Expanded IBT Training Course Content</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Instruction Length:</span>
+                <span class="font-medium text-emerald-700">40:01 Clock Hours</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Completed:</span>
+                <span>August 12, 2026</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 bg-blue-50/60 rounded-xl border border-blue-100 space-y-2">
+            <h5 class="font-bold text-brand-navy text-xs">Accredited Instructor &amp; Provider:</h5>
+            <p class="text-gray-700 text-xs m-0">
+              <strong>Dr. Jaime Flowers, Ph.D., BCBA #12-10032</strong><br />
+              Behavior Webinars, LLC — Approved Content Provider (ACP) for the International Behavior Analysis Organization (IBAO).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Body -->
+    <article class="prose max-w-none text-gray-700 space-y-6 text-base md:text-lg leading-relaxed">
+      <p>
+        <strong>GLOBAL PRACTICE &amp; TELEHEALTH</strong> — Rabbia Psychologist Child Development Services is proud to announce that principal clinical psychologist <strong>Rabbia Ashraf</strong> has completed the comprehensive 40-hour <strong>International Behavior Therapist (IBT) Training Course</strong> authorized by Behavior Webinars, LLC under the instruction of board-certified behavior analyst <strong>Dr. Jaime Flowers, Ph.D., BCBA</strong>.
+      </p>
+
+      <p>
+        The International Behavior Therapist (IBT) credential is an internationally recognized standard developed for practitioners who deliver direct behavioral intervention, skill acquisition programs, and parent-mediated behavioral support for neurodivergent children, including those on the autism spectrum or experiencing severe ADHD-related executive difficulties.
+      </p>
+
+      <blockquote class="border-l-4 border-brand-trust pl-5 italic text-gray-800 text-lg my-8 bg-brand-cream/60 p-6 rounded-r-xl shadow-xs">
+        “True behavioral support is never about forcing compliance or extinguishing harmless self-soothing behaviors. It is about understanding the communicative need underneath distress, equipping the child with functional language, and helping caregivers build calm, predictable environments.”
+        <footer class="mt-3 text-sm not-italic font-semibold text-brand-navy">— Rabbia Ashraf, Clinical Child Psychologist &amp; IBT Practitioner</footer>
+      </blockquote>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        Modern, Assent-Based Behavioral Therapy vs. Outdated Compliance Models
+      </h2>
+
+      <p>
+        Many families hold valid reservations about traditional behavioral interventions that historically prioritized rigid compliance over a child's emotional safety. Rabbia Ashraf's practice is rooted in modern, assent-based, and neurodiversity-affirming behavioral science:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-2.5 my-4">
+        <li><strong>Functional Behavior Assessment (FBA):</strong> Looking beyond surface behaviors (such as meltdowns, aggression, or school refusal) to decode sensory overwhelm, communication deficits, or unmet physical and emotional needs.</li>
+        <li><strong>Assent &amp; Autonomy:</strong> Respecting a child’s right to withdraw consent, self-advocate, and take sensory breaks, ensuring therapeutic sessions build trust rather than anxiety.</li>
+        <li><strong>Functional Communication Training (FCT):</strong> Teaching expressive verbal and non-verbal alternatives so a child no longer needs to resort to extreme distress behaviors to make their boundaries understood.</li>
+        <li><strong>Parent Coaching Over Clinic Seclusion:</strong> Empowering parents with between-session co-regulation scripts, de-escalation routines, and proactive environmental modifications that eliminate the triggers of meltdowns before they occur.</li>
+      </ul>
+
+      <!-- Key Clinical Takeaways Card -->
+      <div class="my-8 p-6 bg-[#FAF7F2] border border-[#E6DFD3] rounded-xl space-y-3">
+        <h3 class="text-xl font-bold text-brand-navy m-0">What This Milestone Delivers for Families:</h3>
+        <ul class="list-none p-0 m-0 space-y-2 text-sm text-gray-700">
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>International Clinical Rigor:</strong> 40:01 hours spanning measurement, assessment, skill acquisition, behavior reduction, documentation, and professional ethics.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Dual-Model Competency:</strong> Integration of clinical child psychology diagnostic insight with concrete behavioral task-analysis.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Global Telehealth Guidance:</strong> Accessible parent support for families across the UK, USA, Gulf countries, and Pakistan struggling with daily home routines, mealtime distress, and aggressive meltdowns.</span>
+          </li>
+        </ul>
+      </div>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        Integrating IBT with Comprehensive Psychological Care
+      </h2>
+
+      <p>
+        By uniting the <strong>International Behavior Therapist</strong> credential with gold-standard diagnostic instruments like the <strong>ADOS-2</strong> and <strong>VB-MAPP</strong>, Rabbia Ashraf provides an integrated continuum of pediatric care: from early observational screening to functional parent guidance and classroom behavioral support plans.
+      </p>
+
+      <div class="p-6 bg-gray-50 border border-gray-200 text-xs sm:text-sm mt-8 rounded-xl space-y-2">
+        <strong class="text-brand-navy block font-bold">Practice &amp; Accreditation Notice:</strong>
+        <p class="text-gray-600 m-0">
+          This 40-hour course fulfills the instructional training coursework requirements developed in alignment with the International Behavior Analysis Organization (IBAO) guidelines, delivered through Behavior Webinars, LLC.
+        </p>
+      </div>
+
+      <!-- Action Card -->
+      <div class="mt-10 p-6 sm:p-8 bg-brand-navy text-white rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Behavioral Guidance</span>
+          <h3 class="text-2xl font-bold text-white mb-1">Struggling with Daily Meltdowns or School Battles?</h3>
+          <p class="text-gray-300 text-sm m-0 max-w-lg">
+            Schedule an online parent coaching session to formulate a compassionate, evidence-based behavior support plan.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+          <a href="/book/" class="inline-block text-center bg-brand-trust text-white px-6 py-3.5 rounded-xl font-bold hover:bg-blue-600 transition-all shadow-md text-sm">
+            Book Behaviour Consultation
+          </a>
+          <a href="/press/" class="inline-block text-center bg-white/10 text-white border border-white/20 px-5 py-3.5 rounded-xl font-semibold hover:bg-white/20 transition-all text-sm">
+            All Press Releases
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Media Footer -->
+    <footer class="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-500">
+      <div class="flex flex-col sm:flex-row justify-between gap-6">
+        <div>
+          <h4 class="font-bold text-brand-navy text-xs uppercase tracking-wider mb-2">Media &amp; Clinical Inquiries</h4>
+          <p class="m-0 text-xs text-gray-600 leading-relaxed">
+            <strong>Rabbia Ashraf</strong>, MS Clinical Psychology, IBT Practitioner<br />
+            Founder, Rabbia Psychologist Child Development Services<br />
+            Email: <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-trust hover:underline">psychologistrabbia@gmail.com</a><br />
+            WhatsApp: <a href="https://wa.me/923364114002" class="text-brand-trust hover:underline">+92 336 4114002</a><br />
+            Website: <a href="https://www.rabbiapsychologist.com" class="text-brand-trust hover:underline">www.rabbiapsychologist.com</a>
+          </p>
+        </div>
+        <div class="sm:text-right">
+          <a href="/press/" class="text-xs font-bold text-brand-navy hover:text-brand-trust flex sm:justify-end items-center gap-1.5 transition-colors">
+            <span>← Back to Press Releases &amp; News</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": title,
+    "description": description,
+    "image": [
+      `https://www.rabbiapsychologist.com${release.image}`
+    ],
+    "datePublished": `${release.date}T10:00:00+05:00`,
+    "dateModified": `${release.date}T12:00:00+05:00`,
+    "author": {
+      "@type": "Person",
+      "name": "Rabbia Ashraf",
+      "jobTitle": "Clinical Child Psychologist & IBT Practitioner",
+      "url": "https://www.rabbiapsychologist.com/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rabbia Psychologist Child Development Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.rabbiapsychologist.com/logo-opt.png"
+      }
+    },
+    "mainEntityOfPage": canonicalURL
+  })} />
+</BaseLayout>

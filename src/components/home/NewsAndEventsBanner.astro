@@ -1,0 +1,110 @@
+---
+import { pressReleases } from '../../data/pressReleases';
+
+// Top highlight milestones for the interactive banner
+const highlightSlugs = [
+  'rabbia-ashraf-certified-ados-2-practitioner-autism-assessment',
+  'rabbia-ashraf-facilitator-6th-international-developmental-behavioral-pediatrics-symposium',
+  'rabbia-ashraf-international-behavior-therapist-ibt-certification',
+  'rabbia-ashraf-facilitates-autism-puberty-transition-seminar-umt',
+  'rabbia-ashraf-oral-presentation-adolescent-resilience-pediatric-conference',
+  'rabbia-ashraf-community-mental-health-youth-initiatives'
+];
+
+const bannerItems = pressReleases.filter(p => highlightSlugs.includes(p.slug));
+---
+
+<section class="relative z-20 py-8 bg-gradient-to-r from-[#07192C] via-[#0F2742] to-[#0A233F] text-white border-y border-white/10 overflow-hidden shadow-md">
+  <!-- Subtle ambient glow -->
+  <div class="absolute -right-20 -top-20 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
+    
+    <!-- Top Header Bar -->
+    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-6 pb-4 border-b border-white/10">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-500/20 text-red-300 border border-red-500/30 text-[11px] font-bold uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-red-400 animate-ping"></span>
+          Clinical News &amp; Events
+        </span>
+        <h2 class="text-sm sm:text-base font-bold text-white tracking-tight m-0">
+          Professional Activities, Facilitations &amp; Community Impact
+        </h2>
+      </div>
+
+      <a 
+        href="/press/" 
+        class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-gold hover:text-white transition-colors group"
+      >
+        <span>View Full Pressroom &amp; Certificates ({pressReleases.length})</span>
+        <span class="group-hover:translate-x-1 transition-transform">→</span>
+      </a>
+    </div>
+
+    <!-- Scrolling / Responsive Showcase Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      {bannerItems.slice(0, 3).map((item) => (
+        <a 
+          href={`/press/${item.slug}/`}
+          class="group relative bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/25 rounded-xl p-4 transition-all duration-300 flex items-center gap-4 hover:shadow-lg backdrop-blur-xs"
+        >
+          <!-- Certificate Thumbnail -->
+          <div class="w-20 h-20 rounded-lg bg-black/20 p-1 shrink-0 border border-white/10 overflow-hidden flex items-center justify-center">
+            <img 
+              src={item.image} 
+              alt={item.imageAlt}
+              width="80"
+              height="80"
+              class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Text Details -->
+          <div class="min-w-0 flex-grow">
+            <div class="flex items-center gap-2 text-[10px] text-gray-300 mb-1">
+              <span class="px-2 py-0.5 rounded bg-white/10 font-medium text-white/90">
+                {item.categoryLabel}
+              </span>
+              <span>•</span>
+              <time datetime={item.date}>{item.displayDate}</time>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-white group-hover:text-brand-gold transition-colors line-clamp-2 leading-snug m-0 mb-1">
+              {item.headline}
+            </h3>
+            <p class="text-[11px] text-gray-400 truncate m-0">
+              {item.institution}
+            </p>
+          </div>
+
+          <span class="text-gray-400 group-hover:text-brand-gold group-hover:translate-x-0.5 transition-all shrink-0">
+            →
+          </span>
+        </a>
+      ))}
+    </div>
+
+    <!-- Second Row (Quick Pills for Other Events) -->
+    <div class="mt-4 pt-4 border-t border-white/5 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-300">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-gray-400 text-[11px] font-semibold uppercase tracking-wider">Also In News:</span>
+        {bannerItems.slice(3).map((item) => (
+          <a 
+            href={`/press/${item.slug}/`}
+            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 hover:bg-white/15 border border-white/10 text-white/90 hover:text-white transition-all text-[11px]"
+          >
+            <span class="text-brand-gold font-bold">●</span>
+            <span class="truncate max-w-[200px] sm:max-w-xs">{item.title}</span>
+          </a>
+        ))}
+      </div>
+
+      <div class="text-[11px] text-gray-400 flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5 text-emerald-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+        <span>All Credentials Independently Verified</span>
+      </div>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,476 @@
+{
+  "trailingSlash": true,
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/booking",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/booking/",
+      "destination": "/book/",
+      "permanent": true
+    },
+    {
+      "source": "/child-psychologist-lahore",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/child-psychologist-lahore/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/parent-training-lahore",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/parent-training-lahore/",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/adhd-child-psychologist-lahore",
+      "destination": "/services/adhd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/adhd-child-psychologist-lahore/",
+      "destination": "/services/adhd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/autism-assessment-lahore",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/autism-assessment-lahore/",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/press/rabbia-ashraf-certified-ados-2-trainer-autism-assessment",
+      "destination": "/press/rabbia-ashraf-certified-ados-2-practitioner-autism-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/press/rabbia-ashraf-certified-ados-2-trainer-autism-assessment/",
+      "destination": "/press/rabbia-ashraf-certified-ados-2-practitioner-autism-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/school-iep-help",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
+      "source": "/school-iep-help/",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
+      "source": "/services/behavior-support-planning",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/services/behavior-support-planning/",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/online-parent-consultation-mena-gulf",
+      "destination": "/international-families/middle-east-gulf/",
+      "permanent": true
+    },
+    {
+      "source": "/online-parent-consultation-mena-gulf/",
+      "destination": "/international-families/middle-east-gulf/",
+      "permanent": true
+    },
+    {
+      "source": "/parent-training",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/parent-training/",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/school-iep-consultation",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
+      "source": "/services/school-iep-consultation/",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
+      "source": "/services/school-partnership",
+      "destination": "/school-partnerships/",
+      "permanent": true
+    },
+    {
+      "source": "/services/school-partnership/",
+      "destination": "/school-partnerships/",
+      "permanent": true
+    },
+    {
+      "source": "/online-parent-consultation-pakistan",
+      "destination": "/international-families/pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/online-parent-consultation-pakistan/",
+      "destination": "/international-families/pakistan/",
+      "permanent": true
+    },
+    {
+      "source": "/online-parent-consultation-australia",
+      "destination": "/international-families/australia/",
+      "permanent": true
+    },
+    {
+      "source": "/online-parent-consultation-australia/",
+      "destination": "/international-families/australia/",
+      "permanent": true
+    },
+    {
+      "source": "/providers",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/rabbia-ashraf",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/providers/rabbia-ashraf/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/rabbia-ashraf",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/rabbia-ashraf/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/provider",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/provider/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/find-support",
+      "destination": "/start-here/",
+      "permanent": true
+    },
+    {
+      "source": "/find-support/",
+      "destination": "/start-here/",
+      "permanent": true
+    },
+    {
+      "source": "/join-as-provider",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/join-as-provider/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/provider-scope-boundaries",
+      "destination": "/terms-and-disclaimer/",
+      "permanent": true
+    },
+    {
+      "source": "/provider-scope-boundaries/",
+      "destination": "/terms-and-disclaimer/",
+      "permanent": true
+    },
+    {
+      "source": "/global-consultation",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/global-consultation/",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/resources-vault",
+      "destination": "/resource-vault/",
+      "permanent": true
+    },
+    {
+      "source": "/resources-vault/",
+      "destination": "/resource-vault/",
+      "permanent": true
+    },
+    {
+      "source": "/free-resource",
+      "destination": "/free-downloads/",
+      "permanent": true
+    },
+    {
+      "source": "/free-resource/",
+      "destination": "/free-downloads/",
+      "permanent": true
+    },
+    {
+      "source": "/nri-families",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/nri-families/",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/non-resident-pakistani-families",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/non-resident-pakistani-families/",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/expat-pakistani-families",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/expat-pakistani-families/",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/gulf-families",
+      "destination": "/international-families/middle-east-gulf/",
+      "permanent": true
+    },
+    {
+      "source": "/gulf-families/",
+      "destination": "/international-families/middle-east-gulf/",
+      "permanent": true
+    },
+    {
+      "source": "/middle-east-families",
+      "destination": "/international-families/middle-east-gulf/",
+      "permanent": true
+    },
+    {
+      "source": "/middle-east-families/",
+      "destination": "/international-families/middle-east-gulf/",
+      "permanent": true
+    },
+    {
+      "source": "/overseas-pakistani-families",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/overseas-pakistani-families/",
+      "destination": "/international-families/overseas-pakistani-families/",
+      "permanent": true
+    },
+    {
+      "source": "/services/global-parent-consultation",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/global-parent-consultation/",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/autism-parent-guidance",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/autism-parent-guidance/",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/adhd-executive-function-support",
+      "destination": "/services/adhd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/adhd-executive-function-support/",
+      "destination": "/services/adhd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/psychological-assessment-local",
+      "destination": "/services/local-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/services/psychological-assessment-local/",
+      "destination": "/services/local-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/services/parent-consultation",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/parent-consultation/",
+      "destination": "/parent-support/",
+      "permanent": true
+    },
+    {
+      "source": "/asd-support",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/asd-support/",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/autism-support",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/autism-support/",
+      "destination": "/services/asd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/adhd-support",
+      "destination": "/services/adhd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/adhd-support/",
+      "destination": "/services/adhd-support/",
+      "permanent": true
+    },
+    {
+      "source": "/school-consultation",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
+      "source": "/school-consultation/",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
+      "source": "/behaviour-planning",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/behaviour-planning/",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/behavior-planning",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/behavior-planning/",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/local-assessment",
+      "destination": "/services/local-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/local-assessment/",
+      "destination": "/services/local-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/psychological-assessment",
+      "destination": "/services/local-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/psychological-assessment/",
+      "destination": "/services/local-assessment/",
+      "permanent": true
+    },
+    {
+      "source": "/parent-guidance-consultations",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/parent-guidance-consultations/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/between-session-support-programs",
+      "destination": "/between-session-programs/",
+      "permanent": true
+    },
+    {
+      "source": "/between-session-support-programs/",
+      "destination": "/between-session-programs/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/free-downloads",
+      "destination": "/free-downloads/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/free-downloads/",
+      "destination": "/free-downloads/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/resource-vault",
+      "destination": "/resource-vault/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/resource-vault/",
+      "destination": "/resource-vault/",
+      "permanent": true
+    }
+  ]
+}

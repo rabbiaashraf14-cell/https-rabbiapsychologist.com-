@@ -1,101 +1,264 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pressReleases } from '../../data/pressReleases';
+
+const release = pressReleases.find(p => p.slug === 'rabbia-ashraf-certified-ados-2-practitioner-autism-assessment')!;
+
 const title = "Rabbia Ashraf Attains International Accreditation as Certified ADOS-2 Clinical Practitioner";
 const description = "Clinical Child Psychologist Rabbia Ashraf achieves certified practitioner credentials in the ADOS-2 (Autism Diagnostic Observation Schedule, Second Edition), setting a benchmark for gold-standard autism evaluation and clinical fidelity.";
 const canonicalURL = "https://www.rabbiapsychologist.com/press/rabbia-ashraf-certified-ados-2-practitioner-autism-assessment/";
+const ogImage = release.image;
 ---
-<BaseLayout title={title} description={description} canonicalURL={canonicalURL}>
-  <div class="container mx-auto px-4 py-12 max-w-3xl bg-white shadow-sm rounded-xl my-12 border border-gray-100">
-    <article>
-      <header class="mb-8 border-b border-gray-100 pb-6">
-        <span class="inline-block px-3 py-1 bg-brand-sky/20 text-brand-navy text-xs font-semibold rounded-full mb-3 uppercase tracking-wider">
+
+<BaseLayout title={title} description={description} canonicalURL={canonicalURL} image={ogImage}>
+  <div class="bg-gradient-to-b from-brand-sky/15 via-white to-brand-cream/30 py-8 border-b border-gray-100">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <nav class="flex items-center gap-2 text-xs text-gray-500 mb-6">
+        <a href="/" class="hover:text-brand-navy transition-colors">Home</a>
+        <span>/</span>
+        <a href="/press/" class="hover:text-brand-navy transition-colors">Press Releases &amp; News</a>
+        <span>/</span>
+        <span class="text-brand-navy font-medium truncate">ADOS-2 Clinical Accreditation</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-3 py-1 bg-brand-trust text-white text-xs font-bold rounded-full uppercase tracking-wider">
           Official Press Release
         </span>
-        <h1 class="text-3xl md:text-4xl font-bold text-brand-navy mb-4 leading-tight">
-          Rabbia Ashraf Attains International Accreditation as Certified ADOS-2 Clinical Practitioner
-        </h1>
-        <h2 class="text-xl text-gray-600 mb-4 font-normal leading-relaxed">
-          The milestone credential reinforces Rabbia Psychologist Child Development Services as a regional and international center of clinical excellence for gold-standard autism observational assessment.
-        </h2>
-        <p class="text-sm text-gray-500 uppercase tracking-wide">
-          <time datetime="2026-10-18">October 18, 2026</time> • Lahore / Global
-        </p>
-      </header>
+        <span class="px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-semibold rounded-full">
+          Gold-Standard Autism Assessment
+        </span>
+        <span class="px-3 py-1 bg-blue-50 text-blue-800 text-xs font-medium rounded-full">
+          16 Clinical Hours
+        </span>
+      </div>
 
-      <div class="prose max-w-none text-gray-700 space-y-6 text-base md:text-lg leading-relaxed">
-        <p>
-          <strong>LAHORE & GLOBAL</strong> — Rabbia Psychologist Child Development Services today announced that its founder and principal clinical psychologist, <strong>Rabbia Ashraf</strong>, has achieved international certification as an <strong>ADOS-2 (Autism Diagnostic Observation Schedule, Second Edition) Certified Clinical Practitioner</strong>.
-        </p>
+      <h1 class="text-3xl md:text-5xl font-bold text-brand-navy mb-4 leading-tight tracking-tight">
+        Rabbia Ashraf Attains International Accreditation as Certified ADOS-2 Clinical Practitioner
+      </h1>
 
-        <p>
-          The ADOS-2 is globally recognized by pediatricians, clinical psychologists, and researchers as the clinical gold standard for observational assessment of Autism Spectrum Conditions across ages, developmental stages, and expressive language levels. Achieving certified practitioner status represents an advanced level of diagnostic fidelity, clinical observation skill, and inter-rater reliability.
-        </p>
+      <p class="text-lg md:text-xl text-gray-600 mb-6 font-normal leading-relaxed">
+        The milestone credential reinforces Rabbia Psychologist Child Development Services as a regional and international center of clinical excellence for gold-standard autism observational assessment.
+      </p>
 
-        <blockquote class="border-l-4 border-brand-trust pl-4 italic text-gray-800 text-lg my-6 bg-brand-cream/60 p-5 rounded-r-lg">
-          “An autism assessment should never be a tick-box exercise or an intimidating barrier for parents. Accurate, neurodiversity-affirming, and clinically rigorous observation with the ADOS-2 gives families a compassionate blueprint of how their child communicates, interacts, and perceives the world. Achieving certified practitioner accreditation allows us to evaluate children with unmatched fidelity and give parents clear, actionable roadmaps.”
-          <footer class="mt-2 text-sm not-italic font-semibold text-brand-navy">— Rabbia Ashraf, Clinical Child Psychologist & Certified ADOS-2 Practitioner</footer>
-        </blockquote>
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-gray-200/80 text-xs text-gray-500">
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-brand-navy">DATELINE: LAHORE, KANSAS CITY &amp; GLOBAL</span>
+          <span>•</span>
+          <time datetime={release.date}>{release.displayDate}</time>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-gray-400">Issued by:</span>
+          <span class="font-semibold text-brand-navy">Rabbia Psychologist Media Office</span>
+        </div>
+      </div>
+    </div>
+  </div>
 
-        <h3 class="text-2xl font-bold text-brand-navy mt-8 mb-3">Raising the Standard for Autism Evaluation & Assessment</h3>
-        <p>
-          With neurodevelopmental concerns rising globally and waiting lists often stretching up to 18 to 24 months, many families encounter inconsistent assessment quality, misinterpretations, or reports filled with incomprehensible jargon.
-        </p>
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- Certificate Visual Showcase Card -->
+    <div class="mb-12 bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden">
+      <div class="bg-brand-navy text-white px-6 py-3.5 flex flex-wrap items-center justify-between gap-2 text-xs font-medium">
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Clinical Verification Document: ADOS-2 Modules 1–4
+        </span>
+        <span class="text-gray-300">Autism Assessment KC • KU GAIN &amp; Mizzou Thompson Center</span>
+      </div>
+      <div class="p-6 md:p-8 bg-gray-50 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-full md:w-1/2 flex justify-center">
+          <a href={release.image} target="_blank" rel="noopener noreferrer" class="group relative block rounded-xl overflow-hidden shadow-lg border border-gray-200 bg-white hover:shadow-2xl transition-all duration-300">
+            <img 
+              src={release.image} 
+              alt={release.imageAlt}
+              width="600"
+              height="750"
+              class="w-full max-h-[460px] object-contain group-hover:scale-[1.02] transition-transform duration-300"
+              loading="eager"
+            />
+            <div class="absolute inset-0 bg-brand-navy/0 group-hover:bg-brand-navy/10 transition-colors flex items-center justify-center pointer-events-none">
+              <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-brand-navy/90 text-white text-xs px-3 py-1.5 rounded-full shadow font-semibold">
+                Click to View High-Resolution Letter
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2 space-y-4 text-xs md:text-sm">
+          <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-xs space-y-2">
+            <h4 class="font-bold text-brand-navy text-sm uppercase tracking-wider text-gray-500">Credential Verification Details</h4>
+            <div class="divide-y divide-gray-100 text-gray-700">
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Recipient:</span>
+                <span class="font-bold text-brand-navy">Rabbia Ashraf (Clinical Psychologist)</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Protocol:</span>
+                <span class="font-medium">ADOS-2 (Modules 1, 2, 3, and 4)</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Total Clinical Hours:</span>
+                <span class="font-medium text-emerald-700">16 Clock Hours</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Completion Date:</span>
+                <span>October 20, 2026</span>
+              </div>
+            </div>
+          </div>
 
-        <p>
-          As a Certified ADOS-2 Practitioner, Rabbia Ashraf provides specialized clinical services including:
-        </p>
+          <div class="p-4 bg-blue-50/60 rounded-xl border border-blue-100 space-y-2">
+            <h5 class="font-bold text-brand-navy text-xs">Training Authority Signatories:</h5>
+            <ul class="text-gray-600 text-xs space-y-1.5">
+              <li class="flex items-start gap-1.5">
+                <span class="text-brand-trust font-bold">✓</span>
+                <span><strong>Kourtney Nigh, Ph.D.</strong> — Lead Clinical Research Assessment Specialist &amp; Diagnostician, Director of GAIN, University of Kansas</span>
+              </li>
+              <li class="flex items-start gap-1.5">
+                <span class="text-brand-trust font-bold">✓</span>
+                <span><strong>Stephen M. Kanne, Ph.D., ABPP</strong> — Professor, Thompson Center for Autism &amp; Neurodevelopment, University of Missouri</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
 
-        <ul class="list-disc pl-6 space-y-2">
-          <li><strong>Gold-Standard Clinical Evaluation:</strong> Precise administration of ADOS-2 Modules across toddlers, non-verbal children, fluent adolescents, and nuanced presentations in girls and intellectually gifted youth.</li>
-          <li><strong>Inter-Rater Reliability & Diagnostic Fidelity:</strong> Standardized coding of behavioral presses that eliminates subjective bias and aligns with international multidisciplinary protocols.</li>
-          <li><strong>Translation for Families & Schools:</strong> Bridging the gap between dense diagnostic scores and actionable Individualized Education Programs (IEPs), sensory accommodations, and parent co-regulation strategies at home.</li>
+    <!-- Article Body -->
+    <article class="prose max-w-none text-gray-700 space-y-6 text-base md:text-lg leading-relaxed">
+      <p>
+        <strong>LAHORE &amp; GLOBAL</strong> — Rabbia Psychologist Child Development Services today announced that its founder and principal clinical child psychologist, <strong>Rabbia Ashraf</strong>, has completed intensive clinical training and achieved international certification as an <strong>ADOS-2 (Autism Diagnostic Observation Schedule, Second Edition) Certified Clinical Practitioner</strong>.
+      </p>
+
+      <p>
+        Sponsored and certified by <strong>Autism Assessment KC</strong> under the clinical supervision of leading American autism authorities—<strong>Dr. Kourtney Nigh, Ph.D.</strong> (University of Kansas Life Span Institute) and <strong>Prof. Stephen M. Kanne, Ph.D., ABPP</strong> (Thompson Center for Autism &amp; Neurodevelopment, University of Missouri)—this milestone sets an uncompromising clinical benchmark for autism evaluation across Pakistan and worldwide telehealth consultations.
+      </p>
+
+      <blockquote class="border-l-4 border-brand-trust pl-5 italic text-gray-800 text-lg my-8 bg-brand-cream/60 p-6 rounded-r-xl shadow-xs">
+        “An autism assessment should never be a tick-box exercise or an intimidating barrier for parents. Accurate, neurodiversity-affirming, and clinically rigorous observation with the ADOS-2 gives families a compassionate blueprint of how their child communicates, interacts, and perceives the world. Achieving certified practitioner accreditation allows us to evaluate children with unmatched fidelity and give parents clear, actionable roadmaps.”
+        <footer class="mt-3 text-sm not-italic font-semibold text-brand-navy">— Rabbia Ashraf, Clinical Child Psychologist &amp; Certified ADOS-2 Practitioner</footer>
+      </blockquote>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        The Clinical Gold Standard: Why ADOS-2 Matters for Families
+      </h2>
+
+      <p>
+        Across international clinical consensus guidelines—including the American Academy of Pediatrics (AAP) and the UK National Institute for Health and Care Excellence (NICE)—the <strong>ADOS-2</strong> is recognized as the clinical gold standard for observational autism assessment. Rather than relying solely on subjective questionnaires, the ADOS-2 utilizes standardized, semi-structured behavioral presses that elicit natural social interaction, communication, play, and imaginative behaviors.
+      </p>
+
+      <p>
+        With neurodevelopmental waiting lists stretching between 12 to 24 months in the NHS (UK), North America, and the Gulf, overseas Pakistani and international families frequently encounter inconsistent assessments or confusing private reports. By administering ADOS-2 Modules 1 through 4 with diagnostic fidelity, Rabbia Ashraf provides:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-2.5 my-4">
+        <li><strong>Full Developmental Span Coverage:</strong> Assessment from non-verbal toddlers (Module 1) through verbally fluent children (Module 3) and academically advanced adolescents and young adults (Module 4).</li>
+        <li><strong>Nuanced Presentation Detection:</strong> Deep clinical precision in identifying camouflaged or masked autism presentations in bright girls, quiet children, and twice-exceptional (2e) youth who frequently slip under traditional screening radars.</li>
+        <li><strong>Standardized Inter-Rater Reliability:</strong> Objective behavioral coding that eliminates personal bias, producing reports respected by multidisciplinary pediatricians, psychiatrists, and school SEND panels.</li>
+      </ul>
+
+      <!-- Key Clinical Takeaways Card -->
+      <div class="my-8 p-6 bg-[#FAF7F2] border border-[#E6DFD3] rounded-xl space-y-3">
+        <h3 class="text-xl font-bold text-brand-navy m-0">Key Highlights of this Accreditation:</h3>
+        <ul class="list-none p-0 m-0 space-y-2 text-sm text-gray-700">
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>16 Contact Clinical Hours:</strong> In-depth administration, coding algorithms, and diagnostic classification protocols.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Multidisciplinary Synthesis:</strong> Seamless integration with parent interviews (ADI-R), developmental histories, and sensory profiles.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Actionable Next Steps:</strong> Direct conversion of observational findings into Individualized Education Programs (IEP), school accommodations, and parent co-regulation strategies at home.</span>
+          </li>
         </ul>
+      </div>
 
-        <div class="p-6 bg-gray-50 border border-gray-200 text-sm mt-8 rounded-xl space-y-2">
-          <strong class="text-brand-navy block">Clinical Practice & Scope Note:</strong>
-          <p class="text-gray-600 m-0">
-            Rabbia Psychologist Child Development Services provides specialized clinical assessment, parent guidance, and developmental consultations. Formal diagnostic determinations are conducted in accordance with international ethical standards and multidisciplinary protocols. Online international consultations provide parent guidance, psychoeducation, and report review, complementing local medical and crisis care pathways.
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        Connecting Clinical Precision with Compassionate Parent Guidance
+      </h2>
+
+      <p>
+        Beyond formal clinical diagnosis, the ultimate objective of ADOS-2 observational evaluations is empowering parents. Rabbia Psychologist Child Development Services pairs clinical assessments with practical Between-Session Parent Guidance, speech delay vs autism differential triage, and school advocacy consultations.
+      </p>
+
+      <p>
+        Families in the UK, United States, Canada, Australia, UAE, Saudi Arabia, and Pakistan can schedule telehealth developmental consultations and second-opinion report reviews directly through the practice’s verified portal.
+      </p>
+
+      <div class="p-6 bg-gray-50 border border-gray-200 text-xs sm:text-sm mt-8 rounded-xl space-y-2">
+        <strong class="text-brand-navy block font-bold">Clinical Practice &amp; Governance Scope:</strong>
+        <p class="text-gray-600 m-0">
+          Rabbia Psychologist Child Development Services provides specialized developmental assessment, parent coaching, and clinical consultation. Comprehensive diagnostic evaluations adhere to international ethical standards and multidisciplinary frameworks. Telehealth consultations provide structured parent guidance and report review to assist families prior to or alongside local statutory health provisions.
+        </p>
+      </div>
+
+      <!-- Action Card -->
+      <div class="mt-10 p-6 sm:p-8 bg-brand-navy text-white rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Get In Touch</span>
+          <h3 class="text-2xl font-bold text-white mb-1">Book an Autism Assessment or Report Review</h3>
+          <p class="text-gray-300 text-sm m-0 max-w-lg">
+            Consult directly with Certified ADOS-2 Practitioner Rabbia Ashraf. No GP referral required. Flexible online appointment slots available.
           </p>
         </div>
-
-        <div class="mt-10 p-6 bg-brand-navy text-white rounded-xl flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h4 class="text-xl font-bold mb-1">Book an Autism Assessment Consultation</h4>
-            <p class="text-gray-300 text-sm m-0">Inquire about ADOS-2 clinical assessments, developmental evaluations, or parent report reviews.</p>
-          </div>
-          <a href="/book/" class="inline-block bg-brand-trust text-white px-6 py-3 rounded-lg font-bold hover:bg-blue-600 transition-colors shrink-0 shadow-md">
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+          <a href="/book/" class="inline-block text-center bg-brand-trust text-white px-6 py-3.5 rounded-xl font-bold hover:bg-blue-600 transition-all shadow-md text-sm">
             Schedule Consultation
+          </a>
+          <a href="/press/" class="inline-block text-center bg-white/10 text-white border border-white/20 px-5 py-3.5 rounded-xl font-semibold hover:bg-white/20 transition-all text-sm">
+            All Press Releases
           </a>
         </div>
       </div>
-
-      <footer class="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-500">
-        <p><strong>Media & Clinical Inquiries:</strong><br />
-        Rabbia Ashraf, Clinical Psychologist<br />
-        Rabbia Psychologist Child Development Services<br />
-        Email: <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-trust underline">psychologistrabbia@gmail.com</a><br />
-        Website: <a href="https://www.rabbiapsychologist.com" class="text-brand-trust underline">www.rabbiapsychologist.com</a></p>
-      </footer>
     </article>
+
+    <!-- Media Footer -->
+    <footer class="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-500">
+      <div class="flex flex-col sm:flex-row justify-between gap-6">
+        <div>
+          <h4 class="font-bold text-brand-navy text-xs uppercase tracking-wider mb-2">Media &amp; Professional Inquiries</h4>
+          <p class="m-0 text-xs text-gray-600 leading-relaxed">
+            <strong>Rabbia Ashraf</strong>, MS Clinical Psychology, Certified ADOS-2 Practitioner<br />
+            Founder, Rabbia Psychologist Child Development Services<br />
+            Email: <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-trust hover:underline">psychologistrabbia@gmail.com</a><br />
+            WhatsApp: <a href="https://wa.me/923364114002" class="text-brand-trust hover:underline">+92 336 4114002</a><br />
+            Website: <a href="https://www.rabbiapsychologist.com" class="text-brand-trust hover:underline">www.rabbiapsychologist.com</a>
+          </p>
+        </div>
+        <div class="sm:text-right">
+          <a href="/press/" class="text-xs font-bold text-brand-navy hover:text-brand-trust flex sm:justify-end items-center gap-1.5 transition-colors">
+            <span>← Back to Press Releases &amp; News</span>
+          </a>
+        </div>
+      </div>
+    </footer>
   </div>
 
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@type": "NewsArticle",
-    "headline": "Rabbia Ashraf Attains International Accreditation as Certified ADOS-2 Clinical Practitioner",
+    "headline": title,
     "description": description,
-    "datePublished": "2026-10-18T18:00:00+05:00",
-    "dateModified": "2026-10-18T20:00:00+05:00",
+    "image": [
+      `https://www.rabbiapsychologist.com${release.image}`
+    ],
+    "datePublished": `${release.date}T10:00:00+05:00`,
+    "dateModified": `${release.date}T12:00:00+05:00`,
     "author": {
       "@type": "Person",
       "name": "Rabbia Ashraf",
-      "jobTitle": "Clinical Psychologist & Certified ADOS-2 Practitioner",
+      "jobTitle": "Clinical Child Psychologist & Certified ADOS-2 Practitioner",
       "url": "https://www.rabbiapsychologist.com/about/"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Rabbia Psychologist Child Development Services",
-      "url": "https://www.rabbiapsychologist.com"
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.rabbiapsychologist.com/logo-opt.png"
+      }
     },
     "mainEntityOfPage": canonicalURL
   })} />

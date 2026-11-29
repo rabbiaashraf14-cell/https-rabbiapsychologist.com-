@@ -26,11 +26,14 @@ if (city.reviewStatus !== 'completed' && city.reviewStatus !== 'approved') {
           Clinical Review &amp; Local Accuracy Verification
         </p>
         <p class="text-xs text-[#18222C]/65">
-          Reviewed and verified by 
+          Reviewed and verified by{' '}
           <a href="/credentials/" class="font-semibold text-[#0A233F] hover:text-[#2F6352] underline underline-offset-2">
             Rabbia Ashraf (MS Clinical Psychology, ADOS-2 Certified)
-          </a> 
+          </a>{' '}
           for local neurodevelopmental context in {city.cityName}, {city.countryName}.
+          <span class="block sm:inline sm:ml-1 text-[#2F6352] font-medium">
+            &bull; Last Clinically Reviewed: <time itemprop="lastReviewed" datetime="2026-11-29">November 2026</time>
+          </span>
         </p>
       </div>
 

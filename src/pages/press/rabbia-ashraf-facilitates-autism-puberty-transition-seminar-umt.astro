@@ -1,0 +1,238 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pressReleases } from '../../data/pressReleases';
+
+const release = pressReleases.find(p => p.slug === 'rabbia-ashraf-facilitates-autism-puberty-transition-seminar-umt')!;
+
+const title = "Rabbia Ashraf Awarded Facilitator Honors at Seminar on 'Autism & Puberty: A Less-Explored Transition'";
+const description = "Clinical child psychologist Rabbia Ashraf receives official Facilitator certificate for leading discussions on adolescent neurodevelopment, pubertal bodily changes, and emotional regulation at UMT and Children's Hospital Lahore.";
+const canonicalURL = "https://www.rabbiapsychologist.com/press/rabbia-ashraf-facilitates-autism-puberty-transition-seminar-umt/";
+const ogImage = release.image;
+---
+
+<BaseLayout title={title} description={description} canonicalURL={canonicalURL} image={ogImage}>
+  <div class="bg-gradient-to-b from-brand-sky/15 via-white to-brand-cream/30 py-8 border-b border-gray-100">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <nav class="flex items-center gap-2 text-xs text-gray-500 mb-6">
+        <a href="/" class="hover:text-brand-navy transition-colors">Home</a>
+        <span>/</span>
+        <a href="/press/" class="hover:text-brand-navy transition-colors">Press Releases &amp; News</a>
+        <span>/</span>
+        <span class="text-brand-navy font-medium truncate">Autism &amp; Puberty Seminar Facilitator</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-3 py-1 bg-brand-trust text-white text-xs font-bold rounded-full uppercase tracking-wider">
+          Official Press Release
+        </span>
+        <span class="px-3 py-1 bg-indigo-100 text-indigo-900 text-xs font-semibold rounded-full">
+          Adolescent Neurodiversity
+        </span>
+        <span class="px-3 py-1 bg-amber-50 text-amber-900 text-xs font-medium rounded-full">
+          Certificate of Facilitator
+        </span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-bold text-brand-navy mb-4 leading-tight tracking-tight">
+        Autism &amp; Puberty: Rabbia Ashraf Facilitates Landmark Seminar on Adolescent Neurodevelopment
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-600 mb-6 font-normal leading-relaxed">
+        Academic collaboration between University of Management and Technology (UMT) and The Children’s Hospital Lahore tackles the neglected biological and psychosocial crossroads of neurodivergent youth.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-gray-200/80 text-xs text-gray-500">
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-brand-navy">DATELINE: UMT CAMPUS, LAHORE</span>
+          <span>•</span>
+          <time datetime={release.date}>{release.displayDate}</time>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-gray-400">Collaborating Institutions:</span>
+          <span class="font-semibold text-brand-navy">UMT &amp; UCHS The Children's Hospital</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- Certificate Visual Showcase Card -->
+    <div class="mb-12 bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden">
+      <div class="bg-[#0F2742] text-white px-6 py-3.5 flex flex-wrap items-center justify-between gap-2 text-xs font-medium">
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Certificate of Facilitator: Autism &amp; Puberty Seminar
+        </span>
+        <span class="text-gray-300">University of Management &amp; Technology • UCHS</span>
+      </div>
+      <div class="p-6 md:p-8 bg-gray-50 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-full md:w-1/2 flex justify-center">
+          <a href={release.image} target="_blank" rel="noopener noreferrer" class="group relative block rounded-xl overflow-hidden shadow-lg border border-gray-200 bg-white hover:shadow-2xl transition-all duration-300">
+            <img 
+              src={release.image} 
+              alt={release.imageAlt}
+              width="600"
+              height="410"
+              class="w-full max-h-[380px] object-contain group-hover:scale-[1.02] transition-transform duration-300"
+              loading="eager"
+            />
+            <div class="absolute inset-0 bg-brand-navy/0 group-hover:bg-brand-navy/10 transition-colors flex items-center justify-center pointer-events-none">
+              <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-brand-navy/90 text-white text-xs px-3 py-1.5 rounded-full shadow font-semibold">
+                Click to View High-Resolution Certificate
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2 space-y-4 text-xs md:text-sm">
+          <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-xs space-y-2">
+            <h4 class="font-bold text-brand-navy text-sm uppercase tracking-wider text-gray-500">Seminar Facilitator Details</h4>
+            <div class="divide-y divide-gray-100 text-gray-700">
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Awarded To:</span>
+                <span class="font-bold text-brand-navy">Rabbia Ashraf</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Seminar Title:</span>
+                <span class="font-medium">Autism &amp; Puberty: A Less-Explored Transition</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Date:</span>
+                <span>04 June 2024</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Venue:</span>
+                <span>UMT Department of Education</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 bg-indigo-50/60 rounded-xl border border-indigo-100 space-y-2">
+            <h5 class="font-bold text-brand-navy text-xs">University Signatories:</h5>
+            <ul class="text-gray-600 text-xs space-y-1.5">
+              <li><strong>Dr. Amna Arif</strong> — Organizer, Associate Professor at UMT</li>
+              <li><strong>Prof. Dr. Rizwan Akram Rana</strong> — Chairman, Department of Education, UMT</li>
+              <li><strong>Prof. Dr. Masood Sadiq</strong> — Vice Chancellor, UCHS, The Children’s Hospital Lahore</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Body -->
+    <article class="prose max-w-none text-gray-700 space-y-6 text-base md:text-lg leading-relaxed">
+      <p>
+        <strong>LAHORE</strong> — The Department of Education at the <strong>University of Management and Technology (UMT)</strong> in academic partnership with the <strong>University of Child Health Sciences (UCHS), The Children’s Hospital Lahore</strong>, hosted a landmark clinical and educational seminar titled <em>“Autism &amp; Puberty : A Less – Explored Transition.”</em>
+      </p>
+
+      <p>
+        Clinical psychologist <strong>Rabbia Ashraf</strong> was awarded the <strong>Certificate of Facilitator</strong> for spearheading clinical discussions, psychoeducational strategies, and practical toolkits for parents and educators navigating the challenging intersection of neurodevelopmental conditions and adolescence.
+      </p>
+
+      <blockquote class="border-l-4 border-brand-trust pl-5 italic text-gray-800 text-lg my-8 bg-brand-cream/60 p-6 rounded-r-xl shadow-xs">
+        “Puberty is challenging for every child, but for an autistic young person, sensory sensations change overnight, social expectations become drastically complex, and communication demands multiply. Families desperately need practical, shame-free guidance to navigate this critical transition with dignity.”
+        <footer class="mt-3 text-sm not-italic font-semibold text-brand-navy">— Rabbia Ashraf, Clinical Child Psychologist &amp; Seminar Facilitator</footer>
+      </blockquote>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        Unpacking the "Less-Explored" Transition
+      </h2>
+
+      <p>
+        While early childhood intervention in autism receives significant public attention, the transition through puberty remains one of the most underserved periods in developmental healthcare. As autistic children enter adolescence, rapid hormonal shifts, somatic bodily changes, and heightened emotional reactivity frequently trigger:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-2.5 my-4">
+        <li><strong>Sudden Sensory Vulnerabilities:</strong> Heightened tactile sensitivity to new fabrics, body changes, hygiene products, and crowded high-school corridors.</li>
+        <li><strong>Camouflaging &amp; Burnout:</strong> Increased peer pressure and masking of autistic traits leading to severe after-school restraint collapse or depressive episodes.</li>
+        <li><strong>Privacy &amp; Social Boundaries:</strong> The urgent need for concrete, explicit psychoeducation on personal safety, bodily consent, privacy rules, and emotional expression.</li>
+        <li><strong>Executive Functioning Stress:</strong> Navigating multiple classroom changes, independent homework schedules, and unpredictable adolescent peer dynamics.</li>
+      </ul>
+
+      <!-- Key Insights Card -->
+      <div class="my-8 p-6 bg-[#FAF7F2] border border-[#E6DFD3] rounded-xl space-y-3">
+        <h3 class="text-xl font-bold text-brand-navy m-0">Practical Clinical Strategies Shared by Rabbia Ashraf:</h3>
+        <ul class="list-none p-0 m-0 space-y-2 text-sm text-gray-700">
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Visual Anatomy &amp; Privacy Maps:</strong> Concrete, literal social stories that clarify bodily autonomy without euphemisms or ambiguity.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>De-Escalation over Punishment:</strong> Educating parents and secondary school teachers to recognize adolescent shutdown vs defiance.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Hygiene Routine Checklists:</strong> Low-friction, sensory-friendly routines for deodorant, shaving, menstruation, and self-care.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Action Card -->
+      <div class="mt-10 p-6 sm:p-8 bg-brand-navy text-white rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Adolescent Guidance</span>
+          <h3 class="text-2xl font-bold text-white mb-1">Navigating Puberty or High-School Anxiety?</h3>
+          <p class="text-gray-300 text-sm m-0 max-w-lg">
+            Consult directly with Rabbia Ashraf for adolescent neurodiversity coaching and parent transition strategies.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+          <a href="/book/" class="inline-block text-center bg-brand-trust text-white px-6 py-3.5 rounded-xl font-bold hover:bg-blue-600 transition-all shadow-md text-sm">
+            Book Adolescent Session
+          </a>
+          <a href="/press/" class="inline-block text-center bg-white/10 text-white border border-white/20 px-5 py-3.5 rounded-xl font-semibold hover:bg-white/20 transition-all text-sm">
+            All Press Releases
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Media Footer -->
+    <footer class="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-500">
+      <div class="flex flex-col sm:flex-row justify-between gap-6">
+        <div>
+          <h4 class="font-bold text-brand-navy text-xs uppercase tracking-wider mb-2">Media &amp; Clinical Inquiries</h4>
+          <p class="m-0 text-xs text-gray-600 leading-relaxed">
+            <strong>Rabbia Ashraf</strong>, MS Clinical Psychology<br />
+            Founder, Rabbia Psychologist Child Development Services<br />
+            Email: <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-trust hover:underline">psychologistrabbia@gmail.com</a><br />
+            WhatsApp: <a href="https://wa.me/923364114002" class="text-brand-trust hover:underline">+92 336 4114002</a><br />
+            Website: <a href="https://www.rabbiapsychologist.com" class="text-brand-trust hover:underline">www.rabbiapsychologist.com</a>
+          </p>
+        </div>
+        <div class="sm:text-right">
+          <a href="/press/" class="text-xs font-bold text-brand-navy hover:text-brand-trust flex sm:justify-end items-center gap-1.5 transition-colors">
+            <span>← Back to Press Releases &amp; News</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": title,
+    "description": description,
+    "image": [
+      `https://www.rabbiapsychologist.com${release.image}`
+    ],
+    "datePublished": `${release.date}T10:00:00+05:00`,
+    "dateModified": `${release.date}T12:00:00+05:00`,
+    "author": {
+      "@type": "Person",
+      "name": "Rabbia Ashraf",
+      "jobTitle": "Clinical Child Psychologist & Seminar Facilitator",
+      "url": "https://www.rabbiapsychologist.com/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rabbia Psychologist Child Development Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.rabbiapsychologist.com/logo-opt.png"
+      }
+    },
+    "mainEntityOfPage": canonicalURL
+  })} />
+</BaseLayout>

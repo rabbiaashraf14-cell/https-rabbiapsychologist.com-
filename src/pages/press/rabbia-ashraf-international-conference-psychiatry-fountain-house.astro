@@ -1,0 +1,223 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pressReleases } from '../../data/pressReleases';
+
+const release = pressReleases.find(p => p.slug === 'rabbia-ashraf-international-conference-psychiatry-fountain-house')!;
+
+const title = "Rabbia Ashraf Represents Clinical Psychology at International Conference on Psychiatry & Rehabilitation";
+const description = "Clinical psychologist Rabbia Ashraf participates in the International Conference on Psychiatry at Fountain House Lahore in collaboration with the World Psychiatric Association (WPA).";
+const canonicalURL = "https://www.rabbiapsychologist.com/press/rabbia-ashraf-international-conference-psychiatry-fountain-house/";
+const ogImage = release.image;
+---
+
+<BaseLayout title={title} description={description} canonicalURL={canonicalURL} image={ogImage}>
+  <div class="bg-gradient-to-b from-brand-sky/15 via-white to-brand-cream/30 py-8 border-b border-gray-100">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <nav class="flex items-center gap-2 text-xs text-gray-500 mb-6">
+        <a href="/" class="hover:text-brand-navy transition-colors">Home</a>
+        <span>/</span>
+        <a href="/press/" class="hover:text-brand-navy transition-colors">Press Releases &amp; News</a>
+        <span>/</span>
+        <span class="text-brand-navy font-medium truncate">International Psychiatry Conference</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-3 py-1 bg-brand-trust text-white text-xs font-bold rounded-full uppercase tracking-wider">
+          Official Press Release
+        </span>
+        <span class="px-3 py-1 bg-purple-100 text-purple-900 text-xs font-semibold rounded-full">
+          Psychiatric Rehabilitation
+        </span>
+        <span class="px-3 py-1 bg-emerald-50 text-emerald-800 text-xs font-medium rounded-full">
+          World Psychiatric Association (WPA)
+        </span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-bold text-brand-navy mb-4 leading-tight tracking-tight">
+        Fountain House &amp; World Psychiatric Association: Rabbia Ashraf at International Conference
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-600 mb-6 font-normal leading-relaxed">
+        Four-day international gathering in Lahore explores the Clubhouse Model, innovations in community mental health, and diverse multidisciplinary psychiatric treatment paradigms.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-gray-200/80 text-xs text-gray-500">
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-brand-navy">DATELINE: FOUNTAIN HOUSE, LAHORE</span>
+          <span>•</span>
+          <time datetime={release.date}>{release.displayDate}</time>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-gray-400">Convened by:</span>
+          <span class="font-semibold text-brand-navy">Fountain House &amp; WPA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- Certificate Visual Showcase Card -->
+    <div class="mb-12 bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden">
+      <div class="bg-brand-navy text-white px-6 py-3.5 flex flex-wrap items-center justify-between gap-2 text-xs font-medium">
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Certificate of Participation: International Conference on Psychiatry
+        </span>
+        <span class="text-gray-300">Fountain House Lahore • World Psychiatric Association</span>
+      </div>
+      <div class="p-6 md:p-8 bg-gray-50 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-full md:w-1/2 flex justify-center">
+          <a href={release.image} target="_blank" rel="noopener noreferrer" class="group relative block rounded-xl overflow-hidden shadow-lg border border-gray-200 bg-white hover:shadow-2xl transition-all duration-300">
+            <img 
+              src={release.image} 
+              alt={release.imageAlt}
+              width="600"
+              height="440"
+              class="w-full max-h-[380px] object-contain group-hover:scale-[1.02] transition-transform duration-300"
+              loading="eager"
+            />
+            <div class="absolute inset-0 bg-brand-navy/0 group-hover:bg-brand-navy/10 transition-colors flex items-center justify-center pointer-events-none">
+              <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-brand-navy/90 text-white text-xs px-3 py-1.5 rounded-full shadow font-semibold">
+                Click to View High-Resolution Certificate
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2 space-y-4 text-xs md:text-sm">
+          <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-xs space-y-2">
+            <h4 class="font-bold text-brand-navy text-sm uppercase tracking-wider text-gray-500">Conference Credential Details</h4>
+            <div class="divide-y divide-gray-100 text-gray-700">
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Presented To:</span>
+                <span class="font-bold text-brand-navy">Rabbia Ashraf</span>
+              </div>
+              <div class="py-1.5 flex flex-col">
+                <span class="text-gray-500">Event:</span>
+                <span class="font-medium text-brand-navy mt-0.5">International Conference on Psychiatry (Club House Model)</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Dates:</span>
+                <span>29th July – 1st August, 2021</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Venue:</span>
+                <span>Fountain House, Lahore</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 bg-purple-50/60 rounded-xl border border-purple-100 space-y-2">
+            <h5 class="font-bold text-brand-navy text-xs">Conference Leadership Signatories:</h5>
+            <ul class="text-gray-600 text-xs space-y-1.5">
+              <li><strong>Dr. Afzal Javed</strong> — President, World Psychiatric Association (WPA)</li>
+              <li><strong>Prof. M. Nasar Sayed Khan</strong> — Chairman Organizing Committee</li>
+              <li><strong>Prof. Khalid Mufti</strong> — Chairman Scientific Committee</li>
+              <li><strong>Prof. Imran Haider</strong> — Chairman Scientific Committee</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Body -->
+    <article class="prose max-w-none text-gray-700 space-y-6 text-base md:text-lg leading-relaxed">
+      <p>
+        <strong>LAHORE</strong> — The <strong>International Conference on Psychiatry</strong> was convened at <strong>Fountain House Lahore</strong> under the theme <em>“Club House Model, Innovations &amp; Diversity in Mental Health Treatment,”</em> bringing together global psychiatric authorities under the presidency of <strong>Dr. Afzal Javed</strong>, President of the <strong>World Psychiatric Association (WPA)</strong>.
+      </p>
+
+      <p>
+        Clinical psychologist <strong>Rabbia Ashraf</strong> participated actively in this 4-day international scientific congress, which examined psychosocial rehabilitation models, community integration for chronic mental health patients, and the bridging of clinical psychology with institutional psychiatry.
+      </p>
+
+      <blockquote class="border-l-4 border-brand-trust pl-5 italic text-gray-800 text-lg my-8 bg-brand-cream/60 p-6 rounded-r-xl shadow-xs">
+        “Mental healthcare thrives when communities replace isolation with belonging. The Clubhouse Model taught us that dignified work, social belonging, and clinical compassion are inseparable pillars of long-term healing.”
+        <footer class="mt-3 text-sm not-italic font-semibold text-brand-navy">— Rabbia Ashraf, Clinical Psychologist</footer>
+      </blockquote>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        The Clubhouse Model: Lessons in De-Institutionalization
+      </h2>
+
+      <p>
+        The Clubhouse Model represents a humane alternative to cold psychiatric institutionalization. Originating in New York, the philosophy posits that individuals with psychological and psychiatric vulnerabilities recover best when they participate as active members in shared daily tasks, vocational programs, and community responsibilities.
+      </p>
+
+      <p>
+        Key paradigms reinforced during this international conference included:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-2.5 my-4">
+        <li><strong>Ecosystemic Mental Health:</strong> Moving away from acute symptom suppression toward long-term quality of life, employment dignity, and familial acceptance.</li>
+        <li><strong>Cross-Disciplinary Synergy:</strong> Establishing collaborative communication pathways between prescribing psychiatrists and treating clinical psychologists.</li>
+        <li><strong>Stigma Reduction:</strong> Grassroots community engagement to eradicate cultural shame surrounding mental illness in South Asia.</li>
+      </ul>
+
+      <!-- Action Card -->
+      <div class="mt-10 p-6 sm:p-8 bg-brand-navy text-white rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Mental Health Care</span>
+          <h3 class="text-2xl font-bold text-white mb-1">Holistic, Compassionate Psychological Guidance</h3>
+          <p class="text-gray-300 text-sm m-0 max-w-lg">
+            Consult with Rabbia Ashraf for evidence-informed clinical guidance and neurodiversity-affirming care.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+          <a href="/book/" class="inline-block text-center bg-brand-trust text-white px-6 py-3.5 rounded-xl font-bold hover:bg-blue-600 transition-all shadow-md text-sm">
+            Book Consultation
+          </a>
+          <a href="/press/" class="inline-block text-center bg-white/10 text-white border border-white/20 px-5 py-3.5 rounded-xl font-semibold hover:bg-white/20 transition-all text-sm">
+            All Press Releases
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Media Footer -->
+    <footer class="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-500">
+      <div class="flex flex-col sm:flex-row justify-between gap-6">
+        <div>
+          <h4 class="font-bold text-brand-navy text-xs uppercase tracking-wider mb-2">Media &amp; Professional Inquiries</h4>
+          <p class="m-0 text-xs text-gray-600 leading-relaxed">
+            <strong>Rabbia Ashraf</strong>, MS Clinical Psychology<br />
+            Founder, Rabbia Psychologist Child Development Services<br />
+            Email: <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-trust hover:underline">psychologistrabbia@gmail.com</a><br />
+            WhatsApp: <a href="https://wa.me/923364114002" class="text-brand-trust hover:underline">+92 336 4114002</a><br />
+            Website: <a href="https://www.rabbiapsychologist.com" class="text-brand-trust hover:underline">www.rabbiapsychologist.com</a>
+          </p>
+        </div>
+        <div class="sm:text-right">
+          <a href="/press/" class="text-xs font-bold text-brand-navy hover:text-brand-trust flex sm:justify-end items-center gap-1.5 transition-colors">
+            <span>← Back to Press Releases &amp; News</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": title,
+    "description": description,
+    "image": [
+      `https://www.rabbiapsychologist.com${release.image}`
+    ],
+    "datePublished": `${release.date}T10:00:00+05:00`,
+    "dateModified": `${release.date}T12:00:00+05:00`,
+    "author": {
+      "@type": "Person",
+      "name": "Rabbia Ashraf",
+      "jobTitle": "Clinical Child Psychologist",
+      "url": "https://www.rabbiapsychologist.com/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rabbia Psychologist Child Development Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.rabbiapsychologist.com/logo-opt.png"
+      }
+    },
+    "mainEntityOfPage": canonicalURL
+  })} />
+</BaseLayout>

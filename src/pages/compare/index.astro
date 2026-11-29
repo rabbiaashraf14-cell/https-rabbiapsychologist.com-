@@ -12,7 +12,13 @@ const breadcrumbs = [
   { name: 'Clinical Comparisons', href: '/compare/' }
 ];
 
-const categories = ['All', 'Diagnostic & Symptoms', 'Assessment & Testing', 'Therapies & Interventions'];
+const categories = ['All', 'Diagnostic & Symptoms', 'Assessment & Testing', 'Therapies & Interventions', 'Regional Care Pathways'];
+
+function getRegionGroup(slug: string, category: string) {
+  if (category !== 'Regional Care Pathways') return 'clinical';
+  if (slug.includes('singapore')) return 'singapore';
+  return 'saudi-arabia';
+}
 ---
 
 <BaseLayout canonicalURL={canonicalURL} title={title} description={description}>
@@ -49,10 +55,29 @@ const categories = ['All', 'Diagnostic & Symptoms', 'Assessment & Testing', 'The
       </div>
     </section>
 
+    <!-- Filter Tabs -->
+    <div class="flex flex-wrap justify-center gap-2 mb-8" id="compare-filters">
+      <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brand-navy text-white transition-all cursor-pointer">
+        All ({comparisons.length})
+      </button>
+      <button type="button" data-filter="clinical" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-brand-navy border border-gray-200 hover:border-brand-navy transition-all cursor-pointer">
+        Clinical &amp; Diagnostic
+      </button>
+      <button type="button" data-filter="saudi-arabia" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-brand-navy border border-gray-200 hover:border-brand-navy transition-all cursor-pointer">
+        Saudi Arabia (All 15 Cities)
+      </button>
+      <button type="button" data-filter="singapore" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white text-brand-navy border border-gray-200 hover:border-brand-navy transition-all cursor-pointer">
+        Singapore
+      </button>
+    </div>
+
     <!-- Comparison Cards Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16" id="compare-grid">
       {comparisons.map(item => (
-        <article class="bg-white rounded-3xl border border-gray-200/90 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group">
+        <article
+          data-group={getRegionGroup(item.slug, item.category)}
+          class="compare-card bg-white rounded-3xl border border-gray-200/90 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group"
+        >
           <div class="relative aspect-video overflow-hidden bg-gray-100">
             <img 
               src={item.heroImage} 
@@ -121,4 +146,26 @@ const categories = ['All', 'Diagnostic & Symptoms', 'Assessment & Testing', 'The
       </div>
     </div>
   </div>
+
+  <script is:inline>
+    (() => {
+      const buttons = document.querySelectorAll('#compare-filters .filter-btn');
+      const cards = document.querySelectorAll('#compare-grid .compare-card');
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          buttons.forEach((b) => {
+            b.classList.remove('bg-brand-navy', 'text-white');
+            b.classList.add('bg-white', 'text-brand-navy', 'border', 'border-gray-200');
+          });
+          btn.classList.add('bg-brand-navy', 'text-white');
+          btn.classList.remove('bg-white', 'text-brand-navy', 'border', 'border-gray-200');
+          cards.forEach((card) => {
+            const group = card.getAttribute('data-group');
+            card.style.display = filter === 'all' || group === filter ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
 </BaseLayout>

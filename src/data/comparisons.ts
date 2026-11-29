@@ -2,7 +2,7 @@ export interface ComparisonItem {
   slug: string;
   title: string;
   metaDescription: string;
-  category: 'Diagnostic & Symptoms' | 'Assessment & Testing' | 'Therapies & Interventions';
+  category: 'Diagnostic & Symptoms' | 'Assessment & Testing' | 'Therapies & Interventions' | 'Regional Care Pathways';
   badgeText: string;
   readTime: string;
   evidenceGrade: string;
@@ -143,7 +143,7 @@ export const comparisons: ComparisonItem[] = [
         answer: 'No. Sensory integration therapy addresses nervous system regulation and sensory modulation. While it can substantially reduce the physical restlessness that distracts an ADHD child, it does not replace executive function coaching, environmental scaffolding, or medical management.'
       }
     ],
-    heroImage: '/_astro/missed-autism-adhd-in-bright-girls-and-quiet-children.jpg'
+    heroImage: '/images/blog/adhd-vs-hyperactivity-hero.jpg'
   },
   {
     slug: 'autism-meltdown-vs-temper-tantrum',
@@ -241,7 +241,7 @@ export const comparisons: ComparisonItem[] = [
         answer: 'You cannot abruptly "stop" an active meltdown because stress hormones (adrenaline and cortisol) must metabolize out of the bloodstream. The fastest resolution occurs when adults adopt a "Low Arousal" approach: silence, dimming lights, stepping back to give space, and ensuring physical safety.'
       }
     ],
-    heroImage: '/_astro/tantrum-vs-meltdown-what-is-the-difference.webp'
+    heroImage: '/images/blog/screen-time-hero.jpg'
   },
   {
     slug: 'speech-delay-vs-autism-spectrum-disorder',
@@ -339,7 +339,7 @@ export const comparisons: ComparisonItem[] = [
         answer: 'A gold-standard developmental evaluation includes the Autism Diagnostic Observation Schedule (ADOS-2) administered by a qualified psychologist, alongside a formal speech-language assessment (such as the CELF-P or PLS-5) conducted by a licensed speech-language pathologist.'
       }
     ],
-    heroImage: '/_astro/speech-delay-vs-autism-understanding-the-difference.webp'
+    heroImage: '/images/press/rabbia-ashraf-ados-2-clinical-certification.webp'
   },
   {
     slug: 'pathological-demand-avoidance-vs-oppositional-defiant-disorder',
@@ -437,7 +437,7 @@ export const comparisons: ComparisonItem[] = [
         answer: 'PDA is a lifelong neurodivergent profile, not a temporary childhood phase. However, when children are supported with low-demand environments, respect for autonomy, and nervous system regulation tools, their anxiety subsides and they thrive into adulthood.'
       }
     ],
-    heroImage: '/_astro/pda-autism-demand-avoidance-vs-defiance.jpg'
+    heroImage: '/images/press/rabbia-ashraf-university-of-colorado-adhd-autism-school-certificate.webp'
   },
   {
     slug: 'inattentive-adhd-vs-auditory-processing-disorder',
@@ -535,12 +535,12 @@ export const comparisons: ComparisonItem[] = [
         answer: 'No. School hearing screenings test peripheral hearing acuity (whether the eardrum and cochlea detect pure tone volumes). APD is a central brain disorder where sounds are heard, but the auditory cortex cannot process them.'
       }
     ],
-    heroImage: '/_astro/understanding-the-confusion-between-adhd-and-hyperactivity-in-children.webp'
+    heroImage: '/images/blog/adhd-vs-hyperactivity-hero.jpg'
   },
   {
     slug: 'ados-2-vs-cars-2-autism-assessment',
-    title: 'ADOS-2 vs CARS-2: Which Autism Assessment Tool is the Clinical Gold Standard?',
-    metaDescription: 'Compare the ADOS-2 behavioral observation protocol and the CARS-2 rating scale. Understand clinical accuracy, hospital acceptance, and diagnostic validity.',
+    title: 'ADOS-2 Test vs. CARS-2: Autism Testing Comparison & What Parents Should Expect',
+    metaDescription: 'Comparing ADOS-2 testing vs. CARS-2 for autism diagnosis? See clinical accuracy, hospital acceptance, modules, and how to prepare for an ADOS-2 test.',
     category: 'Assessment & Testing',
     badgeText: 'Gold-Standard Assessment Battery',
     readTime: '7 min read',
@@ -633,7 +633,7 @@ export const comparisons: ComparisonItem[] = [
         answer: 'No single test gives a diagnosis. Clinical guidelines strictly require that ADOS-2 observations must be integrated with detailed developmental history, cognitive assessment, and observations of adaptive functioning by a licensed psychologist.'
       }
     ],
-    heroImage: '/_astro/rejection-sensitive-dysphoria-adhd-children.jpg'
+    heroImage: '/images/press/rabbia-ashraf-ibt-international-behavior-therapist-certification.webp'
   },
   {
     slug: 'dir-floortime-vs-traditional-aba',
@@ -731,6 +731,10 @@ export const comparisons: ComparisonItem[] = [
         answer: 'Yes. Modern Naturalistic Developmental Behavioral Interventions (such as the Early Start Denver Model - ESDM) blend developmental relationship-based principles with positive behavioral teaching strategies in a play-based environment.'
       }
     ],
-    heroImage: '/_astro/discrete-trial-teaching-one-to-one-vs-group.webp'
+    heroImage: '/images/press/rabbia-ashraf-ablls-r-professional-workshop-certificate.webp'
   }
 ];
+
+import { nationalComparisons, buildCityComparisons } from './regionalCareProfiles';
+
+comparisons.push(...nationalComparisons, ...buildCityComparisons());

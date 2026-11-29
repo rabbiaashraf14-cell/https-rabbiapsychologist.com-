@@ -28,12 +28,13 @@ const breadcrumbs = [
 const qaSchema = {
   "@context": "https://schema.org",
   "@type": "QAPage",
+  "dateModified": "2026-11-29",
+  "lastReviewed": "2026-11-29",
   "mainEntity": {
     "@type": "Question",
     "name": item.title,
     "text": item.rawParentQuote,
     "answerCount": 1,
-    "upvoteCount": 1400,
     "acceptedAnswer": {
       "@type": "Answer",
       "text": `${item.theNeuroscience} Protocol for tonight: ${item.actionableProtocolTonight.map(s => `${s.step}. ${s.title}: ${s.description}`).join(' ')}`,
@@ -42,7 +43,11 @@ const qaSchema = {
         "@type": "Person",
         "name": "Rabbia Ashraf",
         "jobTitle": "Clinical Psychologist & Certified ADOS-2 Practitioner",
-        "url": "https://www.rabbiapsychologist.com/about/"
+        "url": "https://www.rabbiapsychologist.com/about/",
+        "sameAs": [
+          "https://www.rabbiapsychologist.com/about/",
+          "https://www.rabbiapsychologist.com/credentials/"
+        ]
       }
     }
   }

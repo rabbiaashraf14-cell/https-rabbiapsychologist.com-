@@ -21,6 +21,7 @@ import RelatedLocations from '../../../components/locations/city/RelatedLocation
 import { cities } from '../../../data/locations/cities';
 import { isLocationEligibleForPublicRoute } from '../../../data/locations/locationValidation';
 import { getCitySeoMetadata, generateCityServiceSchema, generateCityFAQSchema, generateCityBreadcrumbSchema, generateHreflangTags } from '../../../data/locations/locationHelpers';
+import { getRegionalLinksForLocation } from '../../../data/regionalCareProfiles';
 
 export function getStaticPaths() {
   const eligibleCities = cities.filter(city => isLocationEligibleForPublicRoute(city));
@@ -36,6 +37,7 @@ export function getStaticPaths() {
 
 const { city } = Astro.props;
 const seoMetadata = getCitySeoMetadata(city);
+const regionalLinks = getRegionalLinksForLocation(city.countrySlug, city.citySlug);
 const hreflangTags = generateHreflangTags(city);
 const serviceSchema = generateCityServiceSchema(city);
 const faqSchema = generateCityFAQSchema(city);
@@ -68,7 +70,7 @@ if (breadcrumbSchema) schemas.push(breadcrumbSchema);
     </Fragment>
   )}
 
-  <main>
+  <div>
     <CityBreadcrumbs city={city} />
     <CityHero city={city} />
     <CityOverview city={city} />
@@ -82,7 +84,51 @@ if (breadcrumbSchema) schemas.push(breadcrumbSchema);
     <CityFAQ city={city} />
     <InternationalServiceDisclaimer city={city} />
     <CityBookingCTA city={city} />
+    {(regionalLinks.comparisons.length > 0 || regionalLinks.alternatives.length > 0) && (
+      <section class="py-12 bg-slate-50 border-t border-gray-100">
+        <div class="container mx-auto px-4 max-w-5xl">
+          <h2 class="text-2xl font-bold text-brand-navy mb-2 text-center">
+            {city.cityName} Care Comparisons &amp; Waitlist Alternatives
+          </h2>
+          <p class="text-sm text-gray-600 text-center mb-8 max-w-2xl mx-auto">
+            Evidence-based decision guides for families navigating local assessments, schools, and therapy options in {city.cityName}, {city.countryName}.
+          </p>
+          <div class="grid md:grid-cols-2 gap-6">
+            {regionalLinks.comparisons.length > 0 && (
+              <div class="bg-white rounded-2xl border border-gray-200 p-5">
+                <h3 class="font-bold text-brand-navy text-sm uppercase tracking-wide mb-3">Care Comparisons</h3>
+                <ul class="space-y-2.5">
+                  {regionalLinks.comparisons.map((link) => (
+                    <li>
+                      <a href={link.href} class="flex items-center justify-between gap-2 text-sm font-medium text-blue-700 hover:text-brand-navy">
+                        <span>{link.label}</span>
+                        <span class="text-xs px-2 py-0.5 rounded-full bg-blue-50 text-brand-navy shrink-0">{link.badge}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {regionalLinks.alternatives.length > 0 && (
+              <div class="bg-white rounded-2xl border border-gray-200 p-5">
+                <h3 class="font-bold text-brand-navy text-sm uppercase tracking-wide mb-3">Waitlist &amp; Therapy Alternatives</h3>
+                <ul class="space-y-2.5">
+                  {regionalLinks.alternatives.map((link) => (
+                    <li>
+                      <a href={link.href} class="flex items-center justify-between gap-2 text-sm font-medium text-emerald-800 hover:text-brand-navy">
+                        <span>{link.label}</span>
+                        <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-900 shrink-0">{link.badge}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+    )}
     <RelatedLocations city={city} />
     <ReviewInformation city={city} />
-  </main>
+  </div>
 </Layout>

@@ -14,6 +14,9 @@ const servicesNav = [
 
 const resourcesNav = [
   { label: 'Consultation Screener (60s)', href: '/screener/' },
+  { label: 'Clinical Comparisons', href: '/compare/' },
+  { label: 'Waitlist Alternatives', href: '/alternatives/' },
+  { label: 'Parent Dilemmas (Q&A)', href: '/parent-dilemmas/' },
   { label: 'Clinical Credentials & Governance', href: '/credentials/' },
   { label: 'International Regulations', href: '/credentials/#international-governance' },
   { label: 'Free Downloads & Checklists', href: '/free-downloads/' },
@@ -33,18 +36,18 @@ const b2bNav = [
 ];
 ---
 <header class="sticky top-0 z-50 bg-[#FAF7F2]/95 backdrop-blur-xl border-b border-[#E6DFD3] transition-all duration-300">
-  <div class="container mx-auto px-4 h-[80px] flex items-center justify-between gap-4">
+  <div class="max-w-7xl mx-auto px-4 lg:px-6 h-[76px] flex items-center justify-between gap-3">
     
     <!-- Brand Logo -->
-    <a href="/" class="z-50 shrink-0" aria-label="Rabbia Psychologist Home">
+    <a href="/" class="z-50 shrink-0 flex items-center" aria-label="Rabbia Psychologist Home">
       <picture>
-        <source type="image/webp" srcset="/logo-120.webp 120w, /logo.webp 300w" sizes="(max-width: 768px) 44px, 58px" />
+        <source type="image/webp" srcset="/logo-120.webp 120w, /logo.webp 300w" sizes="(max-width: 768px) 44px, 52px" />
         <img
           src="/logo-opt.png"
           alt="Rabbia Psychologist Child Development Services logo"
-          width="58"
-          height="58"
-          class="h-[44px] md:h-[58px] w-auto object-contain"
+          width="52"
+          height="52"
+          class="h-[44px] md:h-[52px] w-auto object-contain"
           fetchpriority="high"
           decoding="async"
         />
@@ -52,37 +55,39 @@ const b2bNav = [
     </a>
 
     <!-- Dual Mode Audience Switcher Segment (Desktop & Tablet) -->
-    <div id="portal-switcher-container" class="hidden sm:inline-flex items-center p-1 bg-[#EFE8DC] rounded-full border border-[#DFD6C7] text-xs font-semibold select-none shadow-2xs">
+    <div id="portal-switcher-container" class="hidden sm:inline-flex items-center shrink-0 p-1 bg-[#EFE8DC] rounded-full border border-[#DFD6C7] text-xs font-semibold select-none shadow-2xs whitespace-nowrap">
       <button
         id="portal-btn-parents"
         type="button"
-        class="portal-btn px-3.5 py-1 rounded-full transition-all duration-200 text-brand-navy bg-white shadow-xs font-bold flex items-center gap-1.5"
+        aria-pressed="true"
+        class="portal-btn px-3 py-1.5 rounded-full transition-all duration-200 text-brand-navy bg-white shadow-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap cursor-pointer"
         data-mode="parents"
         title="View services for parents and families"
       >
-        <span class="w-2 h-2 rounded-full bg-brand-sage"></span>
+        <span class="w-2 h-2 rounded-full bg-brand-sage shrink-0"></span>
         <span>For Parents</span>
       </button>
       
       <button
         id="portal-btn-schools"
         type="button"
-        class="portal-btn px-3.5 py-1 rounded-full transition-all duration-200 text-gray-600 hover:text-brand-navy font-medium flex items-center gap-1.5"
+        aria-pressed="false"
+        class="portal-btn px-3 py-1.5 rounded-full transition-all duration-200 text-gray-600 hover:text-brand-navy font-medium inline-flex items-center gap-1.5 whitespace-nowrap cursor-pointer"
         data-mode="schools"
         title="View services for schools, clinics and organizations"
       >
-        <span class="w-2 h-2 rounded-full bg-brand-gold opacity-75"></span>
+        <span class="w-2 h-2 rounded-full bg-brand-gold opacity-75 shrink-0"></span>
         <span>For Schools &amp; Clinics</span>
       </button>
     </div>
 
     <!-- Desktop Navigation: Parents View (B2C Default) -->
-    <nav id="nav-parents-view" class="hidden lg:flex space-x-5 items-center">
+    <nav id="nav-parents-view" aria-label="Parents navigation" class="hidden lg:flex items-center gap-3 xl:gap-5 whitespace-nowrap">
       <!-- Services Dropdown -->
       <div class="relative group">
-        <a href="/services/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors flex items-center gap-1 py-2 focus:outline-none focus:ring-2 focus:ring-brand-navy rounded px-1 text-sm">
+        <a href="/services/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors inline-flex items-center gap-1 py-2 focus:outline-none focus:ring-2 focus:ring-brand-navy rounded px-1 text-[13px] xl:text-sm whitespace-nowrap">
           <span>Services</span>
-          <svg class="w-4 h-4 opacity-70 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          <svg class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 transition-opacity shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </a>
         <div class="absolute left-0 mt-1 w-64 bg-[#FAF7F2]/98 backdrop-blur-xl border border-[#E6DFD3] shadow-xl rounded-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
           <ul class="py-2.5">
@@ -94,25 +99,25 @@ const b2bNav = [
       </div>
 
       <!-- ADOS-2 Hospital Gold Standard Article -->
-      <a href="/blog/ados-autism-assessment-gold-standard-hospital/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
+      <a href="/blog/ados-autism-assessment-gold-standard-hospital/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         ADOS 2 Assessment
       </a>
 
       <!-- Clinical Insights / Blog -->
-      <a href="/blog/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
+      <a href="/blog/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         Clinical Blog
       </a>
 
       <!-- Pricing -->
-      <a href="/pricing/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
+      <a href="/pricing/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         Pricing
       </a>
 
       <!-- Resources Dropdown -->
       <div class="relative group">
-        <a href="/resources/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors flex items-center gap-1 py-2 focus:outline-none focus:ring-2 focus:ring-brand-navy rounded px-1 text-sm">
+        <a href="/resources/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors inline-flex items-center gap-1 py-2 focus:outline-none focus:ring-2 focus:ring-brand-navy rounded px-1 text-[13px] xl:text-sm whitespace-nowrap">
           <span>Resources</span>
-          <svg class="w-4 h-4 opacity-70 group-hover:opacity-100 transition-opacity" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          <svg class="w-3.5 h-3.5 opacity-70 group-hover:opacity-100 transition-opacity shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </a>
         <div class="absolute left-0 mt-1 w-64 bg-[#FAF7F2]/98 backdrop-blur-xl border border-[#E6DFD3] shadow-xl rounded-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible focus-within:opacity-100 focus-within:visible transition-all duration-200 z-50">
           <ul class="py-2.5">
@@ -124,58 +129,58 @@ const b2bNav = [
       </div>
 
       <!-- About -->
-      <a href="/about/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
+      <a href="/about/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         About
       </a>
 
       <!-- Action Elements -->
-      <div class="flex items-center gap-2 pl-2 border-l border-[#E6DFD3]">
-        <div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-800">
-          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-          <span>48 Hour Telehealth</span>
+      <div class="flex items-center gap-2 pl-3 border-l border-[#E6DFD3] shrink-0">
+        <div class="hidden 2xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-800 whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0"></span>
+          <span>48h Telehealth</span>
         </div>
-        <a href="/book/" class="apple-btn apple-btn-primary !py-2.5 !px-4.5 !text-xs font-bold shadow-sm inline-flex items-center gap-1.5">
+        <a href="/book/" class="apple-btn apple-btn-primary !py-2 !px-4 !text-xs font-bold shadow-sm inline-flex items-center gap-1.5 whitespace-nowrap">
           <span>Book Consultation</span>
-          <svg class="w-3.5 h-3.5 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          <svg class="w-3.5 h-3.5 text-brand-gold shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
         </a>
       </div>
     </nav>
 
     <!-- Desktop Navigation: Schools & Clinics View (B2B Active) -->
-    <nav id="nav-schools-view" class="hidden lg:flex space-x-5 items-center !hidden">
-      <a href="/school-partnerships/" class="text-gray-700 hover:text-brand-navy font-semibold transition-colors text-sm px-1">
+    <nav id="nav-schools-view" aria-label="Schools and clinics navigation" class="hidden lg:flex items-center gap-2.5 xl:gap-4 whitespace-nowrap !hidden">
+      <a href="/school-partnerships/" class="text-gray-700 hover:text-brand-navy font-semibold transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         School Partnerships
       </a>
 
-      <a href="/enterprise/" class="text-emerald-700 hover:text-brand-navy font-bold transition-colors text-sm px-1">
-        Autism Centers &amp; RFQ
+      <a href="/enterprise/" class="text-emerald-700 hover:text-brand-navy font-bold transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
+        Autism Centers
       </a>
 
-      <a href="/school-partnerships/#teacher-training" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
-        Teacher CPD Training
+      <a href="/school-partnerships/#teacher-training" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
+        Teacher CPD
       </a>
 
-      <a href="/school-partnerships/#senco-retainer" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
+      <a href="/school-partnerships/#senco-retainer" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         SENCO Retainers
       </a>
 
-      <a href="/corporate/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
+      <a href="/corporate/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
         Corporate HR
       </a>
 
-      <a href="/credentials/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-sm px-1">
-        Clinical Governance
+      <a href="/credentials/" class="text-gray-700 hover:text-brand-navy font-medium transition-colors text-[13px] xl:text-sm px-1 whitespace-nowrap">
+        Governance
       </a>
 
       <!-- Action Elements for B2B -->
-      <div class="flex items-center gap-2 pl-2 border-l border-[#E6DFD3]">
-        <div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-[11px] font-bold text-amber-900">
-          <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-          <span>KHDA &amp; US IDEA Aligned</span>
+      <div class="flex items-center gap-2 pl-3 border-l border-[#E6DFD3] shrink-0">
+        <div class="hidden 2xl:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-[11px] font-bold text-amber-900 whitespace-nowrap">
+          <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse shrink-0"></span>
+          <span>KHDA &amp; IDEA Aligned</span>
         </div>
-        <a href="/enterprise/#rfq-form" class="bg-brand-navy hover:bg-slate-900 text-white !py-2.5 !px-5 !text-xs font-bold rounded-xl shadow-sm inline-flex items-center gap-1.5 transition-colors">
+        <a href="/enterprise/#rfq-form" class="bg-brand-navy hover:bg-slate-900 text-white py-2 px-4 text-xs font-bold rounded-xl shadow-sm inline-flex items-center gap-1.5 transition-colors whitespace-nowrap">
           <span>Submit RFQ</span>
-          <svg class="w-3.5 h-3.5 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          <svg class="w-3.5 h-3.5 text-brand-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
       </div>
     </nav>
@@ -283,21 +288,29 @@ const b2bNav = [
 
     // Auto-detect if user is on school or organizational pages
     const pathname = window.location.pathname;
-    const isSchoolPage = pathname.includes('school-partnerships') || pathname.includes('school-consultation') || pathname.includes('corporate');
-    
-    // Read saved preference or derive from page
-    let currentMode = localStorage.getItem('rabbia_portal_mode') || (isSchoolPage ? 'schools' : 'parents');
+    const isSchoolPage =
+      pathname.includes('school-partnerships') ||
+      pathname.includes('school-consultation') ||
+      pathname.includes('corporate') ||
+      pathname.includes('enterprise');
 
-    function applyPortalMode(mode: string) {
+    // Read saved preference or derive from page
+    let currentMode = isSchoolPage ? 'schools' : (localStorage.getItem('rabbia_portal_mode') || 'parents');
+
+    function applyPortalMode(mode: string, persist = false) {
       currentMode = mode;
-      localStorage.setItem('rabbia_portal_mode', mode);
+      if (persist) {
+        localStorage.setItem('rabbia_portal_mode', mode);
+      }
 
       if (mode === 'schools') {
         // Desktop Switcher Styling
         btnParents?.classList.remove('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
         btnParents?.classList.add('text-gray-600', 'font-medium');
+        btnParents?.setAttribute('aria-pressed', 'false');
         btnSchools?.classList.remove('text-gray-600', 'font-medium');
         btnSchools?.classList.add('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
+        btnSchools?.setAttribute('aria-pressed', 'true');
 
         // Desktop Nav Visibility
         navParents?.classList.add('!hidden');
@@ -336,8 +349,10 @@ const b2bNav = [
         // Desktop Switcher Styling
         btnSchools?.classList.remove('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
         btnSchools?.classList.add('text-gray-600', 'font-medium');
+        btnSchools?.setAttribute('aria-pressed', 'false');
         btnParents?.classList.remove('text-gray-600', 'font-medium');
         btnParents?.classList.add('bg-white', 'text-brand-navy', 'shadow-xs', 'font-bold');
+        btnParents?.setAttribute('aria-pressed', 'true');
 
         // Desktop Nav Visibility
         navSchools?.classList.add('!hidden');
@@ -374,12 +389,33 @@ const b2bNav = [
       }
     }
 
-    btnParents?.addEventListener('click', () => applyPortalMode('parents'));
-    btnSchools?.addEventListener('click', () => applyPortalMode('schools'));
-    mobBtnParents?.addEventListener('click', () => applyPortalMode('parents'));
-    mobBtnSchools?.addEventListener('click', () => applyPortalMode('schools'));
+    if (btnParents && !btnParents.dataset.bound) {
+      btnParents.dataset.bound = 'true';
+      btnParents.addEventListener('click', () => applyPortalMode('parents', true));
+    }
+    if (btnSchools && !btnSchools.dataset.bound) {
+      btnSchools.dataset.bound = 'true';
+      btnSchools.addEventListener('click', () => applyPortalMode('schools', true));
+    }
+    if (mobBtnParents && !mobBtnParents.dataset.bound) {
+      mobBtnParents.dataset.bound = 'true';
+      mobBtnParents.addEventListener('click', () => applyPortalMode('parents', true));
+    }
+    if (mobBtnSchools && !mobBtnSchools.dataset.bound) {
+      mobBtnSchools.dataset.bound = 'true';
+      mobBtnSchools.addEventListener('click', () => applyPortalMode('schools', true));
+    }
 
-    applyPortalMode(currentMode);
+    // Highlight active nav links
+    const allNavLinks = document.querySelectorAll('#nav-parents-view a[href], #nav-schools-view a[href]');
+    allNavLinks.forEach((link) => {
+      const href = link.getAttribute('href');
+      if (href && href !== '/' && !href.includes('#') && pathname.startsWith(href)) {
+        link.classList.add('text-brand-navy', 'font-bold');
+      }
+    });
+
+    applyPortalMode(currentMode, false);
   }
 
   // Mobile menu open / close logic

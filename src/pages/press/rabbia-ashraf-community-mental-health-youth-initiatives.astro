@@ -1,0 +1,236 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pressReleases } from '../../data/pressReleases';
+
+const release = pressReleases.find(p => p.slug === 'rabbia-ashraf-community-mental-health-youth-initiatives')!;
+
+const title = "Rabbia Ashraf Recognized for Grassroots Community Mental Health, Psycho Drama & Youth Empowerment Initiatives";
+const description = "Clinical child psychologist Rabbia Ashraf's active community leadership, spanning Alkhidmat Youth Gathering 'Rise Up Together', World Mental Health Day Psycho Drama, and PETALS Disability Innovation.";
+const canonicalURL = "https://www.rabbiapsychologist.com/press/rabbia-ashraf-community-mental-health-youth-initiatives/";
+const ogImage = release.image;
+---
+
+<BaseLayout title={title} description={description} canonicalURL={canonicalURL} image={ogImage}>
+  <div class="bg-gradient-to-b from-brand-sky/15 via-white to-brand-cream/30 py-8 border-b border-gray-100">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <nav class="flex items-center gap-2 text-xs text-gray-500 mb-6">
+        <a href="/" class="hover:text-brand-navy transition-colors">Home</a>
+        <span>/</span>
+        <a href="/press/" class="hover:text-brand-navy transition-colors">Press Releases &amp; News</a>
+        <span>/</span>
+        <span class="text-brand-navy font-medium truncate">Community Help &amp; Advocacy</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-3 py-1 bg-brand-trust text-white text-xs font-bold rounded-full uppercase tracking-wider">
+          Official Press Release
+        </span>
+        <span class="px-3 py-1 bg-emerald-100 text-emerald-900 text-xs font-semibold rounded-full">
+          Community Mental Health
+        </span>
+        <span class="px-3 py-1 bg-purple-50 text-purple-800 text-xs font-medium rounded-full">
+          Social Inclusion &amp; Youth Leadership
+        </span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-bold text-brand-navy mb-4 leading-tight tracking-tight">
+        Community Action in Focus: Rabbia Ashraf’s Grassroots Mental Health &amp; Disability Inclusion Initiatives
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-600 mb-6 font-normal leading-relaxed">
+        Multi-year community leadership spanning Alkhidmat Youth Gathering "Rise Up Together", World Mental Health Day Psycho Drama, and PETALS Disability Innovation at Alhamra Art Council.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-gray-200/80 text-xs text-gray-500">
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-brand-navy">DATELINE: LAHORE &amp; GUJRANWALA</span>
+          <span>•</span>
+          <span>Community Impact Feature</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-gray-400">Collaborating NGOs:</span>
+          <span class="font-semibold text-brand-navy">Alkhidmat, Social Welfare Dept, PETALS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- Visual Showcase Grid (Multiple Community Initiatives) -->
+    <div class="mb-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Card 1: Alkhidmat Youth Gathering -->
+      <div class="bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden flex flex-col justify-between">
+        <div class="bg-emerald-800 text-white px-4 py-2.5 text-xs font-semibold flex items-center justify-between">
+          <span>Alkhidmat Youth Gathering (AYG)</span>
+          <span>Aiwan-e-Iqbal, Lahore</span>
+        </div>
+        <div class="p-5 flex flex-col items-center">
+          <a href="/images/press/rabbia-ashraf-alkhidmat-youth-gathering-community-certificate.webp" target="_blank" rel="noopener noreferrer" class="group relative block rounded-xl overflow-hidden shadow-sm border border-gray-200 bg-white hover:shadow-lg transition-all">
+            <img 
+              src="/images/press/rabbia-ashraf-alkhidmat-youth-gathering-community-certificate.webp" 
+              alt="Alkhidmat Youth Gathering Certificate of Recognition for Rabbia Ashraf"
+              width="400"
+              height="580"
+              class="w-full max-h-[300px] object-contain group-hover:scale-105 transition-transform duration-300"
+              loading="eager"
+            />
+          </a>
+          <div class="mt-4 text-xs text-gray-600 text-center space-y-1">
+            <p class="font-bold text-brand-navy text-sm m-0">"Rise Up Together" Youth Mobilization</p>
+            <p class="m-0">Signed by <strong>Muhammad Abdus Shakoor</strong>, President Alkhidmat Foundation Pakistan.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: World Mental Health Day Psycho Drama -->
+      <div class="bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden flex flex-col justify-between">
+        <div class="bg-[#12365B] text-white px-4 py-2.5 text-xs font-semibold flex items-center justify-between">
+          <span>World Mental Health Day Psycho Drama</span>
+          <span>DHQ Hospital / GMC</span>
+        </div>
+        <div class="p-5 flex flex-col items-center">
+          <a href="/images/press/rabbia-ashraf-world-mental-health-day-psychodrama-certificate.webp" target="_blank" rel="noopener noreferrer" class="group relative block rounded-xl overflow-hidden shadow-sm border border-gray-200 bg-white hover:shadow-lg transition-all">
+            <img 
+              src="/images/press/rabbia-ashraf-world-mental-health-day-psychodrama-certificate.webp" 
+              alt="Psycho Drama World Mental Health Day Certificate awarded to Rabbia Ashraf"
+              width="400"
+              height="580"
+              class="w-full max-h-[300px] object-contain group-hover:scale-105 transition-transform duration-300"
+              loading="eager"
+            />
+          </a>
+          <div class="mt-4 text-xs text-gray-600 text-center space-y-1">
+            <p class="font-bold text-brand-navy text-sm m-0">Interactive Drama for Stigma Eradication</p>
+            <p class="m-0">Presented by Dept of Psychiatry &amp; Social Welfare Dept at Chamber of Commerce Hall.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Article Body -->
+    <article class="prose max-w-none text-gray-700 space-y-6 text-base md:text-lg leading-relaxed">
+      <p>
+        <strong>LAHORE &amp; GUJRANWALA</strong> — Long before private clinical practices or international telehealth platforms, the core of clinical psychology has always resided in grassroots community engagement. Over the past decade, <strong>Rabbia Ashraf</strong> has actively directed clinical knowledge into community mobilization, stigma eradication, and youth mental health support across Pakistan.
+      </p>
+
+      <blockquote class="border-l-4 border-brand-trust pl-5 italic text-gray-800 text-lg my-8 bg-brand-cream/60 p-6 rounded-r-xl shadow-xs">
+        “Clinical psychology cannot remain trapped inside private clinic walls. It must live in our schools, community centers, and public halls—breaking taboos, normalizing vulnerability, and ensuring that no child or family ever suffers alone.”
+        <footer class="mt-3 text-sm not-italic font-semibold text-brand-navy">— Rabbia Ashraf, Clinical Child Psychologist &amp; Community Mental Health Advocate</footer>
+      </blockquote>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        Grassroots Highlights Across the Community
+      </h2>
+
+      <p>
+        From participating as an active actor and facilitator in therapeutic drama to mobilizing youth for civic volunteerism, Rabbia’s community footprint encompasses several landmark initiatives:
+      </p>
+
+      <div class="space-y-6 my-6">
+        <div class="p-6 bg-white rounded-xl border border-gray-200 shadow-xs">
+          <h3 class="text-xl font-bold text-brand-navy mb-2">1. Interactive Psycho Drama on World Mental Health Day</h3>
+          <p class="text-gray-700 text-sm leading-relaxed m-0">
+            Convened by the <strong>Department of Psychiatry &amp; Social Welfare Department at DHQ Hospital Gujranwala / GMC</strong> at the Chamber of Commerce Hall, Rabbia participated in a powerful therapeutic Psycho Drama for World Mental Health Day. Psycho drama allows communities to visually and emotionally witness the internal reality of psychological distress, dispelling centuries of superstitions and taboos surrounding psychiatric support.
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-xl border border-gray-200 shadow-xs">
+          <h3 class="text-xl font-bold text-brand-navy mb-2">2. Alkhidmat Youth Gathering "Rise Up Together"</h3>
+          <p class="text-gray-700 text-sm leading-relaxed m-0">
+            At the historic Aiwan-e-Iqbal Lahore, Rabbia was honored with the <strong>Certificate of Recognition</strong> for participation in the Alkhidmat Youth Gathering (AYG). Organizers mobilized young healthcare professionals, university scholars, and social workers to coordinate disaster response, mental health first aid, and humanitarian support across Pakistan.
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-xl border border-gray-200 shadow-xs">
+          <h3 class="text-xl font-bold text-brand-navy mb-2">3. PETALS: Disability Innovation &amp; Social Barriers</h3>
+          <p class="text-gray-700 text-sm leading-relaxed m-0">
+            Hosted at <strong>Alhamra Art Council Lahore</strong> by the Philanthropists, Entrepreneurs, Trainers, Agrarians and Leaders Society (PETALS), Rabbia stood as a delegate advocating for the dismantling of physical, institutional, and social barriers facing children and adults with neurodevelopmental and physical disabilities.
+          </p>
+        </div>
+      </div>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        Online Presence &amp; Accessible Family Help
+      </h2>
+
+      <p>
+        In response to the overwhelming lack of accessible developmental guidance for parents, Rabbia Ashraf has transitioned her community advocacy into a vibrant digital presence:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-2.5 my-4">
+        <li><strong>Free Clinical Downloads:</strong> Authoring free downloadable guides, including ABC Behaviour Trackers, ADHD Routine Planners, and School Meeting Checklists used by thousands of parents worldwide.</li>
+        <li><strong>Online Parent Support Groups &amp; Telehealth:</strong> Enabling overseas Pakistani families and diaspora parents across the UK, USA, Canada, and the Gulf to access culturally attuned psychological guidance without bureaucratic delays.</li>
+        <li><strong>Open Science Knowledge Hub:</strong> Publishing over 50+ in-depth, accessible clinical explainers decoding neurodiversity, autism traits, speech delays, and sensory processing differences.</li>
+      </ul>
+
+      <!-- Action Card -->
+      <div class="mt-10 p-6 sm:p-8 bg-brand-navy text-white rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Community &amp; Parent Resources</span>
+          <h3 class="text-2xl font-bold text-white mb-1">Explore Free Printable Tools &amp; Guides</h3>
+          <p class="text-gray-300 text-sm m-0 max-w-lg">
+            Download free behavioral trackers, autism observation checklists, and sensory regulation charts designed for families.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+          <a href="/free-downloads/" class="inline-block text-center bg-brand-trust text-white px-6 py-3.5 rounded-xl font-bold hover:bg-blue-600 transition-all shadow-md text-sm">
+            Free Downloads
+          </a>
+          <a href="/press/" class="inline-block text-center bg-white/10 text-white border border-white/20 px-5 py-3.5 rounded-xl font-semibold hover:bg-white/20 transition-all text-sm">
+            All Press Releases
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Media Footer -->
+    <footer class="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-500">
+      <div class="flex flex-col sm:flex-row justify-between gap-6">
+        <div>
+          <h4 class="font-bold text-brand-navy text-xs uppercase tracking-wider mb-2">Media &amp; Community Inquiries</h4>
+          <p class="m-0 text-xs text-gray-600 leading-relaxed">
+            <strong>Rabbia Ashraf</strong>, MS Clinical Psychology<br />
+            Founder, Rabbia Psychologist Child Development Services<br />
+            Email: <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-trust hover:underline">psychologistrabbia@gmail.com</a><br />
+            WhatsApp: <a href="https://wa.me/923364114002" class="text-brand-trust hover:underline">+92 336 4114002</a><br />
+            Website: <a href="https://www.rabbiapsychologist.com" class="text-brand-trust hover:underline">www.rabbiapsychologist.com</a>
+          </p>
+        </div>
+        <div class="sm:text-right">
+          <a href="/press/" class="text-xs font-bold text-brand-navy hover:text-brand-trust flex sm:justify-end items-center gap-1.5 transition-colors">
+            <span>← Back to Press Releases &amp; News</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": title,
+    "description": description,
+    "image": [
+      `https://www.rabbiapsychologist.com/images/press/rabbia-ashraf-alkhidmat-youth-gathering-community-certificate.webp`
+    ],
+    "datePublished": `2023-11-12T10:00:00+05:00`,
+    "dateModified": `2026-10-20T12:00:00+05:00`,
+    "author": {
+      "@type": "Person",
+      "name": "Rabbia Ashraf",
+      "jobTitle": "Clinical Child Psychologist",
+      "url": "https://www.rabbiapsychologist.com/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rabbia Psychologist Child Development Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.rabbiapsychologist.com/logo-opt.png"
+      }
+    },
+    "mainEntityOfPage": canonicalURL
+  })} />
+</BaseLayout>

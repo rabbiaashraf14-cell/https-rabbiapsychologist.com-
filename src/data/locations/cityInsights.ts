@@ -189,7 +189,33 @@ export const regionalProfiles: Record<string, RegionInsightProfile> = {
     ]
   },
 
-  // 6. Global & Western Europe / Asia default profile
+  // 6. Singapore & Southeast Asia profile
+  'singapore': {
+    hospitals: [
+      { name: "KK Women's and Children's Hospital (KKH) - Department of Child Development", type: "Public Tertiary Children's Hospital", notes: "Primary subsidized referral hub for developmental screenings, autism/ADHD evaluations, and EIPIC referrals in Singapore." },
+      { name: "National University Hospital (NUH) - Child Development Unit (CDU)", type: "Academic Medical Center", notes: "Multidisciplinary developmental pediatrics and allied health evaluations serving western and central Singapore." }
+    ],
+    redditThemes: [
+      {
+        topic: "KKH / NUH CDU Waitlists & EIPIC Queues",
+        communityQuoteOrTheme: "Singapore parents navigating 6–12+ month waits from polyclinic referral to full KKH/NUH diagnostic feedback while preschool or primary school struggles escalate.",
+        clinicalSolution: "We provide immediate online parent coaching and home sensory/executive routines so families can support their child today without losing their public hospital queue."
+      },
+      {
+        topic: "MOE Mainstream SEN & Primary School / PSLE Pressure",
+        communityQuoteOrTheme: "Parents balancing high academic expectations with Allied Educator (LBS) support, homework meltdowns, and after-school restraint collapse.",
+        clinicalSolution: "We help families translate clinical reports into practical MOE classroom accommodation requests and calm evening homework structures."
+      }
+    ],
+    culturalContextExtended: "Singapore families balance high-tempo academic expectations, multi-generational caregiving (parents, grandparents, and domestic helpers), and rich multilingual environments (English, Mandarin, Malay, Tamil, and Urdu). Our telehealth guidance aligns the entire household around consistent, neurodiversity-affirming routines.",
+    nextSteps: [
+      { step: 1, title: "Polyclinic or Pediatric Referral", description: "Secure your local polyclinic referral to KKH or NUH Child Development Unit (or consult a locally registered private specialist if urgent)." },
+      { step: 2, title: "Immediate Online Parent Strategy", description: "Start weekly or bi-weekly telehealth parent coaching in Singapore Time (SGT) for meltdown de-escalation, sleep, and homework routines." },
+      { step: 3, title: "MOE or International School Alignment", description: "Partner with your Form Teacher, SEN Officer / Allied Educator, or international school learning support team using clear functional observations." }
+    ]
+  },
+
+  // 7. Global & Western Europe / Asia default profile
   'global': {
     hospitals: [
       { name: "Leading Regional University Pediatric Hospital", type: "Tertiary Pediatric Academic Center", notes: "Public regional teaching hospital providing specialized child neurology and neurodevelopmental diagnostics." },
@@ -237,6 +263,9 @@ export function getCityInsights(countrySlug?: string, publicationRegion?: string
   }
   if (cSlug === 'united-states' || cSlug === 'canada' || pReg.includes('north america')) {
     return regionalProfiles['north-america'];
+  }
+  if (cSlug === 'singapore') {
+    return regionalProfiles['singapore'];
   }
 
   return regionalProfiles['global'];

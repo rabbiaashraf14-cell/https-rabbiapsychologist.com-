@@ -1,0 +1,224 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pressReleases } from '../../data/pressReleases';
+
+const release = pressReleases.find(p => p.slug === 'rabbia-ashraf-pediatric-learning-disorders-symposium-training')!;
+
+const title = "Rabbia Ashraf Completes Specialized Pediatric Learning Disorders Clinical Workshop at UCHS Children’s Hospital";
+const description = "Clinical child psychologist Rabbia Ashraf completes specialized clinical training on learning disorders in children at University of Child Health Sciences, The Children's Hospital Lahore, with Pakistan Pediatric Association.";
+const canonicalURL = "https://www.rabbiapsychologist.com/press/rabbia-ashraf-pediatric-learning-disorders-symposium-training/";
+const ogImage = release.image;
+---
+
+<BaseLayout title={title} description={description} canonicalURL={canonicalURL} image={ogImage}>
+  <div class="bg-gradient-to-b from-brand-sky/15 via-white to-brand-cream/30 py-8 border-b border-gray-100">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <nav class="flex items-center gap-2 text-xs text-gray-500 mb-6">
+        <a href="/" class="hover:text-brand-navy transition-colors">Home</a>
+        <span>/</span>
+        <a href="/press/" class="hover:text-brand-navy transition-colors">Press Releases &amp; News</a>
+        <span>/</span>
+        <span class="text-brand-navy font-medium truncate">Learning Disorders Workshop</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="px-3 py-1 bg-brand-trust text-white text-xs font-bold rounded-full uppercase tracking-wider">
+          Official Press Release
+        </span>
+        <span class="px-3 py-1 bg-blue-100 text-blue-900 text-xs font-semibold rounded-full">
+          Pediatric Neurodevelopment
+        </span>
+        <span class="px-3 py-1 bg-gray-100 text-gray-800 text-xs font-medium rounded-full">
+          UCHS Children's Hospital Lahore
+        </span>
+      </div>
+
+      <h1 class="text-3xl md:text-5xl font-bold text-brand-navy mb-4 leading-tight tracking-tight">
+        Clinical Expertise in Pediatric Learning Disorders: Pre-Conference Workshop at UCHS
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-600 mb-6 font-normal leading-relaxed">
+        Intensive clinical training equips psychologists with advanced diagnostic screening protocols for Dyslexia, Dyscalculia, Dysgraphia, and Executive Dysfunction in school-aged children.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-gray-200/80 text-xs text-gray-500">
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-brand-navy">DATELINE: UCHS THE CHILDREN’S HOSPITAL, LAHORE</span>
+          <span>•</span>
+          <time datetime={release.date}>{release.displayDate}</time>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-gray-400">Convened by:</span>
+          <span class="font-semibold text-brand-navy">PPA-DBP Expert Group &amp; UCHS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 py-12 max-w-4xl">
+    <!-- Certificate Visual Showcase Card -->
+    <div class="mb-12 bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden">
+      <div class="bg-brand-navy text-white px-6 py-3.5 flex flex-wrap items-center justify-between gap-2 text-xs font-medium">
+        <span class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Certificate of Participation: Workshop on Learning Disorders in Children
+        </span>
+        <span class="text-gray-300">27th Biennial International Pediatric Conference</span>
+      </div>
+      <div class="p-6 md:p-8 bg-gray-50 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-full md:w-1/2 flex justify-center">
+          <a href={release.image} target="_blank" rel="noopener noreferrer" class="group relative block rounded-xl overflow-hidden shadow-lg border border-gray-200 bg-white hover:shadow-2xl transition-all duration-300">
+            <img 
+              src={release.image} 
+              alt={release.imageAlt}
+              width="600"
+              height="420"
+              class="w-full max-h-[380px] object-contain group-hover:scale-[1.02] transition-transform duration-300"
+              loading="eager"
+            />
+            <div class="absolute inset-0 bg-brand-navy/0 group-hover:bg-brand-navy/10 transition-colors flex items-center justify-center pointer-events-none">
+              <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-brand-navy/90 text-white text-xs px-3 py-1.5 rounded-full shadow font-semibold">
+                Click to View High-Resolution Certificate
+              </span>
+            </div>
+          </a>
+        </div>
+        <div class="w-full md:w-1/2 space-y-4 text-xs md:text-sm">
+          <div class="p-4 bg-white rounded-xl border border-gray-200 shadow-xs space-y-2">
+            <h4 class="font-bold text-brand-navy text-sm uppercase tracking-wider text-gray-500">Workshop Credential Details</h4>
+            <div class="divide-y divide-gray-100 text-gray-700">
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Participant:</span>
+                <span class="font-bold text-brand-navy">Rabbia Ashraf</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Workshop:</span>
+                <span class="font-medium">Learning Disorders in Children</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Date:</span>
+                <span>Saturday, 12th October 2024</span>
+              </div>
+              <div class="py-1.5 flex justify-between">
+                <span class="text-gray-500">Venue:</span>
+                <span>UCHS, Children Hospital, Lahore</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 bg-blue-50/60 rounded-xl border border-blue-100 space-y-2">
+            <h5 class="font-bold text-brand-navy text-xs">Signatories:</h5>
+            <ul class="text-gray-600 text-xs space-y-1.5">
+              <li><strong>Prof. Shazia Maqbool</strong> — Patron PPA-DBP Expert Group, President DBPS</li>
+              <li><strong>Dr. Naeem Zafar</strong> — President PPA (Punjab) &amp; Secretary Organizing Committee</li>
+              <li><strong>Prof. Junaid Rashid</strong> — Chair, Scientific Committee</li>
+              <li><strong>Prof. Masood Sadiq</strong> — Vice Chancellor, UCHS &amp; President Elect PPA</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Article Body -->
+    <article class="prose max-w-none text-gray-700 space-y-6 text-base md:text-lg leading-relaxed">
+      <p>
+        <strong>LAHORE</strong> — As a premier pre-conference clinical workshop for the <strong>27th Biennial International Pediatric Conference</strong>, the <strong>Developmental Behavioral Pediatrics Expert Group (PPA-DBP)</strong> hosted an intensive clinical training on <em>“Learning Disorders in Children”</em> at the University of Child Health Sciences (UCHS), The Children’s Hospital Lahore.
+      </p>
+
+      <p>
+        Clinical child psychologist <strong>Rabbia Ashraf</strong> participated in this specialized training, which focused on state-of-the-art diagnostic screening, neurocognitive profiling, and evidence-informed interventions for children with specific learning disabilities (SLD).
+      </p>
+
+      <blockquote class="border-l-4 border-brand-trust pl-5 italic text-gray-800 text-lg my-8 bg-brand-cream/60 p-6 rounded-r-xl shadow-xs">
+        “A child who cannot read or compute at grade level is rarely 'lazy' or 'unmotivated.' In almost every case, there is an underlying processing or executive functioning difference that, once understood, unlocks their innate brilliance.”
+        <footer class="mt-3 text-sm not-italic font-semibold text-brand-navy">— Rabbia Ashraf, Clinical Child Psychologist</footer>
+      </blockquote>
+
+      <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-10 mb-4">
+        Differential Diagnosis: ADHD vs. Specific Learning Disorders
+      </h2>
+
+      <p>
+        Children with learning challenges frequently face painful misunderstandings in classroom environments. An inattentive child struggling to copy from the board may be labeled with ADHD, when their core challenge is actually developmental dyslexia or visual-spatial dysgraphia—or vice-versa.
+      </p>
+
+      <p>
+        Key clinical methodologies refreshed and reinforced during this training include:
+      </p>
+
+      <ul class="list-disc pl-6 space-y-2.5 my-4">
+        <li><strong>Phonological Processing &amp; Dyslexia:</strong> Dissecting phonemic awareness, rapid automatized naming, and working memory deficits.</li>
+        <li><strong>Mathematical Cognition &amp; Dyscalculia:</strong> Identifying number-sense impairments, spatial organization hurdles, and arithmetic fact retrieval struggles.</li>
+        <li><strong>Dysgraphia &amp; Motor Planning:</strong> Distinguishing fine-motor dyspraxia from language formulation barriers during written expression.</li>
+        <li><strong>Classroom Accommodations:</strong> Formulating practical school adaptations such as extra exam time, reader/scribe assistance, chunked tasks, and assistive tech.</li>
+      </ul>
+
+      <!-- Action Card -->
+      <div class="mt-10 p-6 sm:p-8 bg-brand-navy text-white rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+        <div class="space-y-1">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">School &amp; Learning Support</span>
+          <h3 class="text-2xl font-bold text-white mb-1">Is Your Child Falling Behind in School?</h3>
+          <p class="text-gray-300 text-sm m-0 max-w-lg">
+            Schedule a comprehensive learning difficulties review to pinpoint your child’s cognitive processing profile and build an IEP plan.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+          <a href="/book/" class="inline-block text-center bg-brand-trust text-white px-6 py-3.5 rounded-xl font-bold hover:bg-blue-600 transition-all shadow-md text-sm">
+            Book Learning Review
+          </a>
+          <a href="/press/" class="inline-block text-center bg-white/10 text-white border border-white/20 px-5 py-3.5 rounded-xl font-semibold hover:bg-white/20 transition-all text-sm">
+            All Press Releases
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Media Footer -->
+    <footer class="mt-12 pt-8 border-t border-gray-200 text-sm text-gray-500">
+      <div class="flex flex-col sm:flex-row justify-between gap-6">
+        <div>
+          <h4 class="font-bold text-brand-navy text-xs uppercase tracking-wider mb-2">Media &amp; Clinical Inquiries</h4>
+          <p class="m-0 text-xs text-gray-600 leading-relaxed">
+            <strong>Rabbia Ashraf</strong>, MS Clinical Psychology<br />
+            Founder, Rabbia Psychologist Child Development Services<br />
+            Email: <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-trust hover:underline">psychologistrabbia@gmail.com</a><br />
+            WhatsApp: <a href="https://wa.me/923364114002" class="text-brand-trust hover:underline">+92 336 4114002</a><br />
+            Website: <a href="https://www.rabbiapsychologist.com" class="text-brand-trust hover:underline">www.rabbiapsychologist.com</a>
+          </p>
+        </div>
+        <div class="sm:text-right">
+          <a href="/press/" class="text-xs font-bold text-brand-navy hover:text-brand-trust flex sm:justify-end items-center gap-1.5 transition-colors">
+            <span>← Back to Press Releases &amp; News</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "headline": title,
+    "description": description,
+    "image": [
+      `https://www.rabbiapsychologist.com${release.image}`
+    ],
+    "datePublished": `${release.date}T10:00:00+05:00`,
+    "dateModified": `${release.date}T12:00:00+05:00`,
+    "author": {
+      "@type": "Person",
+      "name": "Rabbia Ashraf",
+      "jobTitle": "Clinical Child Psychologist",
+      "url": "https://www.rabbiapsychologist.com/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Rabbia Psychologist Child Development Services",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.rabbiapsychologist.com/logo-opt.png"
+      }
+    },
+    "mainEntityOfPage": canonicalURL
+  })} />
+</BaseLayout>

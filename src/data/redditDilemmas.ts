@@ -225,7 +225,7 @@ export const redditDilemmas: RedditDilemma[] = [
       'Using total screen bans as a multi-week punishment (destroys regulation without teaching transition skills)'
     ],
     clinicalTakeaway: 'Screens are powerful neurological elevators. You cannot ask a child to jump out of an elevator at the 10th floor without an off-ramp. Build the bridge with connection, sensory input, and visual timers.',
-    relatedBlogSlug: 'the-science-of-screen-time-why-it-is-so-hard-for-children-to-unplug',
+    relatedBlogSlug: 'why-screen-time-is-hard-for-children-to-stop',
     relatedCompareSlug: 'adhd-vs-sensory-processing-disorder',
     heroImage: '/_astro/the-science-of-screen-time-why-it-is-so-hard-for-children-to-unplug.webp'
   },
@@ -350,6 +350,147 @@ export const redditDilemmas: RedditDilemma[] = [
     clinicalTakeaway: 'You have rights as an expat parent. A shadow teacher should be a targeted temporary bridge to independence, not an expensive permanent babysitter. Objective clinical guidance protects both your child\'s self-esteem and your family finances.',
     relatedBlogSlug: 'parent-teacher-meeting-neurodivergent-child-script',
     relatedAlternativeSlug: 'alternatives-to-in-person-assessment-for-expat-families',
-    heroImage: '/_astro/school-meeting-checklist.webp'
+    heroImage: '/images/press/rabbia-ashraf-university-of-colorado-adhd-autism-school-certificate.webp'
+  },
+  {
+    slug: 'riyadh-international-school-iep-and-hospital-waitlist',
+    title: 'International School in Riyadh Demands Formal Report While Hospital Waitlist Is 6+ Months',
+    subredditVibe: 'r/saudiarabia • r/expat • r/ADHD',
+    parentFrustrationScore: 'Urgency: High • School Pressure & Waitlist Stress',
+    rawParentQuote: '"Our international school in Riyadh says our son cannot stay in Year 3 without an external SEN report or shadow support, but the hospital developmental waitlist is 6+ months. What are we supposed to do right now?"',
+    whyTraditionalAdviceFails: 'Telling parents to "just wait for the Riyadh hospital slot" leaves the child facing daily classroom exclusions or academic burnout. Conversely, rushing into an unvetted, high-cost shadow contract without clinical targets drains family finances without building independence.',
+    theNeuroscience: 'Children in high-tempo international classrooms often experience executive function and sensory overload—especially in bilingual Arabic/English/Urdu households. Under NICE CG128 and international SEN standards, functional classroom accommodations (visual schedules, movement breaks, task chunking) should begin immediately based on observable needs, without waiting months for a final hospital letter.',
+    actionableProtocolTonight: [
+      {
+        step: 1,
+        title: 'Request Immediate Functional Classroom Accommodations',
+        description: 'Email your Riyadh school SENCO requesting low-cost, zero-wait accommodations while your local SCFHS hospital referral is pending.',
+        wordForWordScript: '"While we remain on the local pediatric evaluation queue in Riyadh, we are requesting interim functional accommodations—preferential seating, visual task chunking, and 2-minute movement breaks—to support his focus starting this week."'
+      },
+      {
+        step: 2,
+        title: 'Start a 14-Day Home & School Observation Log',
+        description: 'Document specific attention, sensory, and homework triggers across 2 weeks so both your school SENCO and eventual Riyadh clinician have objective data.',
+        wordForWordScript: '"We are tracking daily transition and focus patterns at home and would appreciate a brief 3-bullet weekly note from his homeroom teacher."'
+      },
+      {
+        step: 3,
+        title: 'Book an Online Parent Strategy & Report Review Session',
+        description: 'Use secure telehealth in Asia/Riyadh time to build calm evening routines and prepare your school inclusion meeting packet.',
+        wordForWordScript: '"We are working with an international child psychologist on home executive-function routines and will bring structured accommodation recommendations to our next IEP review."'
+      }
+    ],
+    whatNeverToDo: [
+      'Waiting passively for 6–12 months without supporting your child at home',
+      'Dropping Arabic or Urdu at home out of fear that bilingualism caused the classroom struggle',
+      'Signing an expensive shadow-teacher contract without measurable 6-week goals'
+    ],
+    clinicalTakeaway: 'You do not need to wait for a Riyadh hospital queue to protect your child\'s confidence. Pair your local SCFHS medical referral with immediate home scaffolding and structured school-meeting preparation.',
+    relatedBlogSlug: 'parent-teacher-meeting-neurodivergent-child-script',
+    relatedCompareSlug: 'international-school-iep-vs-moe-inclusion-saudi-arabia',
+    relatedAlternativeSlug: 'alternatives-to-autism-adhd-waitlists-saudi-arabia',
+    heroImage: '/images/blog/adhd-vs-hyperactivity-hero.jpg'
+  },
+  {
+    slug: 'singapore-kkh-waitlist-psle-homework-burnout',
+    title: 'Waiting 9 Months for KKH / NUH in Singapore While Primary School Homework Causes Daily Meltdowns',
+    subredditVibe: 'r/singapore • r/SGExams • r/ADHD',
+    parentFrustrationScore: 'Urgency: High • Primary School & Waitlist Strain',
+    rawParentQuote: '"We got a polyclinic referral to KKH Child Development Unit, but the wait is months away. Meanwhile, every evening homework session in Primary 2 ends in screaming, tears, and total shutdown. Are we ruining our child by waiting?"',
+    whyTraditionalAdviceFails: 'Standard Singapore advice to "add more assessment-book tuition" or "wait for KKH" worsens executive exhaustion. When a neurodivergent child holds it together for 6+ hours in a 35-student classroom, their prefrontal cortex is depleted by 4 PM.',
+    theNeuroscience: 'After-school restraint collapse combined with delayed executive task initiation makes unstructured 2-hour homework blocks neurologically impossible. Cortisol spikes shut down working memory—meaning stricter scolding actually slows processing speed further.',
+    actionableProtocolTonight: [
+      {
+        step: 1,
+        title: 'Keep Your KKH / NUH Queue & Institute a 30-Minute Decompression Buffer',
+        description: 'Do not start homework immediately after school. Provide a protein snack, water, and 20 minutes of movement or quiet sensory downtime first.',
+        wordForWordScript: '"Your brain worked hard in class all day. First snack and 20 minutes of play, then we tackle just two math questions together."'
+      },
+      {
+        step: 2,
+        title: 'Use 12-Minute Dopamine Sprints Instead of Marathon Tuition',
+        description: 'Break Singapore primary homework into 12-minute visual timer blocks with a 3-minute movement reset between subjects.',
+        wordForWordScript: '"Let\'s race the 12-minute timer on these 3 questions, then take a 3-minute stretch break."'
+      },
+      {
+        step: 3,
+        title: 'Engage Your MOE Form Teacher & SEN Officer Early',
+        description: 'You do not need to wait for final KKH paperwork to share functional classroom observations with your school\'s Allied Educator (LBS).',
+        wordForWordScript: '"While we await our KKH CDU appointment, we\'d love to collaborate with the school\'s SEN Officer on simple classroom seating and break cues."'
+      }
+    ],
+    whatNeverToDo: [
+      'Stacking 3 hours of evening tuition on top of an exhausted neurodivergent child',
+      'Assuming online parent coaching removes you from the subsidized KKH/NUH queue (it does not)',
+      'Using shouting or screen-ban threats during a physiological meltdown'
+    ],
+    clinicalTakeaway: 'Keep your public KKH/NUH referral active while transforming your evenings tonight with sensory decompression, short visual work blocks, and proactive MOE school collaboration.',
+    relatedBlogSlug: 'after-school-restraint-collapse-masking-meltdowns',
+    relatedCompareSlug: 'kkh-nuh-public-assessment-vs-private-clinic-singapore',
+    relatedAlternativeSlug: 'alternatives-to-kkh-nuh-waitlists-singapore',
+    heroImage: '/images/blog/screen-time-hero.jpg'
+  },
+  {
+    slug: 'singapore-grandparents-helper-discipline-clashes-adhd',
+    title: 'Parents, Grandparents & Helper Disagree on Discipline for Our Neurodivergent Child in Singapore',
+    subredditVibe: 'r/singapore • r/Parenting',
+    parentFrustrationScore: 'Urgency: Moderate-High • Multi-Generational Friction',
+    rawParentQuote: '"I try to stay calm during sensory meltdowns, but my parents say I\'m spoiling him and our helper gets confused with different rules. Our child is now melting down even more because everyone reacts differently."',
+    whyTraditionalAdviceFails: 'Generic Western parenting scripts ignore multi-generational caregiving in Singapore HDB and condo households where grandparents and domestic helpers handle after-school transitions.',
+    theNeuroscience: 'Unpredictable caregiver responses keep a sensitive child\'s amygdala in hyper-vigilant threat mode. Consistency across all adults—using simple visual boards rather than verbal lectures—lowers nervous-system arousal within days.',
+    actionableProtocolTonight: [
+      {
+        step: 1,
+        title: 'Create One Visual Routine Chart for Everyone',
+        description: 'Post a 4-picture after-school routine on the fridge so parents, grandparents, and your helper follow the exact same sequence without arguing.',
+        wordForWordScript: '"Let\'s all point to the chart together so he knows what comes next without anyone having to shout."'
+      },
+      {
+        step: 2,
+        title: 'Give Grandparents a Calm, Respectful Role',
+        description: 'Honor elders\' wisdom while explaining sensory overload as a physical "traffic jam in the brain" rather than disrespect.',
+        wordForWordScript: '"Just like a migraine makes loud noise painful, his brain gets overloaded after school. Quiet space for 15 minutes helps him listen respectfully."'
+      }
+    ],
+    whatNeverToDo: [
+      'Debating discipline strategies in front of your child during a meltdown',
+      'Leaving your domestic helper without clear, calm 1-sentence de-escalation scripts'
+    ],
+    clinicalTakeaway: 'When all caregivers in a Singapore household use one simple visual routine, meltdowns drop rapidly and family harmony returns.',
+    relatedBlogSlug: 'explaining-adhd-to-grandparents-joint-family',
+    relatedCompareSlug: 'moe-mainstream-sen-support-vs-sped-international-singapore',
+    relatedAlternativeSlug: 'alternatives-to-traditional-aba-therapy-singapore',
+    heroImage: '/images/press/rabbia-ashraf-ibt-international-behavior-therapist-certification.webp'
+  },
+  {
+    slug: 'joint-family-elders-dismiss-adhd-speech-delay',
+    title: 'Grandparents & In-Laws Say Our Child\'s ADHD / Speech Delay Is Just "Spoiling" or "Shyness"',
+    subredditVibe: 'r/pakistan • r/DesiParents • r/Parenting',
+    parentFrustrationScore: 'Urgency: High • Joint-Family Guilt & Delay',
+    rawParentQuote: '"My mother-in-law insists our 4-year-old doesn\'t need a psychologist—she says boys speak late, or that his hyperactivity just needs stricter punishment. Meanwhile I\'m exhausted and watching him fall behind."',
+    whyTraditionalAdviceFails: 'Telling South Asian or Gulf diaspora parents to "just ignore your family" creates severe marital and household conflict. Parents need culturally respectful language in English or Urdu that honors elders while protecting early intervention.',
+    theNeuroscience: 'Early neuroplasticity between ages 2 and 7 is the highest-leverage window for speech, sensory, and executive-function support. Waiting until age 7–8 because "his uncle also talked late" costs crucial developmental momentum.',
+    actionableProtocolTonight: [
+      {
+        step: 1,
+        title: 'Frame Support Around Brain Skills, Not Labels',
+        description: 'Discuss attention, speech clarity, and calm routines as practical learning skills rather than stigmatized medical labels.',
+        wordForWordScript: '"We are learning simple home routines from a child development specialist so he feels calmer, listens better, and succeeds in school."'
+      },
+      {
+        step: 2,
+        title: 'Book a Bilingual (English / Urdu) Parent Consultation',
+        description: 'Equip both parents with unified, culturally fluent strategies so you stop absorbing daily blame and start seeing measurable progress at home.',
+        wordForWordScript: '"Having clear, step-by-step home strategies gives us confidence and keeps our home peaceful."'
+      }
+    ],
+    whatNeverToDo: [
+      'Delaying early developmental guidance for years out of fear of family judgment',
+      'Allowing harsh physical or shame-based punishment for neurodevelopmental restlessness'
+    ],
+    clinicalTakeaway: 'You can respect your elders deeply while still giving your child modern, evidence-based developmental support today.',
+    relatedBlogSlug: 'explaining-adhd-to-grandparents-joint-family',
+    relatedCompareSlug: 'speech-delay-vs-autism-spectrum-disorder',
+    heroImage: '/images/press/rabbia-ashraf-ablls-r-professional-workshop-certificate.webp'
   }
 ];

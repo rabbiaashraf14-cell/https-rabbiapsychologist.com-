@@ -9,6 +9,7 @@ import { countries } from '../../data/locations/countries';
 import { cities } from '../../data/locations/cities';
 import { getRegionSlug, getCityPath, type PublicCityProjection } from '../../data/locations/locationHelpers';
 import { isLocationEligibleForPublicRoute } from '../../data/locations/locationValidation';
+import { getRegionalLinksForLocation } from '../../data/regionalCareProfiles';
 
 export function getStaticPaths() {
   // Only publish countries that are marked 'planned' for now (representing the first rollout/valid countries)
@@ -25,6 +26,7 @@ const regionSlug = getRegionSlug(country.countrySlug, country.publicationRegion)
 
 // Find cities in this country to display as text (since city pages are not published)
 const countryCities = cities.filter(c => c.countrySlug === country.countrySlug);
+const regionalLinks = getRegionalLinksForLocation(country.countrySlug);
 
 // SEO & Schema
 const title = `Online Parent Guidance in ${country.countryName} | Rabbia Psychologist`;
@@ -235,6 +237,53 @@ const faqSchema = {
 
         <div class="text-center mt-12 text-sm text-gray-500">
            Note: Support is provided via secure online video consultation. We do not operate physical clinics in these locations unless explicitly stated.
+        </div>
+      </div>
+    </section>
+  )}
+
+  {(regionalLinks.comparisons.length > 0 || regionalLinks.alternatives.length > 0) && (
+    <section class="py-16 bg-slate-50 border-t border-gray-100">
+      <div class="container mx-auto px-4 max-w-6xl">
+        <div class="text-center mb-10">
+          <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-3">
+            {country.countryName} Care Comparisons &amp; Waitlist Alternatives
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto text-sm md:text-base">
+            Explore evidence-based comparisons and immediate alternatives tailored to healthcare and school systems in {country.countryName}.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          {regionalLinks.comparisons.length > 0 && (
+            <div class="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 class="font-bold text-brand-navy mb-4">Programmatic Care Comparisons</h3>
+              <ul class="space-y-3">
+                {regionalLinks.comparisons.map((link) => (
+                  <li>
+                    <a href={link.href} class="flex items-center justify-between gap-3 text-sm font-medium text-blue-700 hover:text-brand-navy">
+                      <span>{link.label}</span>
+                      <span class="text-xs px-2 py-0.5 rounded-full bg-blue-50 text-brand-navy shrink-0">{link.badge}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {regionalLinks.alternatives.length > 0 && (
+            <div class="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 class="font-bold text-brand-navy mb-4">Waitlist &amp; Therapy Alternatives</h3>
+              <ul class="space-y-3">
+                {regionalLinks.alternatives.map((link) => (
+                  <li>
+                    <a href={link.href} class="flex items-center justify-between gap-3 text-sm font-medium text-emerald-800 hover:text-brand-navy">
+                      <span>{link.label}</span>
+                      <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-900 shrink-0">{link.badge}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </div>
     </section>

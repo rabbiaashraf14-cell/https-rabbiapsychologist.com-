@@ -35,16 +35,24 @@ const schema = {
       "name": item.title,
       "description": item.metaDescription,
       "inLanguage": "en",
+      "dateModified": "2026-11-29",
+      "lastReviewed": "2026-11-29",
       "author": {
         "@type": "Person",
         "name": "Rabbia Ashraf",
         "jobTitle": "Clinical Psychologist & Certified ADOS-2 Practitioner",
-        "url": "https://www.rabbiapsychologist.com/about/"
+        "url": "https://www.rabbiapsychologist.com/about/",
+        "hasCredential": ["MS Clinical Psychology", "Certified ADOS-2 Practitioner", "ABLLS-R Certified", "VB-MAPP Certified", "International Behavior Therapist (IBT)"],
+        "sameAs": [
+          "https://www.rabbiapsychologist.com/about/",
+          "https://www.rabbiapsychologist.com/credentials/"
+        ]
       },
       "reviewedBy": {
         "@type": "Person",
         "name": "Rabbia Ashraf",
-        "jobTitle": "Clinical Psychologist"
+        "jobTitle": "Clinical Psychologist",
+        "url": "https://www.rabbiapsychologist.com/credentials/"
       },
       "medicalAudience": {
         "@type": "MedicalAudience",
@@ -318,7 +326,12 @@ const schema = {
       <ul class="space-y-2 text-xs text-gray-600 leading-relaxed">
         {item.peerReviewedCitations.map(cite => (
           <li class="pl-3 border-l-2 border-gray-300">
-            {cite.citation}
+            <span>{cite.citation}</span>
+            {cite.doiOrUrl && (
+              <a href={cite.doiOrUrl} target="_blank" rel="noopener noreferrer" class="ml-2 text-blue-700 hover:underline font-semibold">
+                View Source &rarr;
+              </a>
+            )}
           </li>
         ))}
       </ul>

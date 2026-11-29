@@ -1,3 +1,9 @@
+import {
+  nationalAlternatives,
+  buildCityAlternatives,
+  type AlternativeItem
+} from './regionalCareProfiles';
+
 export interface AlternativeOption {
   name: string;
   categoryType: string;
@@ -10,7 +16,7 @@ export interface AlternativeOption {
   recommendedFirstStep: string;
 }
 
-export const alternatives = [
+export const alternatives: AlternativeItem[] = [
   {
     slug: 'alternatives-to-nhs-autism-assessment-waitlist',
     title: 'Alternatives to 2-3 Year NHS Autism Assessment Waitlists: An Evidence-Based Action Plan',
@@ -141,7 +147,7 @@ export const alternatives = [
         answer: 'Legally, no. In the UK (SEND Code of Practice 2015) and the US (IDEA Section 504), schools are legally required to provide reasonable adjustments based on a child\'s identified functional educational and sensory needs, regardless of whether a formal medical diagnosis has yet been finalized.'
       }
     ],
-    heroImage: '/_astro/morning-routine-problems-in-adhd.webp'
+    heroImage: '/images/blog/adhd-vs-hyperactivity-hero.jpg'
   },
   {
     slug: 'alternatives-to-traditional-aba-therapy',
@@ -275,7 +281,7 @@ export const alternatives = [
         answer: 'Yes. The most effective early developmental interventions (such as the Early Start Denver Model, DIR/Floortime, and Paediatric Autism Communication Therapy - PACT) are 100% play-based, child-led, and centered on joyful parent-child reciprocity.'
       }
     ],
-    heroImage: '/_astro/behaviour-is-communication-finding-the-why.webp'
+    heroImage: '/images/blog/screen-time-hero.jpg'
   },
   {
     slug: 'alternatives-to-in-person-assessment-for-expat-families',
@@ -389,6 +395,8 @@ export const alternatives = [
         answer: 'We utilize a proven two-part observation protocol: first, structured asynchronous high-definition video recordings of specific everyday home routines (mealtimes, unstructured sibling play, and challenging transition times); second, direct interactive telehealth observation via video with parent co-facilitation.'
       }
     ],
-    heroImage: '/_astro/pda-autism-demand-avoidance-vs-defiance.jpg'
+    heroImage: '/images/press/rabbia-ashraf-university-of-colorado-adhd-autism-school-certificate.webp'
   }
 ];
+
+alternatives.push(...nationalAlternatives, ...buildCityAlternatives());
