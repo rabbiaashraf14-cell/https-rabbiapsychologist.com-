@@ -15,6 +15,18 @@ export interface BlogArticle {
 
 export const articles: BlogArticle[] = [
   {
+    title: "How a Child with a Cognitive Deficit Develops Low Self-Esteem (And How to Rebuild It)",
+    excerpt: "Why children with working memory, processing speed, or reasoning differences whisper 'I'm stupid'—the 5-stage pathway from academic friction to shame, hidden signs, and clinical strategies to rebuild confidence.",
+    author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
+    date: "Dec 1, 2026",
+    categories: ["Learning Difficulties", "Emotional Regulation", "Parent Guidance"],
+    href: "/blog/how-cognitive-deficits-cause-low-self-esteem-in-children/",
+    featured: true,
+    readTime: "6 min read",
+    targetKeywords: ["cognitive deficit low self esteem child", "child with cognitive impairment low confidence", "why struggling learners feel stupid", "rebuild self esteem child learning difficulties"],
+    keyTakeaway: "Low self-esteem in children with cognitive deficits stems from chronic mismatch and adult mislabeling, not lack of worth. Externalize bottlenecks, praise strategy, and protect non-academic islands of competence."
+  },
+  {
     title: "Why Does My Child Obsess Over 'Fairness'? Justice Sensitivity & Cognitive Inflexibility in ADHD and Autism",
     excerpt: "Why slight inequalities trigger screaming meltdowns in neurodivergent children. The neuroscience of anterior insula threat signaling, the Band-Aid Metaphor, and how to teach fairness vs equality.",
     author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
