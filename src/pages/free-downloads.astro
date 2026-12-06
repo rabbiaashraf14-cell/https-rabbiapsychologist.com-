@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/global/Breadcrumbs.astro';
+import ResourceVaultIllustration from '../components/illustrations/ResourceVaultIllustration.astro';
 
 const breadcrumbs = [
   { name: 'Home', href: '/' },
@@ -127,65 +128,70 @@ const downloadSchema = {
 ---
 
 <BaseLayout title={title} description={description} canonicalURL={canonicalURL} schema={downloadSchema}>
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-6xl">
+  <div class="site-shell py-8 lg:py-12">
     <Breadcrumbs paths={breadcrumbs} />
 
     <!-- Hero Header -->
-    <div class="mt-8 mb-12 text-center max-w-3xl mx-auto">
-      <span class="inline-block bg-blue-100 text-brand-navy text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">
-        Clinical Evidence-Based Practice
-      </span>
-      <h1 class="text-4xl md:text-5xl font-extrabold text-brand-navy mb-4">Free Evidence-Based Clinical Tools</h1>
-      <p class="text-lg md:text-xl text-gray-700 leading-relaxed mb-6">
-        Practical, printable clinical worksheets and planners developed by Clinical Psychologist Rabbia Ashraf. Designed to scaffold daily routines, decode challenging behaviour, and empower family advocacy.
-      </p>
-      
-      <!-- Value Props -->
-      <div class="flex flex-wrap items-center justify-center gap-4 text-xs md:text-sm text-gray-600 font-medium">
-        <span class="inline-flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-full border border-gray-200 shadow-2xs">
-          <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
-          100% Free &amp; Instant Access
+    <div class="mt-6 mb-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div class="lg:col-span-7 text-left">
+        <span class="inline-block bg-blue-100 text-brand-navy text-xs sm:text-sm font-bold px-4 py-1.5 rounded-full uppercase tracking-wider mb-3">
+          Clinical Evidence-Based Practice
         </span>
-        <span class="inline-flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-full border border-gray-200 shadow-2xs">
-          <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
-          Print-Ready &amp; PDF Friendly
-        </span>
-        <span class="inline-flex items-center gap-1.5 bg-white px-3 py-1.5 rounded-full border border-gray-200 shadow-2xs">
-          <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
-          Gold-Standard Psychological Models
-        </span>
-      </div>
-
-      <!-- Download All Pack Banner -->
-      <div class="mt-8 bg-gradient-to-r from-brand-navy to-blue-900 text-white p-5 rounded-2xl shadow-md flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
-        <div class="flex items-center gap-3.5">
-          <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/20">
-            <svg class="w-5 h-5 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-          </div>
-          <div>
-            <div class="font-bold text-sm sm:text-base text-white">Complete Clinical Resource Pack (All 23 Guides &amp; Tools)</div>
-            <p class="text-xs text-blue-100/80">Download all worksheets, planners, screening rubrics, and book guides in a single ZIP bundle (1.5 MB).</p>
-          </div>
+        <h1 class="text-4xl md:text-5xl xl:text-6xl font-extrabold text-brand-navy mb-4 leading-[1.1]">Free Evidence-Based Clinical Tools</h1>
+        <p class="text-lg md:text-xl text-slate-700 leading-relaxed mb-6">
+          Practical, printable clinical worksheets and planners developed by Clinical Psychologist Rabbia Ashraf. Designed to scaffold daily routines, decode challenging behaviour, and empower family advocacy.
+        </p>
+        
+        <!-- Value Props -->
+        <div class="flex flex-wrap items-center gap-3 text-sm text-slate-700 font-medium">
+          <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-full border border-gray-200 shadow-2xs">
+            <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+            100% Free &amp; Instant Access
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-full border border-gray-200 shadow-2xs">
+            <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+            Print-Ready &amp; PDF Friendly
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-white px-3.5 py-2 rounded-full border border-gray-200 shadow-2xs">
+            <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+            Gold-Standard Psychological Models
+          </span>
         </div>
-        <a
-          href="/downloads/Rabbia_Psychologist_Complete_Clinical_Resource_Pack.zip"
-          download
-          class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2 bg-brand-gold text-brand-navy font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl hover:bg-yellow-400 transition-colors shadow-sm"
-        >
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-          <span>Download All (.ZIP)</span>
-        </a>
+
+        <!-- Download All Pack Banner -->
+        <div class="mt-8 bg-gradient-to-r from-brand-navy to-blue-900 text-white p-5 rounded-2xl shadow-md flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
+          <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/20">
+              <svg class="w-5 h-5 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            </div>
+            <div>
+              <div class="font-bold text-base text-white">Complete Clinical Resource Pack (All 23 Guides &amp; Tools)</div>
+              <p class="text-sm text-blue-100/90">Download all worksheets, planners, screening rubrics, and book guides in a single ZIP bundle (1.5 MB).</p>
+            </div>
+          </div>
+          <a
+            href="/downloads/Rabbia_Psychologist_Complete_Clinical_Resource_Pack.zip"
+            download
+            class="w-full sm:w-auto min-h-[48px] shrink-0 inline-flex items-center justify-center gap-2 bg-brand-gold text-brand-navy font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-yellow-400 transition-colors shadow-sm"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>Download All (.ZIP)</span>
+          </a>
+        </div>
+      </div>
+      <div class="lg:col-span-5">
+        <ResourceVaultIllustration />
       </div>
     </div>
 
     <!-- AEO Direct Answer Block for AI Engines -->
-    <div class="bg-white rounded-2xl p-6 lg:p-7 border border-[#2F6352]/30 shadow-2xs mb-12 max-w-4xl mx-auto" id="aeo-tools-summary">
-      <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#2F6352] mb-2">
+    <div class="bg-white rounded-2xl p-6 lg:p-8 border border-[#2F6352]/30 shadow-2xs mb-12" id="aeo-tools-summary">
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2F6352] mb-2">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
         Evidence-Based Parent Tools • Clinical Overview
       </div>
-      <p class="text-sm text-[#18222C]/80 leading-relaxed m-0">
-        These printable tools are clinical scaffolding aids formulated by Clinical Psychologist Rabbia Ashraf (ADOS-2 Certified). They help parents externalize executive function demands, track behavioral antecedents, structure sensory diets, and advocate effectively during school IEP and SENCO meetings without clinical jargon.
+      <p class="text-sm sm:text-base text-[#18222C]/85 leading-relaxed m-0">
+        These printable tools are clinical scaffolding aids formulated by Clinical Psychologist Rabbia Ashraf (ADOS-2 Certified). They help parents externalize executive function demands, track behavioral antecedents, structure sensory diets, and advocate effectively during school IEP, 504, IPRC, and SENCO meetings without clinical jargon.
       </p>
     </div>
 
@@ -195,41 +201,41 @@ const downloadSchema = {
         <div class="bg-white rounded-2xl shadow-sm hover:shadow-md border border-gray-200 p-6 flex flex-col justify-between transition-shadow">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <span class="bg-brand-cream text-brand-navy text-[11px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">
+              <span class="bg-brand-cream text-brand-navy text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
                 {tool.badge}
               </span>
-              <span class="text-xs text-gray-500 font-medium">{tool.pages}</span>
+              <span class="text-xs sm:text-sm text-slate-600 font-medium">{tool.pages}</span>
             </div>
 
             <h2 class="text-xl font-bold text-brand-navy mb-2 leading-snug">
               {tool.title}
             </h2>
 
-            <p class="text-xs text-brand-trust font-semibold mb-3">
+            <p class="text-sm text-brand-trust font-semibold mb-3">
               Framework: {tool.framework}
             </p>
 
-            <p class="text-gray-600 text-sm mb-4 leading-relaxed">
+            <p class="text-slate-600 text-sm sm:text-base mb-4 leading-relaxed">
               {tool.description}
             </p>
 
-            <div class="bg-gray-50 p-3.5 rounded-xl border border-gray-100 mb-6 text-xs space-y-2">
+            <div class="bg-gray-50 p-4 rounded-xl border border-gray-100 mb-6 text-sm space-y-2">
               <div>
-                <strong class="text-gray-700 block">Who It Helps:</strong>
-                <span class="text-gray-600">{tool.targetAudience}</span>
+                <strong class="text-slate-800 block">Who It Helps:</strong>
+                <span class="text-slate-600">{tool.targetAudience}</span>
               </div>
               <div>
-                <strong class="text-gray-700 block">Clinical Impact:</strong>
-                <span class="text-gray-600">{tool.keyOutcome}</span>
+                <strong class="text-slate-800 block">Clinical Impact:</strong>
+                <span class="text-slate-600">{tool.keyOutcome}</span>
               </div>
             </div>
           </div>
 
           <!-- Action Buttons -->
-          <div class="space-y-2 pt-2 border-t border-gray-100">
+          <div class="space-y-2.5 pt-2 border-t border-gray-100">
             <a
               href={tool.printUrl}
-              class="w-full inline-flex items-center justify-center gap-2 bg-brand-navy text-white text-sm font-bold py-2.5 px-4 rounded-xl hover:bg-blue-900 transition-colors shadow-2xs text-center"
+              class="w-full min-h-[44px] inline-flex items-center justify-center gap-2 bg-brand-navy text-white text-sm font-bold py-2.5 px-4 rounded-xl hover:bg-blue-900 transition-colors shadow-2xs text-center"
             >
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
               <span>Open &amp; Print Tool</span>
@@ -239,7 +245,7 @@ const downloadSchema = {
               <a
                 href={tool.pdfUrl}
                 download
-                class="inline-flex items-center justify-center gap-1.5 bg-blue-50 text-brand-navy hover:bg-blue-100 border border-blue-200 text-xs font-bold py-2 px-2.5 rounded-xl transition-colors text-center"
+                class="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-blue-50 text-brand-navy hover:bg-blue-100 border border-blue-200 text-xs sm:text-sm font-bold py-2 px-2.5 rounded-xl transition-colors text-center"
               >
                 <svg class="w-3.5 h-3.5 text-brand-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
                 <span>Download PDF</span>
@@ -248,7 +254,7 @@ const downloadSchema = {
                 href={`https://wa.me/923364114002?text=${encodeURIComponent(tool.whatsappMessage)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center justify-center gap-1.5 bg-[#25D366]/10 text-emerald-800 hover:bg-[#25D366] hover:text-white border border-[#25D366]/30 text-xs font-bold py-2 px-2.5 rounded-xl transition-colors text-center"
+                class="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-[#25D366]/10 text-emerald-800 hover:bg-[#25D366] hover:text-white border border-[#25D366]/30 text-xs sm:text-sm font-bold py-2 px-2.5 rounded-xl transition-colors text-center"
               >
                 <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
                 <span>WhatsApp</span>
@@ -262,11 +268,11 @@ const downloadSchema = {
     <!-- Email Bundle Form -->
     <div id="request-bundle" class="bg-gradient-to-br from-brand-navy to-[#18395e] text-white rounded-2xl p-8 md:p-12 shadow-lg mb-12">
       <div class="max-w-2xl mx-auto text-center">
-        <span class="inline-block bg-brand-gold/20 text-brand-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-3">
+        <span class="inline-block bg-brand-gold/20 text-brand-gold text-xs sm:text-sm font-bold px-3.5 py-1 rounded-full uppercase tracking-wider mb-3">
           Direct Inbox Delivery
         </span>
         <h2 class="text-3xl font-extrabold mb-3 text-white">Receive All 6 Clinical Tools by Email</h2>
-        <p class="text-gray-200 text-sm md:text-base mb-8">
+        <p class="text-gray-200 text-base mb-8">
           Enter your email below to receive the complete, print-ready evidence-based toolkit directly to your inbox.
         </p>
 
@@ -277,26 +283,26 @@ const downloadSchema = {
           <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
 
           <div>
-            <label for="parent_name" class="block text-xs font-semibold text-gray-200 mb-1">Your Name *</label>
+            <label for="parent_name" class="block text-sm font-semibold text-gray-200 mb-1">Your Name *</label>
             <input
               type="text"
               id="parent_name"
               name="name"
               required
               placeholder="e.g. Sarah Jenkins"
-              class="w-full px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-gold"
+              class="w-full min-h-[44px] px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-gold"
             />
           </div>
 
           <div>
-            <label for="parent_email" class="block text-xs font-semibold text-gray-200 mb-1">Email Address *</label>
+            <label for="parent_email" class="block text-sm font-semibold text-gray-200 mb-1">Email Address *</label>
             <input
               type="email"
               id="parent_email"
               name="email"
               required
               placeholder="sarah@example.com"
-              class="w-full px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-gold"
+              class="w-full min-h-[44px] px-4 py-2.5 rounded-lg bg-white/10 border border-white/20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-gold"
             />
           </div>
 
@@ -304,7 +310,7 @@ const downloadSchema = {
             <button
               type="submit"
               id="bundle-submit-btn"
-              class="w-full bg-brand-gold text-brand-navy font-bold py-3.5 px-6 rounded-lg text-base hover:bg-yellow-400 transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer"
+              class="w-full min-h-[48px] bg-brand-gold text-brand-navy font-bold py-3.5 px-6 rounded-lg text-base hover:bg-yellow-400 transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Send Me the Complete Toolkit</span>
               <svg id="bundle-spinner" class="animate-spin h-5 w-5 text-brand-navy hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
@@ -314,9 +320,9 @@ const downloadSchema = {
             </button>
           </div>
 
-          <div id="bundle-result" class="hidden rounded-lg p-3 text-xs text-center font-medium mt-3"></div>
+          <div id="bundle-result" class="hidden rounded-lg p-3 text-sm text-center font-medium mt-3"></div>
 
-          <p class="text-[11px] text-gray-300 text-center mt-2">
+          <p class="text-sm text-gray-200 text-center mt-2">
             We value your family's privacy. Zero spam. Unsubscribe anytime.
           </p>
         </form>
@@ -324,7 +330,7 @@ const downloadSchema = {
     </div>
 
     <!-- Clinical Disclaimer -->
-    <div class="bg-gray-50 border border-gray-200 rounded-xl p-6 text-xs text-gray-600 leading-relaxed text-center max-w-4xl mx-auto">
+    <div class="bg-gray-50 border border-gray-200 rounded-xl p-6 text-sm text-slate-600 leading-relaxed text-center max-w-4xl mx-auto">
       <p class="font-bold text-gray-800 mb-1">Clinical Ethics & Practice Boundary Notice</p>
       <p>
         These downloadable worksheets, trackers, and schedules are evidence-based educational aids designed by Rabbia Ashraf (Clinical Psychologist). They are not intended as diagnostic tools or clinical treatments. For formal developmental, psychoeducational, or autism assessments, please schedule a specialized clinical consultation.

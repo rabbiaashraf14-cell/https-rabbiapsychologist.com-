@@ -63,5 +63,8 @@ playwright-report/
 *.tsbuildinfo
 scratch/
 
-.sessions/
-.social-sessions/
+# Social Media Automation Engine local data
+social-media-automation-engine/node_modules/
+social-media-automation-engine/profiles/
+social-media-automation-engine/proofs/*.png
+social-media-automation-engine/results/*.json

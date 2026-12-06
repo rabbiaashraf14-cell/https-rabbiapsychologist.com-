@@ -110,104 +110,104 @@ const sortedArticles = [...articles].sort((a, b) => new Date(b.date).getTime() -
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   </Fragment>
 
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-5xl">
+  <div class="site-shell py-10">
     <Breadcrumbs paths={breadcrumbs} />
 
     <!-- 1. Blog hero -->
     <div class="mt-8 mb-12 text-center">
-      <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-gold bg-brand-cream border border-brand-gold/30 px-3 py-1 rounded-full mb-3">
-        Clinical Child Psychology & Parent Guidance
+      <span class="inline-block text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-gold bg-white border border-brand-gold/30 px-4 py-1.5 rounded-full mb-4">
+        Clinical Child Psychology &amp; Parent Guidance
       </span>
-      <h1 class="text-4xl md:text-5xl font-bold text-brand-navy mb-6">Child Psychology, ADHD, Autism & Parent Guidance Blog</h1>
+      <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-brand-navy mb-5 leading-[1.12]">Child Psychology, ADHD, Autism &amp; Parent Guidance Blog</h1>
 
       <!-- 2. Intro -->
-      <p class="text-xl text-gray-700 max-w-3xl mx-auto mb-8 leading-relaxed">
+      <p class="text-readable text-gray-700 max-w-4xl mx-auto mb-8">
         Evidence-based, compassionate clinical insights by Clinical Psychologist Rabbia Ashraf. Navigating autism, ADHD, PDA, emotional dysregulation, school advocacy, and psychological assessment reports.
       </p>
     </div>
 
-    <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
 
       <!-- Sidebar / Filters -->
-      <div class="lg:col-span-1 space-y-8">
+      <div class="lg:col-span-3 space-y-8">
         <!-- 3. Featured categories -->
-        <div class="bg-gray-50 p-6 rounded-xl border border-gray-100">
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs">
           <h2 class="text-xl font-bold text-brand-navy mb-4 border-b pb-2">Browse by Concern</h2>
-          <ul class="space-y-2">
+          <ul class="space-y-1">
             {categories.map((category) => (
-              <li><a href="/resources/" class="text-brand-trust hover:underline font-medium">{category}</a></li>
+              <li><a href="/resources/" class="text-brand-navy hover:underline font-medium text-sm sm:text-base min-h-[44px] flex items-center py-1.5">{category}</a></li>
             ))}
           </ul>
         </div>
 
         <!-- 5. Most helpful for parents starting today -->
-        <div class="bg-brand-cream p-6 rounded-xl border border-brand-sky">
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs">
           <h2 class="text-xl font-bold text-brand-navy mb-4 border-b pb-2 border-brand-navy/20">Most Helpful for Parents Starting Today</h2>
-          <ul class="space-y-3">
+          <ul class="space-y-1">
             {startingArticles.map((article) => (
-              <li><a href={article.href} class="text-brand-trust hover:underline font-medium block">{article.title}</a></li>
+              <li><a href={article.href} class="text-brand-navy hover:underline font-medium text-sm sm:text-base min-h-[44px] flex items-center py-2 leading-snug">{article.title}</a></li>
             ))}
           </ul>
         </div>
 
         <!-- Clinical Consultation Callout -->
-        <div class="bg-brand-navy text-white p-6 rounded-xl shadow-sm">
-          <h3 class="font-bold text-lg mb-2 text-white">Need Clinical Guidance?</h3>
-          <p class="text-xs text-brand-cream leading-relaxed mb-4">
-            Direct online parent coaching & child developmental consultations with Clinical Psychologist Rabbia Ashraf.
+        <div class="bg-brand-navy text-white p-7 rounded-2xl shadow-sm">
+          <h3 class="font-bold text-xl mb-2 text-white">Need Clinical Guidance?</h3>
+          <p class="text-sm sm:text-base text-brand-cream leading-relaxed mb-5">
+            Direct online parent coaching &amp; child developmental consultations with Clinical Psychologist Rabbia Ashraf.
           </p>
-          <a href="/book/" class="block text-center bg-brand-gold text-brand-navy font-bold text-xs py-2.5 px-4 rounded-lg hover:bg-white transition-colors">
+          <a href="/book/" class="min-h-[48px] flex items-center justify-center text-center bg-brand-gold text-brand-navy font-bold text-sm sm:text-base py-3 px-4 rounded-xl hover:bg-white transition-colors">
             Book Consultation
           </a>
         </div>
       </div>
 
       <!-- Main Blog List -->
-      <div class="lg:col-span-3">
+      <div class="lg:col-span-9">
         <!-- Clinical Topic Clusters Hub (Internal Linking) -->
-        <section class="mb-8 bg-white rounded-2xl border border-[#E6DFD3] p-6 shadow-xs" aria-label="Clinical Topic Clusters">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-            <h2 class="text-lg font-extrabold text-brand-navy">Explore by Clinical Topic Cluster</h2>
-            <a href="/compare/" class="text-xs font-bold text-blue-700 hover:underline">View All 32 Clinical Comparisons &rarr;</a>
+        <section class="mb-10 bg-white rounded-3xl border border-[#E6DFD3] p-7 shadow-xs" aria-label="Clinical Topic Clusters">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+            <h2 class="text-xl sm:text-2xl font-extrabold text-brand-navy">Explore by Clinical Topic Cluster</h2>
+            <a href="/compare/" class="min-h-[44px] inline-flex items-center text-sm font-bold text-blue-700 hover:underline">View All 32 Clinical Comparisons &rarr;</a>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-            <div class="bg-[#FAF7F2] rounded-xl p-4 border border-[#E6DFD3]">
-              <a href="/services/adhd-support/" class="font-bold text-brand-navy hover:text-blue-700 block mb-1.5">1. ADHD &amp; Executive Function &rarr;</a>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm sm:text-base">
+            <div class="bg-[#FAF7F2] rounded-2xl p-5 border border-[#E6DFD3]">
+              <a href="/services/adhd-support/" class="font-bold text-brand-navy hover:text-blue-700 min-h-[44px] flex items-center mb-1">1. ADHD &amp; Executive Function &rarr;</a>
               <ul class="space-y-1 text-gray-700">
-                <li><a href="/blog/morning-routine-problems-in-adhd/" class="hover:underline">ADHD Morning Routine Chaos</a></li>
-                <li><a href="/blog/adhd-morning-routine-and-executive-dysfunction/" class="hover:underline">Executive Dysfunction &amp; Mornings</a></li>
-                <li><a href="/compare/adhd-vs-sensory-processing-disorder/" class="hover:underline">Compare: ADHD vs. Sensory Processing</a></li>
+                <li><a href="/blog/morning-routine-problems-in-adhd/" class="hover:underline min-h-[40px] flex items-center py-1">ADHD Morning Routine Chaos</a></li>
+                <li><a href="/blog/adhd-morning-routine-and-executive-dysfunction/" class="hover:underline min-h-[40px] flex items-center py-1">Executive Dysfunction &amp; Mornings</a></li>
+                <li><a href="/compare/adhd-vs-sensory-processing-disorder/" class="hover:underline min-h-[40px] flex items-center py-1">Compare: ADHD vs. Sensory Processing</a></li>
               </ul>
             </div>
-            <div class="bg-[#FAF7F2] rounded-xl p-4 border border-[#E6DFD3]">
-              <a href="/services/asd-support/" class="font-bold text-brand-navy hover:text-blue-700 block mb-1.5">2. Autism, Speech &amp; Assessments &rarr;</a>
+            <div class="bg-[#FAF7F2] rounded-2xl p-5 border border-[#E6DFD3]">
+              <a href="/services/asd-support/" class="font-bold text-brand-navy hover:text-blue-700 min-h-[44px] flex items-center mb-1">2. Autism, Speech &amp; Assessments &rarr;</a>
               <ul class="space-y-1 text-gray-700">
-                <li><a href="/blog/ados-autism-assessment-gold-standard-hospital/" class="hover:underline">ADOS-2 Gold-Standard Assessment</a></li>
-                <li><a href="/blog/speech-delay-vs-autism-two-way-communication/" class="hover:underline">Speech Delay vs. Autism</a></li>
-                <li><a href="/compare/ados-2-vs-cars-2-autism-assessment/" class="hover:underline">Compare: ADOS-2 vs. CARS-2</a></li>
+                <li><a href="/blog/ados-autism-assessment-gold-standard-hospital/" class="hover:underline min-h-[40px] flex items-center py-1">ADOS-2 Gold-Standard Assessment</a></li>
+                <li><a href="/blog/speech-delay-vs-autism-two-way-communication/" class="hover:underline min-h-[40px] flex items-center py-1">Speech Delay vs. Autism</a></li>
+                <li><a href="/compare/ados-2-vs-cars-2-autism-assessment/" class="hover:underline min-h-[40px] flex items-center py-1">Compare: ADOS-2 vs. CARS-2</a></li>
               </ul>
             </div>
-            <div class="bg-[#FAF7F2] rounded-xl p-4 border border-[#E6DFD3]">
-              <a href="/services/behaviour-planning/" class="font-bold text-brand-navy hover:text-blue-700 block mb-1.5">3. Meltdowns, Sensory &amp; Behaviour &rarr;</a>
+            <div class="bg-[#FAF7F2] rounded-2xl p-5 border border-[#E6DFD3]">
+              <a href="/services/behaviour-planning/" class="font-bold text-brand-navy hover:text-blue-700 min-h-[44px] flex items-center mb-1">3. Meltdowns, Sensory &amp; Behaviour &rarr;</a>
               <ul class="space-y-1 text-gray-700">
-                <li><a href="/blog/is-it-normal-4-year-old-still-has-major-meltdowns/" class="hover:underline">4-Year-Old Major Meltdowns Guide</a></li>
-                <li><a href="/blog/screen-time-and-emotional-regulation/" class="hover:underline">Screen Time &amp; Meltdown Transitions</a></li>
-                <li><a href="/compare/autism-meltdown-vs-temper-tantrum/" class="hover:underline">Compare: Meltdown vs. Tantrum</a></li>
+                <li><a href="/blog/is-it-normal-4-year-old-still-has-major-meltdowns/" class="hover:underline min-h-[40px] flex items-center py-1">4-Year-Old Major Meltdowns Guide</a></li>
+                <li><a href="/blog/screen-time-and-emotional-regulation/" class="hover:underline min-h-[40px] flex items-center py-1">Screen Time &amp; Meltdown Transitions</a></li>
+                <li><a href="/compare/autism-meltdown-vs-temper-tantrum/" class="hover:underline min-h-[40px] flex items-center py-1">Compare: Meltdown vs. Tantrum</a></li>
               </ul>
             </div>
-            <div class="bg-[#FAF7F2] rounded-xl p-4 border border-[#E6DFD3]">
-              <a href="/services/school-consultation/" class="font-bold text-brand-navy hover:text-blue-700 block mb-1.5">4. School IEP, Reports &amp; Waitlists &rarr;</a>
+            <div class="bg-[#FAF7F2] rounded-2xl p-5 border border-[#E6DFD3]">
+              <a href="/services/school-consultation/" class="font-bold text-brand-navy hover:text-blue-700 min-h-[44px] flex items-center mb-1">4. School IEP, Reports &amp; Waitlists &rarr;</a>
               <ul class="space-y-1 text-gray-700">
-                <li><a href="/blog/child-behaves-at-school-but-not-at-home/" class="hover:underline">Behaves at School, Melts Down at Home</a></li>
-                <li><a href="/blog/understanding-psychological-reports/" class="hover:underline">How to Read a Psychological Report</a></li>
-                <li><a href="/tools/school-accommodation-generator/" class="hover:underline font-semibold text-emerald-800">Free IEP / 504 / SEN Generator &rarr;</a></li>
+                <li><a href="/blog/child-behaves-at-school-but-not-at-home/" class="hover:underline min-h-[40px] flex items-center py-1">Behaves at School, Melts Down at Home</a></li>
+                <li><a href="/blog/understanding-psychological-reports/" class="hover:underline min-h-[40px] flex items-center py-1">How to Read a Psychological Report</a></li>
+                <li><a href="/tools/school-accommodation-generator/" class="hover:underline min-h-[40px] flex items-center py-1 font-semibold text-emerald-800">Free IEP / 504 / SEN Generator &rarr;</a></li>
               </ul>
             </div>
           </div>
         </section>
 
         <!-- 4. Featured articles section -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           {sortedArticles.map((article) => {
             const imageData = getArticleImage(article, localImages);
             return (
@@ -248,24 +248,24 @@ const sortedArticles = [...articles].sort((a, b) => new Date(b.date).getTime() -
               <div class="p-6 flex flex-col flex-grow">
                 <div class="flex gap-2 mb-3 flex-wrap items-center">
                   {article.featured && (
-                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-900 bg-amber-100 border border-amber-200 px-2 py-0.5 rounded-full flex items-center gap-1">
+                    <span class="text-xs font-bold uppercase tracking-wider text-amber-900 bg-amber-100 border border-amber-200 px-2.5 py-0.5 rounded-full flex items-center gap-1">
                       <span>★</span> Clinical Pillar
                     </span>
                   )}
                   {article.categories.map((cat) => (
-                    <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-2 py-1 rounded">{cat}</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-2.5 py-1 rounded">{cat}</span>
                   ))}
                   {article.readTime && (
-                    <span class="text-xs text-gray-500 font-medium ml-auto">⏱️ {article.readTime}</span>
+                    <span class="text-xs sm:text-sm text-gray-600 font-medium ml-auto">⏱️ {article.readTime}</span>
                   )}
                 </div>
-                <h3 class="text-xl font-bold text-brand-navy mb-2 leading-tight">
-                  <a href={article.href} class="hover:text-brand-trust transition-colors">{article.title}</a>
+                <h3 class="text-xl font-bold text-brand-navy mb-2.5 leading-snug">
+                  <a href={article.href} class="hover:text-brand-trust transition-colors inline-block py-1">{article.title}</a>
                 </h3>
-                <p class="text-gray-600 mb-4 flex-grow text-sm leading-relaxed">{article.excerpt}</p>
-                <div class="text-sm text-gray-500 mt-auto border-t pt-4 flex justify-between items-center">
-                  <span class="text-xs">{article.author}</span>
-                  <span class="text-brand-gold font-bold text-sm group-hover:translate-x-1 transition-transform">Read article &rarr;</span>
+                <p class="text-gray-700 mb-4 flex-grow text-sm sm:text-base leading-relaxed">{article.excerpt}</p>
+                <div class="text-sm text-gray-600 mt-auto border-t pt-4 flex justify-between items-center">
+                  <span>{article.author}</span>
+                  <a href={article.href} class="text-brand-gold font-bold text-sm min-h-[44px] inline-flex items-center group-hover:translate-x-1 transition-transform">Read article &rarr;</a>
                 </div>
               </div>
             </article>
@@ -274,27 +274,27 @@ const sortedArticles = [...articles].sort((a, b) => new Date(b.date).getTime() -
         </div>
 
         <!-- 7. Blog CTA -->
-        <div class="mt-12 bg-brand-navy text-white p-8 rounded-xl text-center shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="mt-12 bg-brand-navy text-white p-8 sm:p-10 rounded-3xl text-center shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
           <div class="text-left md:w-2/3">
-            <h2 class="text-2xl font-bold mb-4">Need help applying this to your child?</h2>
-            <p class="text-brand-cream">Turn reading into action. Get a personalized plan for your family's unique situation.</p>
+            <h2 class="text-2xl sm:text-3xl font-bold mb-3">Need help applying this to your child?</h2>
+            <p class="text-base text-brand-cream">Turn reading into action. Get a personalized plan for your family's unique situation.</p>
           </div>
           <div>
-            <a href="/start-here/" class="inline-block bg-white text-brand-navy px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition-colors whitespace-nowrap">Find Your Support Pathway</a>
+            <a href="/start-here/" class="min-h-[48px] inline-flex items-center justify-center bg-white text-brand-navy px-8 py-3.5 rounded-xl font-bold text-base hover:bg-gray-100 transition-colors whitespace-nowrap">Find Your Support Pathway</a>
           </div>
         </div>
 
         <!-- Internal Links for discovery -->
-        <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm font-medium">
-           <a href="/services/" class="text-brand-trust hover:underline">Services</a>
-           <span class="text-gray-300">|</span>
-           <a href="/pricing/" class="text-brand-trust hover:underline">Pricing</a>
-           <span class="text-gray-300">|</span>
-           <a href="/faqs/" class="text-brand-trust hover:underline">FAQs</a>
-           <span class="text-gray-300">|</span>
-           <a href="/report-review/" class="text-brand-trust hover:underline">Report Review</a>
-           <span class="text-gray-300">|</span>
-           <a href="/screener/" class="text-brand-trust hover:underline">Child Screener</a>
+        <div class="mt-8 flex flex-wrap justify-center gap-3 text-sm sm:text-base font-medium">
+           <a href="/services/" class="text-brand-trust hover:underline min-h-[44px] inline-flex items-center px-3">Services</a>
+           <span class="text-gray-300 self-center">|</span>
+           <a href="/pricing/" class="text-brand-trust hover:underline min-h-[44px] inline-flex items-center px-3">Pricing</a>
+           <span class="text-gray-300 self-center">|</span>
+           <a href="/faqs/" class="text-brand-trust hover:underline min-h-[44px] inline-flex items-center px-3">FAQs</a>
+           <span class="text-gray-300 self-center">|</span>
+           <a href="/report-review/" class="text-brand-trust hover:underline min-h-[44px] inline-flex items-center px-3">Report Review</a>
+           <span class="text-gray-300 self-center">|</span>
+           <a href="/screener/" class="text-brand-trust hover:underline min-h-[44px] inline-flex items-center px-3">Child Screener</a>
         </div>
       </div>
 

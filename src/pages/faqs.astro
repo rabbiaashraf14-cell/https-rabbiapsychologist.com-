@@ -271,11 +271,11 @@ const faqSchema = {
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   </Fragment>
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <div class="site-shell py-8 lg:py-12">
     <Breadcrumbs paths={breadcrumbs} />
-    <div class="max-w-4xl mx-auto mt-8">
-      <h1 class="text-4xl md:text-5xl font-bold text-brand-navy mb-6 text-center">Frequently Asked Questions</h1>
-      <p class="text-xl text-gray-700 mb-12 text-center">
+    <div class="max-w-5xl mx-auto mt-8">
+      <h1 class="text-4xl md:text-5xl xl:text-6xl font-bold text-brand-navy mb-6 text-center">Frequently Asked Questions</h1>
+      <p class="text-lg sm:text-xl text-slate-700 mb-12 text-center max-w-3xl mx-auto">
         Find quick answers regarding our services, approach, and booking process.
       </p>
 
@@ -291,8 +291,8 @@ const faqSchema = {
 
 
       <div class="mt-16 text-center">
-        <p class="text-lg text-gray-700 mb-6">Still have questions?</p>
-        <a href="/contact/" class="inline-block bg-brand-sky text-brand-navy px-8 py-3 rounded-full font-bold hover:bg-blue-100 transition-colors">
+        <p class="text-lg text-slate-700 mb-6">Still have questions?</p>
+        <a href="/contact/" class="min-h-[48px] inline-flex items-center justify-center bg-brand-sky text-brand-navy px-8 py-3 rounded-full font-bold hover:bg-blue-100 transition-colors">
           Contact Us
         </a>
       </div>

@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/global/Breadcrumbs.astro';
+import EnterpriseBridgeIllustration from '../components/illustrations/EnterpriseBridgeIllustration.astro';
 
-const title = "Enterprise Solutions, Autism Centers & Clinical RFQ | Rabbia Psychologist";
-const description = "Enterprise B2B partnerships for autism centers, school districts, special ed staffing agencies, and corporate ERGs. Request an RFQ for asynchronous clinical documentation, shadow mentor supervision, and caregiver wellness programs.";
+const title = "Enterprise Solutions, US & Canada Caregiver Benefits & Clinical RFQ | Rabbia Psychologist";
+const description = "Enterprise B2B partnerships for US & Canadian employers, autism centers, school districts, and benefits teams. E-E-A-T verified pediatric neurodiversity caregiver support, asynchronous IEP/BIP drafting, and PIPEDA/HIPAA-conscious clinical governance.";
 const canonicalURL = "https://www.rabbiapsychologist.com/enterprise/";
 
 const breadcrumbs = [
@@ -24,14 +25,28 @@ const enterpriseSchema = {
     "email": "psychologistrabbia@gmail.com",
     "telephone": "+923364114002"
   },
-  "areaServed": ["United States", "United Kingdom", "United Arab Emirates", "Saudi Arabia", "Singapore", "Canada", "Australia", "Pakistan"],
+  "areaServed": ["United States", "Canada", "United Kingdom", "United Arab Emirates", "Saudi Arabia", "Singapore", "Australia", "Pakistan"],
   "description": description,
+  "providerMobility": "dynamic",
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "USD",
     "offerCount": "4",
     "price": "Custom RFQ"
   }
+};
+
+const clinicalLeadSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rabbia Ashraf",
+  "jobTitle": "Lead Clinical Psychologist & Enterprise Program Director",
+  "url": "https://www.rabbiapsychologist.com/credentials/",
+  "hasCredential": [
+    { "@type": "EducationalOccupationalCredential", "name": "M.Phil & MS in Clinical Psychology" },
+    { "@type": "EducationalOccupationalCredential", "name": "Certified ADOS-2 Practitioner" },
+    { "@type": "EducationalOccupationalCredential", "name": "International Behavior Therapist (IBT)" }
+  ]
 };
 
 const faqSchema = {
@@ -85,534 +100,609 @@ const faqSchema = {
 <BaseLayout canonicalURL={canonicalURL} title={title} description={description}>
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(enterpriseSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(clinicalLeadSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   </Fragment>
 
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-6xl">
-    <Breadcrumbs paths={breadcrumbs} />
+  <!-- Band 1: Full-Bleed Split Hero -->
+  <section class="band-cream pt-8 pb-14 lg:pb-20 border-b border-brand-border">
+    <div class="site-shell">
+      <Breadcrumbs paths={breadcrumbs} />
 
-    <!-- Hero Section -->
-    <section class="mt-6 mb-16 text-center max-w-4xl mx-auto">
-      <div class="inline-flex items-center gap-2 bg-brand-cream border border-brand-gold/40 text-brand-navy text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider mb-6 shadow-2xs">
-        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-        Enterprise &amp; Institutional RFQ Portal
-      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mt-4">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-white border border-brand-gold/40 text-brand-navy text-xs sm:text-sm font-bold px-4 py-2 rounded-full uppercase tracking-wider mb-6 shadow-2xs">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            Enterprise &amp; Institutional RFQ Portal
+          </div>
 
-      <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold text-brand-navy mb-6 leading-tight tracking-tight">
-        Scale Clinical Output. <br class="hidden sm:inline" />
-        <span class="text-brand-trust">Eliminate Documentation Backlogs.</span>
-      </h1>
+          <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-brand-navy mb-6 leading-[1.12] tracking-tight">
+            Scale Clinical Output. <br class="hidden sm:inline" />
+            <span class="text-brand-green">Support US &amp; Canada Working Parents.</span>
+          </h1>
 
-      <p class="text-lg sm:text-xl text-gray-700 leading-relaxed mb-8 max-w-3xl mx-auto">
-        We partner with <strong>Autism Centers, K-12 School Networks, Special Ed Staffing Agencies, and Corporate HR</strong> to power asynchronous IEP/BIP drafting, mentor supervision, and working-parent neurodiversity retainers.
-      </p>
+          <p class="text-readable text-gray-700 mb-8 max-w-2xl mx-auto lg:mx-0">
+            We partner with <strong>US &amp; Canadian Employers, Benefits Teams, Autism Centers, and K-12 School Networks</strong> to deliver specialized pediatric neurodiversity caregiver coaching, asynchronous IEP/BIP drafting, and clinical supervision—built to complement existing EAP and adult mental health platforms.
+          </p>
 
-      <!-- Action Buttons -->
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a 
-          href="#rfq-form" 
-          class="w-full sm:w-auto bg-brand-navy text-white text-base font-bold py-3.5 px-8 rounded-xl hover:bg-blue-900 transition-all shadow-md text-center"
-        >
-          Submit RFQ / Proposal Request &darr;
-        </a>
-        <a 
-          href="mailto:psychologistrabbia@gmail.com?subject=%5BEnterprise%20RFQ%5D%20Proposal%20Inquiry&body=Hello%20Rabbia%20Ashraf,%0A%0AWe%20are%20interested%20in%20an%20enterprise%20partnership%20/%20requesting%20a%20quote%20for:%0A-%20Organization%20Name:%0A-%20Country%20/%20Region:%0A-%20Service%20of%20Interest%20(Clinical%20Back-office%20/%20IEP%20Drafting%20/%20Mentor%20Supervision%20/%20Corporate%20ERG):%0A-%20Estimated%20Caseload%20/%20Staff%20Count:%0A-%20Target%20Start%20Date:%0A%0AThank%20you!"
-          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white text-brand-navy border border-gray-300 text-base font-bold py-3.5 px-6 rounded-xl hover:bg-gray-50 transition-all shadow-2xs text-center"
-        >
-          <svg class="w-5 h-5 text-brand-navy" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-          </svg>
-          Direct Email RFQ
-        </a>
-        <a 
-          href="https://wa.me/923364114002?text=Hello%20Rabbia,%20I%20am%20reaching%20out%20from%20an%20organization/school/clinic%20to%20discuss%20an%20enterprise%20partnership%20and%20request%20an%20RFQ." 
-          target="_blank" 
-          rel="noopener noreferrer"
-          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 text-white text-base font-bold py-3.5 px-6 rounded-xl hover:bg-emerald-700 transition-all shadow-2xs text-center"
-        >
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-          Priority WhatsApp
-        </a>
+          <!-- Primary Action Buttons -->
+          <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3.5">
+            <a
+              href="#rfq-form"
+              class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-brand-navy text-white text-base font-bold py-3.5 px-7 rounded-xl hover:bg-blue-900 transition-all shadow-md text-center"
+            >
+              Submit RFQ / Proposal Request &darr;
+            </a>
+            <a
+              href="/enterprise/outcomes-and-roi/"
+              class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 bg-white text-brand-navy border border-gray-300 text-base font-bold py-3.5 px-6 rounded-xl hover:bg-gray-50 transition-all shadow-2xs text-center"
+            >
+              Outcomes &amp; 90-Day Pilot &rarr;
+            </a>
+            <a
+              href="/enterprise/trust-and-security/"
+              class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 bg-emerald-700 text-white text-base font-bold py-3.5 px-6 rounded-xl hover:bg-emerald-800 transition-all shadow-2xs text-center"
+            >
+              Trust, HIPAA &amp; PIPEDA Center &rarr;
+            </a>
+          </div>
+
+          <!-- Enterprise Verification Strip (44px+ touch targets) -->
+          <div class="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-sm">
+            <a href="/enterprise/trust-and-security/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-white border border-gray-200 text-brand-navy font-semibold hover:border-brand-navy transition-colors">
+              &#128274; Zero-Employer-Visibility Firewall
+            </a>
+            <a href="/enterprise/outcomes-and-roi/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-white border border-gray-200 text-brand-navy font-semibold hover:border-brand-navy transition-colors">
+              &#128202; Measurement-Based Care &amp; ROI
+            </a>
+            <a href="/credentials/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-white border border-gray-200 text-brand-navy font-semibold hover:border-brand-navy transition-colors">
+              &#127891; Verified ADOS-2 &amp; IBT Credentials
+            </a>
+            <a href="/international-governance/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-white border border-gray-200 text-brand-navy font-semibold hover:border-brand-navy transition-colors">
+              &#127482;&#127480; &#127464;&#127462; US &amp; Canada Governance
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 2D Illustration -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl p-3 bg-white border border-brand-border shadow-md">
+            <EnterpriseBridgeIllustration />
+          </div>
+        </div>
       </div>
 
       <!-- Enterprise KPIs -->
-      <div class="mt-12 pt-8 border-t border-gray-200/80 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-        <div>
-          <div class="text-3xl font-extrabold text-brand-navy">65%–75%</div>
-          <div class="text-xs text-gray-600 mt-1">Cost savings on clinical documentation &amp; IEP prep</div>
+      <div class="mt-12 pt-8 border-t border-brand-border grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div class="bg-white/80 rounded-2xl p-5 border border-brand-border">
+          <div class="text-3xl sm:text-4xl font-extrabold text-brand-navy">65%–75%</div>
+          <p class="text-sm text-gray-700 mt-1.5">Cost savings on clinical documentation &amp; IEP prep</p>
         </div>
-        <div>
-          <div class="text-3xl font-extrabold text-brand-navy">48–72 Hrs</div>
-          <div class="text-xs text-gray-600 mt-1">Rapid turnaround on case audits &amp; behavioral synthesis</div>
+        <div class="bg-white/80 rounded-2xl p-5 border border-brand-border">
+          <div class="text-3xl sm:text-4xl font-extrabold text-brand-navy">48–72 Hrs</div>
+          <p class="text-sm text-gray-700 mt-1.5">Rapid turnaround on case audits &amp; behavioral synthesis</p>
         </div>
-        <div>
-          <div class="text-3xl font-extrabold text-brand-navy">100% IDEA</div>
-          <div class="text-xs text-gray-600 mt-1">Strict alignment with US IEP, 504 &amp; BIP frameworks</div>
+        <div class="bg-white/80 rounded-2xl p-5 border border-brand-border">
+          <div class="text-3xl sm:text-4xl font-extrabold text-brand-navy">100% IDEA</div>
+          <p class="text-sm text-gray-700 mt-1.5">Strict alignment with US IEP, 504 &amp; Canadian IEP/IPRC</p>
         </div>
-        <div>
-          <div class="text-3xl font-extrabold text-brand-navy">Certified</div>
-          <div class="text-xs text-gray-600 mt-1">ADOS-2, VB-MAPP, ABLLS-R &amp; IBT verified clinical lead</div>
+        <div class="bg-white/80 rounded-2xl p-5 border border-brand-border">
+          <div class="text-3xl sm:text-4xl font-extrabold text-brand-navy">Certified</div>
+          <p class="text-sm text-gray-700 mt-1.5">ADOS-2, VB-MAPP, ABLLS-R &amp; IBT clinical lead</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- The Problem / Industry Bottleneck Section -->
-    <section class="bg-gradient-to-br from-white to-gray-50 rounded-3xl p-8 md:p-12 shadow-xs border border-gray-200 mb-16">
-      <div class="max-w-3xl mb-10">
-        <span class="text-xs font-bold uppercase tracking-wider text-rose-600 bg-rose-50 px-3 py-1 rounded-full">The Industry Reality</span>
-        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-3 mb-4">
-          Why Special Ed Agencies &amp; Autism Centers Face Stalling Growth
+  <!-- Band 2: The Problem / Industry Bottleneck -->
+  <section class="band-white py-14 lg:py-20 border-b border-gray-100">
+    <div class="site-shell">
+      <div class="max-w-4xl mb-10">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-rose-700 bg-rose-50 px-3.5 py-1.5 rounded-full">The Industry Reality</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-4">
+          Why Special Ed Agencies, Employers &amp; Autism Centers Face Stalling Growth
         </h2>
-        <p class="text-gray-700 text-base leading-relaxed">
-          From high-cost BCBA burnout to skyrocketing turnover among classroom aides, clinical organizations lose thousands of dollars each month to unbillable administrative overhead and lack of supervisory capacity:
+        <p class="text-readable text-gray-700">
+          From high-cost BCBA burnout to skyrocketing turnover among classroom aides and working caregivers, organizations lose thousands of dollars each month to unbillable administrative overhead and lack of specialist capacity:
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-2xs">
-          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center font-bold text-lg mb-4">1</div>
-          <h3 class="text-base font-bold text-brand-navy mb-2">BCBA &amp; Clinician Paperwork Burnout</h3>
-          <p class="text-xs text-gray-600 leading-relaxed">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+        <div class="bg-brand-cream/50 p-7 rounded-3xl border border-brand-border shadow-2xs">
+          <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-lg mb-4">1</div>
+          <h3 class="text-xl font-bold text-brand-navy mb-2.5">BCBA &amp; Clinician Paperwork Burnout</h3>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
             In-state licensed clinicians spend up to 40% of their working hours drafting 30+ page progress re-authorizations and IEP goal sheets instead of billable therapy or clinical supervision.
           </p>
         </div>
 
-        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-2xs">
-          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center font-bold text-lg mb-4">2</div>
-          <h3 class="text-base font-bold text-brand-navy mb-2">Paraprofessional &amp; Aide Churn</h3>
-          <p class="text-xs text-gray-600 leading-relaxed">
+        <div class="bg-brand-cream/50 p-7 rounded-3xl border border-brand-border shadow-2xs">
+          <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-lg mb-4">2</div>
+          <h3 class="text-xl font-bold text-brand-navy mb-2.5">Paraprofessional &amp; Aide Churn</h3>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
             Shadow teachers and school aides are placed in demanding classrooms with minimal behavioral coaching. Without structured de-escalation toolkits, staff turnover exceeds 50% annually.
           </p>
         </div>
 
-        <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-2xs">
-          <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center font-bold text-lg mb-4">3</div>
-          <h3 class="text-base font-bold text-brand-navy mb-2">12-Month Diagnostic Bottlenecks</h3>
-          <p class="text-xs text-gray-600 leading-relaxed">
-            Hospitals and developmental clinics carry 6-to-18 month evaluation backlogs. Families drop out or spiral into crisis without interim educational guidance and home routines.
+        <div class="bg-brand-cream/50 p-7 rounded-3xl border border-brand-border shadow-2xs">
+          <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-lg mb-4">3</div>
+          <h3 class="text-xl font-bold text-brand-navy mb-2.5">12-Month Diagnostic Bottlenecks</h3>
+          <p class="text-sm sm:text-base text-gray-700 leading-relaxed">
+            Hospitals and developmental clinics carry 6-to-18 month evaluation backlogs. Families drop out or spiral into workplace crisis without interim educational guidance and home routines.
           </p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- The 4 Enterprise Solution Tracks -->
-    <section class="mb-16">
+  <!-- Band 3: The 4 Enterprise Solution Tracks -->
+  <section class="band-cream py-14 lg:py-20 border-b border-brand-border">
+    <div class="site-shell">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-3 py-1 rounded-full">B2B Service Capabilities</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-3 mb-4">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy bg-white border border-brand-border px-3.5 py-1.5 rounded-full">B2B Service Capabilities</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-4">
           Four High-Impact Enterprise Partnership Tracks
         </h2>
-        <p class="text-gray-700 text-base">
+        <p class="text-readable text-gray-700">
           Choose a turnkey monthly retainer or request a custom statement of work tailored to your organization's specific caseload and operational model.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        
-        <!-- Track 1: Clinical Back-Office -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Track 1 -->
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-blue-50 px-3 py-1 rounded-full">Track 1 &middot; For Clinics &amp; Centers</span>
-              <span class="text-xs font-bold text-gray-500">Retainer or Per-Case</span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy bg-blue-50 px-3.5 py-1 rounded-full">Track 1 &middot; For Clinics &amp; Centers</span>
+              <span class="text-sm font-bold text-gray-600">Retainer or Per-Case</span>
             </div>
             <h3 class="text-2xl font-bold text-brand-navy mb-3">Asynchronous Clinical Documentation Back-Office</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
-              We act as the specialized back-office engine for your US/UK autism center or private clinic, turning raw clinician notes and observation logs into comprehensive, audit-ready clinical documents.
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
+              We act as the specialized back-office engine for your US, Canadian, or UK autism center or private clinic, turning raw clinician notes and observation logs into comprehensive, audit-ready clinical documents.
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>IEP &amp; 504 Accommodation Synthesis:</strong> Translating neurodevelopmental evaluations into measurable classroom goals.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Behavior Intervention Plans (BIP):</strong> Antecedent modifications, replacement behavior formulas, and consequence protocols.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Functional ABC Data Synthesis:</strong> Converting raw classroom/clinic tracking sheets into clean graphical reports.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Final Sign-Off Ready:</strong> Formatted for your in-state BCBA or Licensed Psychologist to review and finalize in minutes.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-6 border-t border-gray-100 flex items-center justify-between">
+          <div class="pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
             <div>
-              <span class="text-xs text-gray-500 block">Typical Cost</span>
-              <span class="text-base font-bold text-brand-navy">From $1,800/mo (Retainer)</span>
+              <span class="text-sm text-gray-600 block">Typical Cost</span>
+              <span class="text-lg font-bold text-brand-navy">From $1,800/mo (Retainer)</span>
             </div>
-            <a href="#rfq-form" class="inline-flex items-center text-xs font-bold text-brand-trust hover:underline">
+            <a href="#rfq-form" class="min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-xl bg-brand-cream text-brand-navy text-sm font-bold hover:bg-brand-navy hover:text-white transition-colors">
               Request Back-Office Quote &rarr;
             </a>
           </div>
         </div>
 
-        <!-- Track 2: Paraprofessional & Mentor Supervision -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <!-- Track 2 -->
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Track 2 &middot; For Schools &amp; Agencies</span>
-              <span class="text-xs font-bold text-gray-500">Monthly Pods</span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-3.5 py-1 rounded-full">Track 2 &middot; For Schools &amp; Agencies</span>
+              <span class="text-sm font-bold text-gray-600">Monthly Pods</span>
             </div>
             <h3 class="text-2xl font-bold text-brand-navy mb-3">School Shadow &amp; Mentor Clinical Supervision</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
               Equip your 1:1 school aides, shadow teachers, and remote autism mentors with ongoing behavioral guidance, cutting aide churn and elevating student outcomes.
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Bi-Weekly Clinical Supervision Pods:</strong> Group problem-solving for severe meltdowns, elopement, and sensory overload.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Classroom Visual Accommodation Kits:</strong> Custom "First-Then" boards, visual schedules, and sensory break routines.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
-                <span><strong>De-escalation Masterclasses:</strong> Neurodiversity-affirming co-regulation strategies replacing outdated physical restraint methods.</span>
+                <span><strong>De-escalation Masterclasses:</strong> Neurodiversity-affirming co-regulation strategies replacing outdated restraint methods.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Direct Teacher-Aide Alignment:</strong> Structured daily handoff logs for seamless parent and teacher communication.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-6 border-t border-gray-100 flex items-center justify-between">
+          <div class="pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
             <div>
-              <span class="text-xs text-gray-500 block">Typical Cost</span>
-              <span class="text-base font-bold text-brand-navy">From $1,500/mo</span>
+              <span class="text-sm text-gray-600 block">Typical Cost</span>
+              <span class="text-lg font-bold text-brand-navy">From $1,500/mo</span>
             </div>
-            <a href="#rfq-form" class="inline-flex items-center text-xs font-bold text-brand-trust hover:underline">
+            <a href="#rfq-form" class="min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-xl bg-brand-cream text-brand-navy text-sm font-bold hover:bg-brand-navy hover:text-white transition-colors">
               Request Supervision Quote &rarr;
             </a>
           </div>
         </div>
 
-        <!-- Track 3: The Clinic "Waitlist Bridge" -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <!-- Track 3 -->
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-purple-700 bg-purple-50 px-3 py-1 rounded-full">Track 3 &middot; For Healthcare Clinics</span>
-              <span class="text-xs font-bold text-gray-500">Partner Referral</span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-purple-800 bg-purple-50 px-3.5 py-1 rounded-full">Track 3 &middot; For Healthcare Clinics</span>
+              <span class="text-sm font-bold text-gray-600">Partner Referral</span>
             </div>
             <h3 class="text-2xl font-bold text-brand-navy mb-3">Developmental "Waitlist Bridge" Program</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
               Partner with us to offer actionable, interim behavioral support for families stuck on your 6-to-18 month diagnostic waiting list—protecting family stability while they wait.
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Antecedent Home Behavior Plans:</strong> Practical routines for mealtime, sleep, and emotional dysregulation.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>School Preparation Guidance:</strong> Helping parents collaborate with schools without waiting for formal diagnosis.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Non-Diagnostic Psychoeducation:</strong> Helping parents understand sensory differences and developmental stages.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Zero Cross-Border Liability:</strong> Clearly demarcated educational support that respects clinic intake workflows.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-6 border-t border-gray-100 flex items-center justify-between">
+          <div class="pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
             <div>
-              <span class="text-xs text-gray-500 block">Engagement Model</span>
-              <span class="text-base font-bold text-brand-navy">Institutional or Referral</span>
+              <span class="text-sm text-gray-600 block">Engagement Model</span>
+              <span class="text-lg font-bold text-brand-navy">Institutional or Referral</span>
             </div>
-            <a href="#rfq-form" class="inline-flex items-center text-xs font-bold text-brand-trust hover:underline">
+            <a href="#rfq-form" class="min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-xl bg-brand-cream text-brand-navy text-sm font-bold hover:bg-brand-navy hover:text-white transition-colors">
               Request Partner Details &rarr;
             </a>
           </div>
         </div>
 
-        <!-- Track 4: Corporate Working-Parent Retainer -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <!-- Track 4 -->
+        <div class="bg-white rounded-3xl p-8 border-2 border-brand-navy shadow-md hover:shadow-lg transition-shadow flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 px-3 py-1 rounded-full">Track 4 &middot; For Corporate HR &amp; ERGs</span>
-              <span class="text-xs font-bold text-gray-500">Annual Retainer</span>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-amber-800 bg-amber-50 px-3.5 py-1 rounded-full">Track 4 &middot; For Corporate HR &amp; ERGs</span>
+              <span class="text-sm font-bold text-gray-600">Pilot or Annual Retainer</span>
             </div>
             <h3 class="text-2xl font-bold text-brand-navy mb-3">Corporate Caregiver &amp; Neurodiversity Retainers</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
-              Support your top executive talent caring for neurodivergent children. Bridge the critical gap where traditional Employee Assistance Programs (EAPs) fall flat.
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
+              Support your top executive and working-parent talent caring for neurodivergent children. Bridge the critical gap where traditional Employee Assistance Programs (EAPs) fall flat.
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Deliverables &amp; Inclusions:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Quarterly Global Masterclasses:</strong> High-impact keynotes on executive function, school meetings, and home de-escalation.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
-                <span><strong>Confidential Executive Parent Office Hours:</strong> 1-on-1 private advisory slots for senior leaders.</span>
+                <span><strong>Confidential Executive Parent Office Hours:</strong> 1-on-1 private advisory slots for senior leaders and parents.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
                 <span><strong>Digital Caregiver Toolkit Vault:</strong> Downloadable routine planners, school meeting scripts, and crisis guides.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-emerald-600 font-bold">&#10003;</span>
-                <span><strong>Measurable Talent Retention:</strong> Demonstrable reduction in caregiver-induced career step-downs.</span>
+                <span><strong>Measurable Talent Retention:</strong> Quarterly anonymized HR impact readout tracking caregiver strain reduction.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-6 border-t border-gray-100 flex items-center justify-between">
+          <div class="pt-6 border-t border-gray-100 flex flex-wrap items-center justify-between gap-4">
             <div>
-              <span class="text-xs text-gray-500 block">Annual Program</span>
-              <span class="text-base font-bold text-brand-navy">From $4,500/yr</span>
+              <span class="text-sm text-gray-600 block">Annual Program</span>
+              <span class="text-lg font-bold text-brand-navy">From $4,500/yr</span>
             </div>
-            <a href="#rfq-form" class="inline-flex items-center text-xs font-bold text-brand-trust hover:underline">
+            <a href="#rfq-form" class="min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-xl bg-brand-navy text-white text-sm font-bold hover:bg-blue-900 transition-colors">
               Request Corporate RFQ &rarr;
             </a>
           </div>
         </div>
-
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Clinical Accreditations & Credentials Strip -->
-    <section class="bg-brand-navy text-white rounded-3xl p-8 md:p-12 mb-16 relative overflow-hidden">
-      <div class="max-w-3xl mb-8 relative z-10">
-        <span class="text-xs font-bold uppercase tracking-wider text-brand-gold bg-white/10 px-3 py-1 rounded-full">Clinical Assurance &amp; Governance</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-3 mb-2">
+  <!-- Band 4: Benefits Stack Complement & Employer Confidentiality Firewall -->
+  <section class="band-sage py-14 lg:py-20 border-b border-brand-border">
+    <div class="site-shell">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy bg-white border border-brand-border px-3.5 py-1.5 rounded-full">
+            Benefits Ecosystem Fit &middot; USA &amp; Canada
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-4">
+            Built to Complement Modern Mental Health Platforms (Like Spring Health &amp; Traditional EAPs)
+          </h2>
+          <p class="text-readable text-gray-700 mb-6">
+            Enterprise mental health platforms excel at broad adult therapy and crisis care—yet working parents of neurodivergent children still lose hours each week to school suspension threats, IEP/IPRC battles, and morning ADHD/autism dysregulation. We plug in as your <strong>specialized pediatric neurodiversity &amp; caregiver layer</strong> without replacing your core benefits vendor.
+          </p>
+          <div class="flex flex-wrap gap-3 text-sm font-bold">
+            <a href="/enterprise/outcomes-and-roi/" class="min-h-[44px] inline-flex items-center bg-brand-navy text-white px-5 py-3 rounded-xl hover:bg-blue-900 transition-colors">
+              View 90-Day Pilot &amp; ROI Framework &rarr;
+            </a>
+            <a href="/enterprise/trust-and-security/" class="min-h-[44px] inline-flex items-center bg-white text-brand-navy border border-gray-300 px-5 py-3 rounded-xl hover:bg-gray-50 transition-colors">
+              Review Employer Privacy Firewall &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-white rounded-3xl p-7 border border-brand-border shadow-xs space-y-4 text-sm sm:text-base">
+          <div class="font-bold text-brand-navy uppercase tracking-wider text-xs sm:text-sm">
+            Zero-Employer-Visibility Guarantee
+          </div>
+          <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+            <strong class="text-emerald-950 block mb-1">What HR &amp; Leadership See:</strong>
+            <span class="text-gray-700">Anonymized aggregate utilization %, cohort caregiver stress deltas, and high-level workshop themes.</span>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+            <strong class="text-brand-navy block mb-1">What Employers Never See:</strong>
+            <span class="text-gray-700">Employee names, child identities, developmental records, session attendance, or private consultation notes.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 5: Clinical Accreditations & E-E-A-T Strip -->
+  <section class="band-navy py-14 lg:py-20">
+    <div class="site-shell">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-gold bg-white/10 px-3.5 py-1.5 rounded-full">Clinical Assurance &amp; Governance</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-4 mb-3">
           Backed by Internationally Recognized Clinical Credentials
         </h2>
-        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+        <p class="text-base sm:text-lg text-gray-200 leading-relaxed">
           Led by <strong>Rabbia Ashraf</strong>, holding an M.Phil and MS in Clinical Psychology. All enterprise protocols are developed and reviewed under evidence-informed frameworks:
         </p>
       </div>
 
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 relative z-10">
-        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
-          <div class="text-brand-gold font-bold text-sm mb-1">ADOS-2 Certified</div>
-          <div class="text-[11px] text-gray-300">Autism Diagnostic Observation Schedule Practitioner</div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6 text-center">
+          <div class="text-brand-gold font-bold text-lg mb-1.5">ADOS-2 Certified</div>
+          <div class="text-sm text-gray-200">Autism Diagnostic Observation Schedule Practitioner</div>
         </div>
-        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
-          <div class="text-brand-gold font-bold text-sm mb-1">IBT Credentialed</div>
-          <div class="text-[11px] text-gray-300">International Behavior Therapist Certification</div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6 text-center">
+          <div class="text-brand-gold font-bold text-lg mb-1.5">IBT Credentialed</div>
+          <div class="text-sm text-gray-200">International Behavior Therapist Certification</div>
         </div>
-        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
-          <div class="text-brand-gold font-bold text-sm mb-1">VB-MAPP &amp; ABLLS-R</div>
-          <div class="text-[11px] text-gray-300">Milestones &amp; Language Behavioral Assessments</div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6 text-center">
+          <div class="text-brand-gold font-bold text-lg mb-1.5">VB-MAPP &amp; ABLLS-R</div>
+          <div class="text-sm text-gray-200">Milestones &amp; Language Behavioral Assessments</div>
         </div>
-        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
-          <div class="text-brand-gold font-bold text-sm mb-1">Univ. of Colorado</div>
-          <div class="text-[11px] text-gray-300">ADHD &amp; Autism School Management Specialization</div>
-        </div>
-      </div>
-
-      <div class="mt-8 pt-6 border-t border-white/10 text-[11px] text-gray-300 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <span>Strict de-identification data governance &bull; HIPAA &amp; FERPA conscious handling &bull; Secure encrypted communication</span>
-        <a href="/credentials/" class="text-brand-gold font-bold hover:underline shrink-0">View Full Clinical Credentials &rarr;</a>
-      </div>
-    </section>
-
-    <!-- Sample Deliverable & Global Privacy Matrix -->
-    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16" aria-label="Sample Deliverable and Data Privacy">
-      <div class="bg-white rounded-3xl p-7 border border-gray-200 shadow-xs">
-        <span class="text-xs font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full">Sample B2B Deliverable</span>
-        <h3 class="text-xl font-bold text-brand-navy mt-3 mb-2">Redacted IEP &amp; Classroom Audit Brief Preview</h3>
-        <p class="text-xs text-gray-600 mb-4">Every institutional case review delivers a structured, clinician-ready summary ready for local BCBA, SENCO, or District sign-off:</p>
-        <div class="bg-[#FAF7F2] rounded-2xl border border-[#E6DFD3] p-4 text-xs text-gray-800 space-y-2">
-          <div><strong>1. Functional Baseline:</strong> Antecedent sensory/transition triggers across morning arrival &amp; seatwork.</div>
-          <div><strong>2. Measurable IEP Goals:</strong> 3 observable, time-bound self-regulation &amp; task-initiation targets.</div>
-          <div><strong>3. Paraprofessional Prompting Hierarchy:</strong> Fading prompts toward student independence (zero learned helplessness).</div>
-          <div><strong>4. Parent Carryover Script:</strong> 1-page bilingual home alignment summary.</div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6 text-center">
+          <div class="text-brand-gold font-bold text-lg mb-1.5">Univ. of Colorado</div>
+          <div class="text-sm text-gray-200">ADHD &amp; Autism School Management Specialization</div>
         </div>
       </div>
 
-      <div class="bg-white rounded-3xl p-7 border border-gray-200 shadow-xs">
-        <span class="text-xs font-bold uppercase tracking-wider text-brand-navy bg-blue-50 border border-blue-200 px-3 py-1 rounded-full">Cross-Border Compliance</span>
-        <h3 class="text-xl font-bold text-brand-navy mt-3 mb-2">Multi-Jurisdiction Privacy &amp; Scope Alignment</h3>
-        <p class="text-xs text-gray-600 mb-4">Designed for seamless remote delivery from Pakistan to US, UK, Gulf, and Singapore institutions:</p>
-        <ul class="space-y-2.5 text-xs text-gray-700">
-          <li class="p-2.5 rounded-xl bg-slate-50 border border-slate-200"><strong>USA (HIPAA &amp; FERPA Conscious):</strong> De-identified case IDs for asynchronous documentation; local licensed clinician retains clinical sign-off.</li>
-          <li class="p-2.5 rounded-xl bg-slate-50 border border-slate-200"><strong>UK (UK GDPR &amp; SEND Code):</strong> Encrypted transfer &amp; Assess-Plan-Do-Review aligned IEP/EHCP audit drafts.</li>
-          <li class="p-2.5 rounded-xl bg-slate-50 border border-slate-200"><strong>UAE / Saudi Arabia / Singapore (PDPL &amp; PDPA):</strong> Strict adult/staff-facing consultation, KHDA/MoE/MOE alignment, and W-8BEN-E ready invoicing.</li>
-        </ul>
+      <div class="mt-8 pt-6 border-t border-white/15 text-sm text-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span>Strict de-identification data governance &bull; HIPAA, FERPA &amp; PIPEDA conscious handling &bull; Clinically reviewed by Rabbia Ashraf, MS Clinical Psychology</span>
+        <div class="flex flex-wrap items-center gap-4 shrink-0">
+          <a href="/credentials/" class="min-h-[44px] inline-flex items-center text-brand-gold font-bold hover:underline">View Credentials &rarr;</a>
+          <a href="/news/" class="min-h-[44px] inline-flex items-center text-white font-semibold hover:underline">Accreditation Verifications &rarr;</a>
+        </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- RFQ Submission Center Section -->
-    <section id="rfq-form" class="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-200 mb-16 scroll-mt-8">
-      <div class="max-w-3xl mb-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-3 py-1 rounded-full">Request for Quote (RFQ) &amp; RFP Portal</span>
-        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-3 mb-3">
-          Request an Enterprise Proposal or Statement of Work
-        </h2>
-        <p class="text-sm text-gray-700 leading-relaxed">
-          Fill out the form below or email your tender/RFP directly to <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-navy font-bold underline">psychologistrabbia@gmail.com</a>. We review institutional inquiries and deliver formal scopes within 24 to 48 hours.
-        </p>
+  <!-- Band 6: Sample Deliverable & Global Privacy Matrix -->
+  <section class="band-cream py-14 lg:py-20 border-b border-brand-border" aria-label="Sample Deliverable and Data Privacy">
+    <div class="site-shell">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-xs">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 rounded-full">Sample B2B Deliverable</span>
+          <h3 class="text-2xl font-bold text-brand-navy mt-4 mb-2.5">Redacted IEP &amp; Classroom Audit Brief Preview</h3>
+          <p class="text-sm sm:text-base text-gray-700 mb-5 leading-relaxed">Every institutional case review delivers a structured, clinician-ready summary ready for local BCBA, SENCO, or District sign-off:</p>
+          <div class="bg-[#FAF7F2] rounded-2xl border border-[#E6DFD3] p-5 text-sm sm:text-base text-gray-800 space-y-3">
+            <div><strong>1. Functional Baseline:</strong> Antecedent sensory/transition triggers across morning arrival &amp; seatwork.</div>
+            <div><strong>2. Measurable IEP Goals:</strong> 3 observable, time-bound self-regulation &amp; task-initiation targets.</div>
+            <div><strong>3. Paraprofessional Prompting Hierarchy:</strong> Fading prompts toward student independence (zero learned helplessness).</div>
+            <div><strong>4. Parent Carryover Script:</strong> 1-page bilingual home alignment summary.</div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-xs">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy bg-blue-50 border border-blue-200 px-3.5 py-1.5 rounded-full">Cross-Border Compliance</span>
+          <h3 class="text-2xl font-bold text-brand-navy mt-4 mb-2.5">Multi-Jurisdiction Privacy &amp; Scope Alignment</h3>
+          <p class="text-sm sm:text-base text-gray-700 mb-5 leading-relaxed">Structured for seamless B2B delivery to US, Canadian, UK, Gulf, and APAC organizations:</p>
+          <ul class="space-y-3 text-sm sm:text-base text-gray-700">
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200"><strong>USA (HIPAA, FERPA &amp; IDEA Aligned):</strong> De-identified Case IDs for asynchronous documentation, BAA/NDA onboarding, and local licensed clinician sign-off.</li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200"><strong>Canada (PIPEDA &amp; Provincial Privacy Conscious):</strong> Non-medical psychoeducational caregiver coaching, Canadian IEP/IPRC school prep, bilingual workforce support, and CAD invoicing.</li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200"><strong>UK (UK GDPR &amp; SEND Code):</strong> Encrypted transfer &amp; Assess-Plan-Do-Review aligned IEP/EHCP audit drafts.</li>
+            <li class="p-3.5 rounded-xl bg-slate-50 border border-slate-200"><strong>UAE / Saudi Arabia / Singapore (PDPL &amp; PDPA):</strong> Strict adult/staff-facing consultation, KHDA/ADEK/MOE alignment, and W-8BEN-E ready invoicing.</li>
+          </ul>
+          <div class="mt-5 pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3 text-sm">
+            <a href="/enterprise/trust-and-security/" class="min-h-[44px] inline-flex items-center font-bold text-brand-navy hover:underline">Full Enterprise Trust &amp; Security Center &rarr;</a>
+            <a href="/international-governance/" class="min-h-[44px] inline-flex items-center font-semibold text-gray-700 hover:text-brand-navy">Jurisdiction Matrix &rarr;</a>
+          </div>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Quick Email Direct Box -->
-      <div class="bg-blue-50/70 border border-blue-200/80 rounded-2xl p-5 mb-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-brand-navy text-white flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207" />
-            </svg>
-          </div>
-          <div>
-            <div class="text-xs font-bold text-brand-navy">Already have an RFP document or detailed scope?</div>
-            <div class="text-xs text-gray-600">Email your attachments directly to our institutional desk.</div>
-          </div>
-        </div>
-        <a 
-          href="mailto:psychologistrabbia@gmail.com?subject=%5BEnterprise%20RFQ%20Submission%5D%20Scope%20and%20Requirements&body=Dear%20Rabbia%20Psychologist%20Team,%0A%0APlease%20find%20attached%20our%20request%20for%20quote%20(RFQ)%20/%20RFP%20details.%0A%0AOrganization%20Name:%0APrimary%20Contact:%0ATelephone%20/%20WhatsApp:%0ATarget%20Region:%0APreferred%20Timeline:%0A%0AThank%20you!" 
-          class="shrink-0 bg-brand-navy text-white text-xs font-bold py-2.5 px-5 rounded-xl hover:bg-blue-900 transition-colors shadow-2xs"
-        >
-          Email RFQ Documents &rarr;
-        </a>
-      </div>
-
-      <!-- Main Form -->
-      <form id="enterprise-rfq-form" class="space-y-5">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Your Full Name *</label>
-            <input type="text" name="contact_name" required placeholder="e.g. Dr. Jennifer Vance / Tariq Malik" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Official Role / Title *</label>
-            <input type="text" name="contact_title" required placeholder="e.g. Clinical Director / Special Ed Coordinator / HR Lead" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy" />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Work Email Address *</label>
-            <input type="email" name="email" required placeholder="name@organization.com" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Phone / WhatsApp Number (with country code)</label>
-            <input type="tel" name="phone" placeholder="+1 (555) 000-0000 or +92 300 0000000" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy" />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Organization / School / Clinic Name *</label>
-            <input type="text" name="organization_name" required placeholder="e.g. BrightPath Autism Center / Beaconhouse / TechCorp ERG" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy" />
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Primary Country / Region</label>
-            <select name="region" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy bg-white">
-              <option value="United States">United States</option>
-              <option value="United Kingdom">United Kingdom</option>
-              <option value="UAE / Saudi Arabia / Gulf">UAE / Saudi Arabia / Gulf</option>
-              <option value="Pakistan">Pakistan</option>
-              <option value="Australia">Australia</option>
-              <option value="Canada">Canada</option>
-              <option value="Europe / International">Europe / Other International</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Partner Type *</label>
-            <select name="partner_type" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy bg-white">
-              <option value="Autism Center / ABA Clinic">Autism Center / ABA Clinic</option>
-              <option value="K-12 School / District / Charter">K-12 School / District / Charter</option>
-              <option value="Special Ed Staffing / Mentor Agency">Special Ed Staffing / Mentor Agency</option>
-              <option value="Corporate HR / Employer ERG">Corporate HR / Employer ERG</option>
-              <option value="Pediatric Hospital / Clinic">Pediatric Hospital / Developmental Clinic</option>
-              <option value="EdTech / Teletherapy Platform">EdTech / Teletherapy Platform</option>
-              <option value="Other">Other Institutional Partner</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Primary Solution Track Needed</label>
-            <select name="solution_track" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy bg-white">
-              <option value="Track 1: Clinical Back-Office & Documentation">Track 1: Clinical Back-Office (IEP/BIP Drafting)</option>
-              <option value="Track 2: Paraprofessional & Mentor Supervision">Track 2: Mentor &amp; Paraprofessional Supervision Pods</option>
-              <option value="Track 3: Developmental Waitlist Bridge">Track 3: Hospital &amp; Clinic "Waitlist Bridge"</option>
-              <option value="Track 4: Corporate Parent Wellness Retainer">Track 4: Corporate Working-Parent Retainer</option>
-              <option value="Custom Enterprise RFP">Custom Enterprise Multi-Track RFP</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Project Scope, Caseload Size, or Key Objectives</label>
-          <textarea name="rfq_details" rows="4" placeholder="Please outline your estimated monthly caseload, number of staff/aides requiring supervision, target kickoff timeline, or specific documentation formats needed..." class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-navy"></textarea>
-        </div>
-
-        <button type="submit" id="enterprise-rfq-submit-btn" class="w-full bg-brand-navy text-white font-bold py-3.5 px-6 rounded-xl hover:bg-blue-900 transition-colors shadow-sm text-sm cursor-pointer">
-          Submit Enterprise RFQ Request &rarr;
-        </button>
-        <div id="enterprise-rfq-status" class="hidden p-4 rounded-xl text-xs font-bold text-center mt-3"></div>
-      </form>
-    </section>
-
-    <!-- Enterprise FAQ Accordion -->
-    <section class="bg-gray-50 rounded-3xl p-8 md:p-12 border border-gray-200 mb-16">
-      <div class="max-w-3xl mb-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-3 py-1 rounded-full">Frequently Asked Questions</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-3 mb-2">
-          Enterprise Partnership &amp; Workflow FAQs
-        </h2>
-      </div>
-
-      <div class="space-y-4">
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
-            <span>How does our in-state clinical team interact with your documentation back-office?</span>
-            <span class="text-brand-trust group-open:rotate-180 transition-transform">&darr;</span>
-          </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
-            Your team shares de-identified observational data, teacher checklists, or raw assessment scoring sheets via secure shared folders. Our team synthesizes the data and delivers structured Present Levels of Academic Achievement and Functional Performance (PLAAFP), SMART goals, accommodation matrices, and antecedent-based BIPs. Your licensed clinicians review, make any desired in-house adjustments, and provide official local sign-off in a fraction of the time.
+  <!-- Band 7: RFQ Submission Center & Enterprise FAQs -->
+  <section id="rfq-form" class="band-white py-14 lg:py-20 scroll-mt-20">
+    <div class="site-shell">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- RFQ Form (7 cols) -->
+        <div class="lg:col-span-7 bg-brand-cream/40 rounded-3xl p-8 md:p-10 shadow-sm border border-brand-border">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy bg-white border border-brand-border px-3.5 py-1.5 rounded-full">Request for Quote (RFQ) &amp; RFP Portal</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-3">
+            Request an Enterprise Proposal or Statement of Work
+          </h2>
+          <p class="text-base text-gray-700 leading-relaxed mb-6">
+            Fill out the form below or email your tender/RFP directly to <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-navy font-bold underline">psychologistrabbia@gmail.com</a>. We deliver formal scopes within 24 to 48 business hours.
           </p>
-        </details>
 
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
-            <span>How do you handle billing, invoices, and payments for international clients?</span>
-            <span class="text-brand-trust group-open:rotate-180 transition-transform">&darr;</span>
-          </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
-            We invoice in USD, GBP, AED, or PKR depending on your jurisdiction. We support international corporate bank wire transfers, ACH, Stripe, and corporate card billing. Invoices can be structured on a monthly retainer basis, per-case basis, or milestones according to your enterprise procurement requirements.
-          </p>
-        </details>
+          <!-- Quick Email Direct Box -->
+          <div class="bg-white border border-blue-200 rounded-2xl p-5 mb-7 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+              <div class="text-sm font-bold text-brand-navy">Already have an RFP document or detailed scope?</div>
+              <div class="text-sm text-gray-600">Email your attachments directly to our institutional desk.</div>
+            </div>
+            <a
+              href="mailto:psychologistrabbia@gmail.com?subject=%5BEnterprise%20RFQ%20Submission%5D%20Scope%20and%20Requirements&body=Dear%20Rabbia%20Psychologist%20Team,%0A%0APlease%20find%20attached%20our%20request%20for%20quote%20(RFQ)%20/%20RFP%20details.%0A%0AOrganization%20Name:%0APrimary%20Contact:%0ATelephone%20/%20WhatsApp:%0ATarget%20Region:%0APreferred%20Timeline:%0A%0AThank%20you!"
+              class="shrink-0 min-h-[44px] inline-flex items-center bg-brand-navy text-white text-sm font-bold py-2.5 px-5 rounded-xl hover:bg-blue-900 transition-colors shadow-2xs"
+            >
+              Email RFQ Documents &rarr;
+            </a>
+          </div>
 
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
-            <span>Can you support schools and mentors working in US time zones?</span>
-            <span class="text-brand-trust group-open:rotate-180 transition-transform">&darr;</span>
-          </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
-            Yes. While document synthesis happens asynchronously around the clock (enabling overnight turnaround for US teams), live supervision calls, masterclasses, and case conferences are regularly scheduled to accommodate US Eastern, Central, and Pacific working hours.
-          </p>
-        </details>
+          <!-- Main Form -->
+          <form id="enterprise-rfq-form" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Your Full Name *</label>
+                <input type="text" name="contact_name" required placeholder="e.g. Dr. Jennifer Vance / Tariq Malik" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 bg-white text-base focus:ring-2 focus:ring-brand-navy" />
+              </div>
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Official Role / Title *</label>
+                <input type="text" name="contact_title" required placeholder="e.g. Clinical Director / HR Benefits Lead" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 bg-white text-base focus:ring-2 focus:ring-brand-navy" />
+              </div>
+            </div>
 
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
-            <span>What is the standard turnaround time for report drafting?</span>
-            <span class="text-brand-trust group-open:rotate-180 transition-transform">&darr;</span>
-          </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
-            Standard turnaround is 48 to 72 business hours upon receipt of full student data sheets. Rush turnaround options (24 to 36 hours) are available for urgent IEP triennial deadlines or state compliance audits under our Tier 1 enterprise agreements.
-          </p>
-        </details>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Work Email Address *</label>
+                <input type="email" name="email" required placeholder="name@organization.com" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 bg-white text-base focus:ring-2 focus:ring-brand-navy" />
+              </div>
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Phone / WhatsApp (with country code)</label>
+                <input type="tel" name="phone" placeholder="+1 (555) 000-0000" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 bg-white text-base focus:ring-2 focus:ring-brand-navy" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Organization / School / Clinic *</label>
+                <input type="text" name="organization_name" required placeholder="e.g. BrightPath Autism Center / NorthTech HR" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 bg-white text-base focus:ring-2 focus:ring-brand-navy" />
+              </div>
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Primary Country / Region</label>
+                <select name="region" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-brand-navy bg-white">
+                  <option value="United States">United States</option>
+                  <option value="Canada">Canada</option>
+                  <option value="United Kingdom">United Kingdom</option>
+                  <option value="UAE / Saudi Arabia / Gulf">UAE / Saudi Arabia / Gulf</option>
+                  <option value="Pakistan">Pakistan</option>
+                  <option value="Australia">Australia</option>
+                  <option value="Europe / International">Europe / Other International</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Partner Type *</label>
+                <select name="partner_type" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-brand-navy bg-white">
+                  <option value="Autism Center / ABA Clinic">Autism Center / ABA Clinic</option>
+                  <option value="Corporate HR / Employer ERG">Corporate HR / Employer ERG</option>
+                  <option value="K-12 School / District / Charter">K-12 School / District / Charter</option>
+                  <option value="Special Ed Staffing / Mentor Agency">Special Ed Staffing / Mentor Agency</option>
+                  <option value="Pediatric Hospital / Clinic">Pediatric Hospital / Developmental Clinic</option>
+                  <option value="EdTech / Mental Health Platform">EdTech / Mental Health Benefits Platform</option>
+                  <option value="Other">Other Institutional Partner</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Primary Solution Track</label>
+                <select name="solution_track" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-brand-navy bg-white">
+                  <option value="Track 1: Clinical Back-Office & Documentation">Track 1: Clinical Back-Office (IEP/BIP Drafting)</option>
+                  <option value="Track 2: Paraprofessional & Mentor Supervision">Track 2: Mentor &amp; Paraprofessional Supervision Pods</option>
+                  <option value="Track 3: Developmental Waitlist Bridge">Track 3: Hospital &amp; Clinic "Waitlist Bridge"</option>
+                  <option value="Track 4: Corporate Parent Wellness Retainer">Track 4: Corporate Working-Parent Retainer / 90-Day Pilot</option>
+                  <option value="Custom Enterprise RFP">Custom Enterprise Multi-Track RFP</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Project Scope, Caseload Size, or Key Objectives</label>
+              <textarea name="rfq_details" rows="4" placeholder="Outline your estimated monthly caseload, employee headcount, target kickoff timeline, or documentation formats needed..." class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white text-base focus:ring-2 focus:ring-brand-navy"></textarea>
+            </div>
+
+            <button type="submit" id="enterprise-rfq-submit-btn" class="w-full min-h-[48px] bg-brand-navy text-white font-bold py-3.5 px-6 rounded-xl hover:bg-blue-900 transition-colors shadow-sm text-base cursor-pointer">
+              Submit Enterprise RFQ Request &rarr;
+            </button>
+            <div id="enterprise-rfq-status" class="hidden p-4 rounded-xl text-sm font-bold text-center mt-3"></div>
+          </form>
+        </div>
+
+        <!-- Enterprise FAQs (5 cols) -->
+        <div class="lg:col-span-5 bg-brand-cream/40 rounded-3xl p-8 border border-brand-border">
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy bg-white border border-brand-border px-3.5 py-1.5 rounded-full">Frequently Asked Questions</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-4 mb-6">
+            Enterprise Partnership &amp; Workflow FAQs
+          </h2>
+
+          <div class="space-y-4">
+            <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer" open>
+              <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
+                <span>How does our in-state clinical team interact with your documentation back-office?</span>
+                <span class="text-brand-navy group-open:rotate-180 transition-transform ml-3 shrink-0">&darr;</span>
+              </summary>
+              <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
+                Your team shares de-identified observational data, teacher checklists, or raw assessment scoring sheets via secure shared folders. Our team synthesizes Present Levels (PLAAFP), SMART goals, accommodation matrices, and antecedent-based BIPs. Your licensed clinicians review and provide official local sign-off in a fraction of the time.
+              </p>
+            </details>
+
+            <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
+              <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
+                <span>How do you handle billing, invoices, and payments for international clients?</span>
+                <span class="text-brand-navy group-open:rotate-180 transition-transform ml-3 shrink-0">&darr;</span>
+              </summary>
+              <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
+                We invoice in USD, CAD, GBP, AED, or PKR depending on your jurisdiction. We support international corporate bank wire transfers, ACH, EFT, Stripe, and corporate card billing with W-8BEN-E vendor documentation ready on request.
+              </p>
+            </details>
+
+            <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
+              <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
+                <span>Can you support employers and schools in US &amp; Canadian time zones?</span>
+                <span class="text-brand-navy group-open:rotate-180 transition-transform ml-3 shrink-0">&darr;</span>
+              </summary>
+              <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
+                Yes. While document synthesis runs asynchronously around the clock (enabling overnight turnaround for North American teams), live supervision calls, masterclasses, and caregiver office hours accommodate Eastern, Central, Mountain, and Pacific working hours.
+              </p>
+            </details>
+
+            <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
+              <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
+                <span>What is the standard turnaround time for report drafting?</span>
+                <span class="text-brand-navy group-open:rotate-180 transition-transform ml-3 shrink-0">&darr;</span>
+              </summary>
+              <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
+                Standard turnaround is 48 to 72 business hours upon receipt of full student data sheets. Rush turnaround options (24 to 36 hours) are available for urgent IEP deadlines or compliance audits under Tier 1 enterprise agreements.
+              </p>
+            </details>
+          </div>
+        </div>
       </div>
-    </section>
-
-  </div>
+    </div>
+  </section>
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -629,14 +719,13 @@ const faqSchema = {
           submitBtn.innerText = 'Transmitting RFQ Details...';
         }
 
-        statusDiv.className = 'p-4 rounded-xl text-xs font-bold text-center mt-3 bg-blue-50 text-brand-navy block';
+        statusDiv.className = 'p-4 rounded-xl text-sm font-bold text-center mt-3 bg-blue-50 text-brand-navy block';
         statusDiv.innerText = 'Submitting your enterprise RFQ request to our clinical desk...';
 
         try {
           const formData = new FormData(form);
           const object = Object.fromEntries(formData);
 
-          // Add metadata
           object['_subject'] = `[Enterprise RFQ] - ${object.organization_name || 'New Organization'} (${object.partner_type || 'General Partner'})`;
           object['_template'] = 'table';
 
@@ -651,15 +740,15 @@ const faqSchema = {
           const result = await response.json();
 
           if (response.ok || result.success === "true" || result.success === true) {
-            statusDiv.className = 'p-4 rounded-xl text-xs font-bold text-center mt-3 bg-green-50 text-green-800 border border-green-200 block';
+            statusDiv.className = 'p-4 rounded-xl text-sm font-bold text-center mt-3 bg-green-50 text-green-800 border border-green-200 block';
             statusDiv.innerHTML = '✓ RFQ successfully received! Our team at psychologistrabbia@gmail.com will review your scope and provide a formal statement of work within 24–48 business hours.';
             form.reset();
           } else {
-            statusDiv.className = 'p-4 rounded-xl text-xs font-bold text-center mt-3 bg-amber-50 text-amber-800 border border-amber-200 block';
+            statusDiv.className = 'p-4 rounded-xl text-sm font-bold text-center mt-3 bg-amber-50 text-amber-800 border border-amber-200 block';
             statusDiv.innerHTML = 'Thank you! For urgent RFQs, please email your scope document directly to <a href="mailto:psychologistrabbia@gmail.com" class="underline font-bold">psychologistrabbia@gmail.com</a> or reach out on WhatsApp at <a href="https://wa.me/923364114002" class="underline font-bold">+92 336 4114002</a>.';
           }
         } catch (err) {
-          statusDiv.className = 'p-4 rounded-xl text-xs font-bold text-center mt-3 bg-amber-50 text-amber-800 border border-amber-200 block';
+          statusDiv.className = 'p-4 rounded-xl text-sm font-bold text-center mt-3 bg-amber-50 text-amber-800 border border-amber-200 block';
           statusDiv.innerHTML = 'Inquiry logged. For immediate RFP document review, please email directly to <a href="mailto:psychologistrabbia@gmail.com" class="underline font-bold">psychologistrabbia@gmail.com</a>.';
         } finally {
           if (submitBtn) {

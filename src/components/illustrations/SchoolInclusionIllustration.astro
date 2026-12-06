@@ -1,0 +1,57 @@
+---
+interface Props {
+  className?: string;
+}
+const { className = "w-full h-auto" } = Astro.props;
+---
+
+<div class="relative w-full">
+  <svg
+    viewBox="0 0 560 410"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    class={className}
+    role="img"
+    aria-label="2D illustration of inclusive school classrooms, teacher coaching, visual schedules, and SENCO clinical collaboration"
+  >
+    <rect width="560" height="410" rx="32" fill="#FFFFFF" />
+    <path
+      d="M42 108C66 44 174 28 282 40C390 52 502 68 518 164C534 260 478 366 368 380C258 394 114 380 62 308C10 236 18 172 42 108Z"
+      fill="#EBF3EE"
+    />
+
+    <!-- Classroom Visual Schedule Board -->
+    <rect x="64" y="68" width="250" height="260" rx="24" fill="#FFFFFF" stroke="#3C6E5A" stroke-width="2" />
+    <rect x="84" y="88" width="128" height="24" rx="12" fill="#EBF3EE" />
+    <rect x="98" y="97" width="100" height="6" rx="3" fill="#2F6352" />
+
+    <!-- Step Blocks (First-Then Visual Schedule) -->
+    <rect x="84" y="130" width="96" height="82" rx="16" fill="#FAF7F2" stroke="#E6DFD3" stroke-width="1.5" />
+    <circle cx="132" cy="160" r="14" fill="#C27850" />
+    <rect x="104" y="186" width="56" height="8" rx="4" fill="#0A233F" />
+
+    <rect x="198" y="130" width="96" height="82" rx="16" fill="#0A233F" />
+    <circle cx="246" cy="160" r="14" fill="#3C6E5A" />
+    <path d="M240 160L244 164L253 155" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="218" y="186" width="56" height="8" rx="4" fill="#FAF7F2" />
+
+    <!-- IEP Goal Progress Bars -->
+    <rect x="84" y="232" width="210" height="32" rx="10" fill="#FAF7F2" />
+    <rect x="96" y="244" width="144" height="8" rx="4" fill="#2F6352" />
+    <rect x="84" y="276" width="210" height="32" rx="10" fill="#FAF7F2" />
+    <rect x="96" y="288" width="176" height="8" rx="4" fill="#C27850" />
+
+    <!-- Right Card: SENCO & Teacher Alignment Pod -->
+    <rect x="334" y="96" width="174" height="232" rx="24" fill="#0A233F" />
+    <circle cx="421" cy="162" r="34" fill="#13385E" stroke="#C27850" stroke-width="2.5" />
+    <circle cx="407" cy="158" r="10" fill="#FAF7F2" />
+    <circle cx="435" cy="158" r="10" fill="#C27850" />
+    <path d="M393 182C396 171 418 171 421 182" fill="#FAF7F2" />
+    <path d="M421 182C424 171 446 171 449 182" fill="#C27850" />
+
+    <rect x="356" y="218" width="130" height="10" rx="5" fill="#FAF7F2" />
+    <rect x="368" y="238" width="106" height="8" rx="4" fill="#FAF7F2" opacity="0.65" />
+    <rect x="356" y="268" width="130" height="38" rx="12" fill="#2F6352" />
+    <rect x="380" y="283" width="82" height="8" rx="4" fill="#FFFFFF" />
+  </svg>
+</div>

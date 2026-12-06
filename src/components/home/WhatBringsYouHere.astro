@@ -55,37 +55,37 @@ const situations = [
   <!-- Soft Apple-style ambient background gradient spheres -->
   <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-r from-blue-100/40 via-amber-100/30 to-emerald-100/30 rounded-full blur-3xl pointer-events-none opacity-60"></div>
 
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl relative z-10">
+  <div class="site-shell relative z-10">
     <div class="text-center max-w-3xl mx-auto mb-12">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-brand-navy/10 shadow-sm text-xs font-semibold text-brand-navy uppercase tracking-wider mb-4">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-brand-navy/10 shadow-sm text-xs sm:text-sm font-semibold text-brand-navy uppercase tracking-wider mb-4">
         <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
         Personalized Starting Point
       </div>
       <h2 class="text-3xl md:text-5xl font-extrabold text-brand-navy tracking-tight mb-4">
         What Are You Experiencing Right Now?
       </h2>
-      <p class="text-base md:text-lg text-gray-600 leading-relaxed">
+      <p class="text-readable text-gray-700">
         Select what best describes your family’s situation to see how specialist parent guidance creates clarity within 50 minutes.
       </p>
 
       <!-- Apple-style segmented filter pill control -->
-      <div class="flex flex-wrap justify-center items-center gap-2 mt-8 p-1.5 bg-gray-100/80 backdrop-blur-md rounded-2xl max-w-3xl mx-auto border border-gray-200/60" id="filter-pills">
-        <button type="button" data-filter="all" class="filter-tab active px-4 py-2 rounded-xl text-xs md:text-sm font-semibold transition-all duration-300 bg-white text-brand-navy shadow-sm">
+      <div class="flex flex-wrap justify-center items-center gap-2 mt-8 p-2 bg-gray-100/80 backdrop-blur-md rounded-2xl max-w-4xl mx-auto border border-gray-200/60" id="filter-pills">
+        <button type="button" data-filter="all" class="filter-tab active min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-300 bg-white text-brand-navy shadow-sm">
           All Situations
         </button>
-        <button type="button" data-filter="waitlist" class="filter-tab px-4 py-2 rounded-xl text-xs md:text-sm font-semibold transition-all duration-300 text-gray-600 hover:text-brand-navy">
+        <button type="button" data-filter="waitlist" class="filter-tab min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-300 text-gray-700 hover:text-brand-navy">
           Public Waitlists
         </button>
-        <button type="button" data-filter="adhd" class="filter-tab px-4 py-2 rounded-xl text-xs md:text-sm font-semibold transition-all duration-300 text-gray-600 hover:text-brand-navy">
+        <button type="button" data-filter="adhd" class="filter-tab min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-300 text-gray-700 hover:text-brand-navy">
           ADHD &amp; Focus
         </button>
-        <button type="button" data-filter="autism" class="filter-tab px-4 py-2 rounded-xl text-xs md:text-sm font-semibold transition-all duration-300 text-gray-600 hover:text-brand-navy">
+        <button type="button" data-filter="autism" class="filter-tab min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-300 text-gray-700 hover:text-brand-navy">
           Autism &amp; Sensory
         </button>
-        <button type="button" data-filter="meltdown" class="filter-tab px-4 py-2 rounded-xl text-xs md:text-sm font-semibold transition-all duration-300 text-gray-600 hover:text-brand-navy">
+        <button type="button" data-filter="meltdown" class="filter-tab min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-300 text-gray-700 hover:text-brand-navy">
           Meltdowns
         </button>
-        <button type="button" data-filter="reports" class="filter-tab px-4 py-2 rounded-xl text-xs md:text-sm font-semibold transition-all duration-300 text-gray-600 hover:text-brand-navy">
+        <button type="button" data-filter="reports" class="filter-tab min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold transition-all duration-300 text-gray-700 hover:text-brand-navy">
           Reports &amp; School
         </button>
       </div>
@@ -101,7 +101,7 @@ const situations = [
         >
           <div>
             <!-- Badge -->
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-cream/80 border border-brand-navy/5 text-[11px] font-bold text-brand-navy tracking-tight mb-4">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-cream/80 border border-brand-navy/5 text-xs font-bold text-brand-navy tracking-tight mb-4">
               <span class="w-1.5 h-1.5 rounded-full bg-brand-trust"></span>
               {item.badge}
             </div>
@@ -112,14 +112,14 @@ const situations = [
             </h3>
 
             <!-- Clinical Translation -->
-            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+            <p class="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
               {item.translation}
             </p>
           </div>
 
           <!-- Bottom Action Link -->
           <div class="pt-4 border-t border-gray-100/80 flex items-center justify-between mt-auto">
-            <span class="text-xs font-bold text-brand-navy group-hover:text-blue-800 transition-colors flex items-center gap-1.5">
+            <span class="text-sm font-bold text-brand-navy group-hover:text-blue-800 transition-colors flex items-center gap-1.5">
               <span>{item.cta}</span>
               <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </span>
@@ -133,7 +133,7 @@ const situations = [
 
     <!-- Assurance banner below grid -->
     <div class="mt-12 text-center">
-      <div class="inline-flex flex-wrap items-center justify-center gap-3 py-3 px-6 rounded-2xl bg-white/70 backdrop-blur-md border border-gray-200/60 shadow-sm text-xs md:text-sm text-gray-600">
+      <div class="inline-flex flex-wrap items-center justify-center gap-3 py-3.5 px-6 rounded-2xl bg-white/70 backdrop-blur-md border border-gray-200/60 shadow-sm text-sm text-slate-600">
         <span class="flex items-center gap-1.5 font-medium text-brand-navy">
           <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
           No referral needed from a GP

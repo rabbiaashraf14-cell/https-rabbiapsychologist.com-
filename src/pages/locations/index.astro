@@ -90,31 +90,33 @@ const groupedCountryLocations = countries
   {/* HERO SECTION */}
   <section class="bg-brand-navy text-white pt-32 pb-20 rounded-b-[40px] relative overflow-hidden">
     <div class="absolute inset-0 bg-[url('/noise.png')] opacity-5 mix-blend-overlay"></div>
-    <div class="container mx-auto px-4 relative z-10 text-center max-w-4xl">
-      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-brand-gold text-sm font-bold tracking-wide mb-6">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-        Global Support
-      </div>
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white leading-tight">
-        Online Parent Guidance for Families Around the World
-      </h1>
-      <p class="text-lg md:text-xl text-brand-mist mb-10 max-w-3xl mx-auto leading-relaxed">
-        Providing parents with practical child development strategies, behaviour guidance, and school support—no matter where you live.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-        <a href="/book/" class="w-full sm:w-auto bg-brand-gold text-brand-navy font-bold py-4 px-8 rounded-full hover:bg-white hover-lift transition-all shadow-lg text-center text-lg">
-          Book Consultation
-        </a>
-        <a href="#how-it-works" class="w-full sm:w-auto bg-white/10 text-white font-bold py-4 px-8 rounded-full hover:bg-white/20 transition-all text-center">
-          Explore Services
-        </a>
+    <div class="site-shell relative z-10 text-center">
+      <div class="max-w-4xl mx-auto">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-brand-gold text-sm font-bold tracking-wide mb-6">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          Global Support
+        </div>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white leading-tight">
+          Online Parent Guidance for Families Around the World
+        </h1>
+        <p class="text-lg md:text-xl text-brand-mist mb-10 max-w-3xl mx-auto leading-relaxed">
+          Providing parents with practical child development strategies, behaviour guidance, and school support—no matter where you live.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <a href="/book/" class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-brand-gold text-brand-navy font-bold py-4 px-8 rounded-full hover:bg-white hover-lift transition-all shadow-lg text-center text-lg">
+            Book Consultation
+          </a>
+          <a href="#how-it-works" class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-white/10 text-white font-bold py-4 px-8 rounded-full hover:bg-white/20 transition-all text-center">
+            Explore Services
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
   {/* HOW ONLINE SUPPORT WORKS */}
   <section id="how-it-works" class="py-24 bg-brand-warm-white">
-    <div class="container mx-auto px-4 max-w-6xl">
+    <div class="site-shell">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-4">How Online Support Works</h2>
         <p class="text-lg text-gray-700 max-w-2xl mx-auto">A structured, practical approach to understanding and supporting your child's developmental needs from home.</p>
@@ -147,7 +149,7 @@ const groupedCountryLocations = countries
 
   {/* INTERNATIONAL DISCLAIMER - PROMINENT */}
   <section class="py-12 bg-white">
-    <div class="container mx-auto px-4 max-w-5xl">
+    <div class="site-shell">
        <div class="bg-gray-50 border border-gray-200 rounded-[24px] p-8 md:p-12 shadow-sm text-center">
          <h2 class="text-2xl font-bold text-brand-navy mb-4">Important Service Scope</h2>
          <p class="text-gray-700 leading-relaxed max-w-3xl mx-auto mb-6">
@@ -168,36 +170,36 @@ const groupedCountryLocations = countries
 
   {/* SERVICES AVAILABLE INTERNATIONALLY */}
   <section class="py-24 bg-brand-warm-white">
-    <div class="container mx-auto px-4 max-w-6xl">
+    <div class="site-shell">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-4">Services Available Internationally</h2>
-        <p class="text-lg text-gray-700 max-w-2xl mx-auto">Explore online support options tailored for parents navigating child development challenges.</p>
+        <p class="text-lg text-slate-700 max-w-2xl mx-auto">Explore online support options tailored for parents navigating child development challenges.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <a href="/parent-support/" class="bg-white p-8 rounded-[24px] shadow-sm hover-lift border border-gray-100 group">
           <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-gold transition-colors">Online Parent Consultation</h3>
-          <p class="text-gray-600 text-sm">Comprehensive developmental guidance and strategy planning for parents.</p>
+          <p class="text-slate-600 text-sm sm:text-base">Comprehensive developmental guidance and strategy planning for parents.</p>
         </a>
         <a href="/services/behaviour-planning/" class="bg-white p-8 rounded-[24px] shadow-sm hover-lift border border-gray-100 group">
           <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-gold transition-colors">Behaviour & Parenting Guidance</h3>
-          <p class="text-gray-600 text-sm">Strategies to manage challenging behaviours, tantrums, and routines.</p>
+          <p class="text-slate-600 text-sm sm:text-base">Strategies to manage challenging behaviours, tantrums, and routines.</p>
         </a>
         <a href="/report-review/" class="bg-white p-8 rounded-[24px] shadow-sm hover-lift border border-gray-100 group">
           <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-gold transition-colors">Psychological Report Review</h3>
-          <p class="text-gray-600 text-sm">Help translating complex clinical reports into actionable home strategies.</p>
+          <p class="text-slate-600 text-sm sm:text-base">Help translating complex clinical reports into actionable home strategies.</p>
         </a>
         <a href="/services/school-consultation/" class="bg-white p-8 rounded-[24px] shadow-sm hover-lift border border-gray-100 group">
           <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-gold transition-colors">School Guidance</h3>
-          <p class="text-gray-600 text-sm">Preparation for school meetings and understanding educational accommodations.</p>
+          <p class="text-slate-600 text-sm sm:text-base">Preparation for school meetings and understanding educational accommodations.</p>
         </a>
         <a href="/services/adhd-support/" class="bg-white p-8 rounded-[24px] shadow-sm hover-lift border border-gray-100 group">
           <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-gold transition-colors">ADHD Support Information</h3>
-          <p class="text-gray-600 text-sm">Guidance for executive functioning, attention, and focus challenges.</p>
+          <p class="text-slate-600 text-sm sm:text-base">Guidance for executive functioning, attention, and focus challenges.</p>
         </a>
         <a href="/services/asd-support/" class="bg-white p-8 rounded-[24px] shadow-sm hover-lift border border-gray-100 group">
           <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-gold transition-colors">Autism Support Information</h3>
-          <p class="text-gray-600 text-sm">Parent strategies for supporting autistic children and fostering development.</p>
+          <p class="text-slate-600 text-sm sm:text-base">Parent strategies for supporting autistic children and fostering development.</p>
         </a>
       </div>
     </div>
@@ -205,7 +207,7 @@ const groupedCountryLocations = countries
 
   {/* BROWSE BY WORLD REGION */}
   <section class="py-24 bg-white">
-    <div class="container mx-auto px-4 max-w-6xl">
+    <div class="site-shell">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-4">Browse by World Region</h2>
         <p class="text-lg text-gray-700 max-w-2xl mx-auto">Find support information tailored to your geographic area.</p>
@@ -224,7 +226,7 @@ const groupedCountryLocations = countries
   {/* FEATURED COUNTRIES */}
   <section class="py-24 bg-brand-navy text-white rounded-[40px] mx-4 mb-24 relative overflow-hidden">
     <div class="absolute inset-0 bg-[url('/noise.png')] opacity-5 mix-blend-overlay"></div>
-    <div class="container mx-auto px-8 relative z-10 max-w-6xl">
+    <div class="site-shell relative z-10">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Featured Countries</h2>
         <p class="text-lg text-brand-mist max-w-2xl mx-auto">Explore targeted parent guidance information for these key regions.</p>
@@ -234,7 +236,7 @@ const groupedCountryLocations = countries
         {featuredCountries.map(country => (
           <a href={`/locations/${country.slug}`} class="bg-white/5 border border-white/10 p-6 rounded-[20px] hover:bg-white/10 transition-all text-center group">
              <div class="text-xl font-bold text-white group-hover:text-brand-gold mb-1">{country.name}</div>
-             <div class="text-xs text-brand-mist/70">{country.region}</div>
+             <div class="text-xs sm:text-sm text-brand-mist/80">{country.region}</div>
           </a>
         ))}
       </div>
@@ -243,7 +245,7 @@ const groupedCountryLocations = countries
 
   {/* SEARCH LOCATION DIRECTORY CONTAINER (JS-driven) */}
   <section class="py-24 bg-brand-warm-white" id="search-directory-section">
-    <div class="container mx-auto px-4 max-w-6xl">
+    <div class="site-shell">
       <div class="text-center mb-12">
         <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-4">Location Directory</h2>
         <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-8">Search our supported locations. (Note: City pages link to their respective country or regional hub).</p>
@@ -251,14 +253,14 @@ const groupedCountryLocations = countries
         {/* Search UI Component - Placeholder for JS hydration */}
         <div id="location-search-ui" class="max-w-3xl mx-auto">
           <div class="relative">
-            <input type="text" id="location-search-input" placeholder="Search by city, country, or region..." class="w-full px-6 py-4 rounded-full border border-gray-300 shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-gold text-lg pl-12" />
+            <input type="text" id="location-search-input" placeholder="Search by city, country, or region..." class="w-full min-h-[48px] px-6 py-4 rounded-full border border-gray-300 shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-gold text-lg pl-12" />
             <svg class="w-6 h-6 absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
           </div>
 
           <div class="mt-6 flex flex-wrap gap-2 justify-center" id="location-filters">
-             <button class="filter-btn active bg-brand-navy text-white px-4 py-2 rounded-full text-sm font-medium transition-colors" data-filter="all">All</button>
-             <button class="filter-btn bg-white text-brand-navy border border-gray-200 px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-50 transition-colors" data-filter="featured">Featured Only</button>
-             <button class="filter-btn bg-white text-brand-navy border border-gray-200 px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-50 transition-colors" data-filter="overseas-pakistani">Overseas Pakistani</button>
+             <button class="filter-btn active min-h-[44px] bg-brand-navy text-white px-5 py-2 rounded-full text-sm font-medium transition-colors" data-filter="all">All</button>
+             <button class="filter-btn min-h-[44px] bg-white text-brand-navy border border-gray-200 px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-50 transition-colors" data-filter="featured">Featured Only</button>
+             <button class="filter-btn min-h-[44px] bg-white text-brand-navy border border-gray-200 px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-50 transition-colors" data-filter="overseas-pakistani">Overseas Pakistani</button>
           </div>
         </div>
       </div>
@@ -268,19 +270,19 @@ const groupedCountryLocations = countries
         {featuredCities.map(city => (
            <a href={city.destinationUrl} class="location-card bg-white p-6 rounded-[24px] shadow-sm hover-lift border border-gray-100 block" data-featured="true" data-name={city.cityName.toLowerCase()} data-country={city.countryName.toLowerCase()} data-region={city.regionName.toLowerCase()}>
              <h3 class="text-xl font-bold text-brand-navy mb-1">{city.cityName}</h3>
-             <div class="text-sm text-gray-500 mb-3">{city.countryName} • {city.regionName}</div>
-             <div class="inline-block bg-brand-warm-white text-brand-navy text-xs px-3 py-1 rounded-full mb-3">Online Support Available</div>
-             <div class="text-xs text-brand-gold font-medium">Explore Support &rarr;</div>
+             <div class="text-sm text-slate-600 mb-3">{city.countryName} • {city.regionName}</div>
+             <div class="inline-block bg-brand-warm-white text-brand-navy text-xs sm:text-sm px-3 py-1 rounded-full mb-3">Online Support Available</div>
+             <div class="text-sm text-brand-gold font-medium">Explore Support &rarr;</div>
            </a>
         ))}
       </div>
-      <div id="no-results" class="hidden text-center text-gray-500 py-12">No locations found matching your search.</div>
+      <div id="no-results" class="hidden text-center text-slate-600 py-12">No locations found matching your search.</div>
 
       {/* CRAWLABLE STATIC DIRECTORY FOR SEARCH ENGINES & USERS */}
       <div class="mt-16 pt-16 border-t border-gray-200">
         <div class="text-center mb-10">
           <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mb-2">Complete Global Directory</h2>
-          <p class="text-sm text-gray-600 max-w-2xl mx-auto">
+          <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
             Direct links to all supported countries and city hubs for specialized online child psychology and parent guidance.
           </p>
         </div>
@@ -288,18 +290,18 @@ const groupedCountryLocations = countries
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
           {groupedCountryLocations.map(group => (
             <div class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs hover:shadow-xs transition-shadow">
-              <h3 class="font-bold text-base text-brand-navy mb-2 pb-2 border-b border-gray-100 flex items-center justify-between">
+              <h3 class="font-bold text-base sm:text-lg text-brand-navy mb-2 pb-2 border-b border-gray-100 flex items-center justify-between">
                 <a href={`/locations/${group.country.countrySlug}/`} class="hover:text-blue-700 transition-colors">
                   {group.country.countryName}
                 </a>
-                <span class="text-[11px] font-normal text-gray-600 bg-gray-100 px-2 py-0.5 rounded-full">
+                <span class="text-xs font-normal text-slate-600 bg-gray-100 px-2.5 py-0.5 rounded-full">
                   {group.cities.length} {group.cities.length === 1 ? 'city' : 'cities'}
                 </span>
               </h3>
-              <ul class="flex flex-wrap gap-1.5 text-xs">
+              <ul class="flex flex-wrap gap-2 text-sm">
                 {group.cities.map(city => (
                   <li>
-                    <a href={getCityPath(city)} class="inline-block px-2.5 py-1 rounded-md bg-gray-50 hover:bg-blue-50 hover:text-blue-700 border border-gray-100 text-gray-700 transition-colors">
+                    <a href={getCityPath(city)} class="inline-flex items-center min-h-[44px] px-3 py-1.5 rounded-lg bg-gray-50 hover:bg-blue-50 hover:text-blue-700 border border-gray-100 text-slate-700 transition-colors">
                       {city.cityName}
                     </a>
                   </li>
@@ -314,7 +316,7 @@ const groupedCountryLocations = countries
 
   {/* AUDIENCE & MULTILINGUAL SUPPORT */}
   <section class="py-24 bg-white border-t border-gray-100">
-    <div class="container mx-auto px-4 max-w-5xl">
+    <div class="site-shell">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div>
           <h2 class="text-3xl font-bold text-brand-navy mb-6">Support for Multilingual and Expatriate Families</h2>

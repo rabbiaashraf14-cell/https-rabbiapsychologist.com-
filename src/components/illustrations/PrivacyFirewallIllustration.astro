@@ -1,0 +1,69 @@
+---
+interface Props {
+  className?: string;
+}
+const { className = "w-full h-auto" } = Astro.props;
+---
+
+<div class="relative w-full">
+  <svg
+    viewBox="0 0 560 400"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    class={className}
+    role="img"
+    aria-label="2D architecture diagram of the Employer Confidentiality Firewall separating private family coaching from anonymized HR metrics"
+  >
+    <rect width="560" height="400" rx="28" fill="#FAF7F2" stroke="#E6DFD3" stroke-width="2" />
+
+    <!-- Left Zone: Private Employee & Family Space -->
+    <rect x="28" y="44" width="196" height="312" rx="22" fill="#FFFFFF" stroke="#3C6E5A" stroke-width="2" />
+    <rect x="48" y="64" width="124" height="24" rx="12" fill="#EBF3EE" />
+    <rect x="60" y="73" width="100" height="6" rx="3" fill="#2F6352" />
+
+    <!-- Family circle icon -->
+    <circle cx="126" cy="146" r="40" fill="#EBF3EE" />
+    <circle cx="114" cy="140" r="12" fill="#0A233F" />
+    <circle cx="140" cy="146" r="9" fill="#C27850" />
+    <path d="M96 170C100 156 128 156 132 170" fill="#0A233F" />
+    <path d="M128 170C131 160 149 160 152 170" fill="#C27850" />
+
+    <!-- Private blocks -->
+    <rect x="48" y="212" width="156" height="32" rx="10" fill="#FAF7F2" stroke="#E6DFD3" stroke-width="1.5" />
+    <rect x="62" y="224" width="96" height="8" rx="4" fill="#0A233F" opacity="0.8" />
+    <rect x="48" y="256" width="156" height="32" rx="10" fill="#FAF7F2" stroke="#E6DFD3" stroke-width="1.5" />
+    <rect x="62" y="268" width="116" height="8" rx="4" fill="#0A233F" opacity="0.65" />
+    <rect x="48" y="300" width="156" height="32" rx="10" fill="#EBF3EE" />
+    <rect x="62" y="312" width="88" height="8" rx="4" fill="#2F6352" />
+
+    <!-- Center Firewall Barrier -->
+    <line x1="280" y1="36" x2="280" y2="364" stroke="#0A233F" stroke-width="4" stroke-dasharray="8 8" />
+    <circle cx="280" cy="200" r="40" fill="#0A233F" />
+    <circle cx="280" cy="200" r="32" fill="#13385E" stroke="#C27850" stroke-width="2.5" />
+    <!-- Lock icon inside firewall -->
+    <rect x="268" y="196" width="24" height="19" rx="5" fill="#FAF7F2" />
+    <path d="M273 196V190C273 186.134 276.134 183 280 183C283.866 183 287 186.134 287 190V196" stroke="#FAF7F2" stroke-width="3" />
+    <circle cx="280" cy="205" r="2.5" fill="#0A233F" />
+
+    <!-- Right Zone: Anonymized HR Dashboard -->
+    <rect x="336" y="44" width="196" height="312" rx="22" fill="#0A233F" />
+    <rect x="356" y="64" width="136" height="24" rx="12" fill="#2F6352" />
+    <rect x="368" y="73" width="112" height="6" rx="3" fill="#FAF7F2" />
+
+    <!-- Aggregated Bar Chart -->
+    <rect x="356" y="110" width="156" height="114" rx="16" fill="#FFFFFF" opacity="0.08" />
+    <rect x="374" y="166" width="22" height="42" rx="6" fill="#3C6E5A" />
+    <rect x="406" y="144" width="22" height="64" rx="6" fill="#C27850" />
+    <rect x="438" y="132" width="22" height="76" rx="6" fill="#FAF7F2" />
+    <rect x="470" y="152" width="22" height="56" rx="6" fill="#2F6352" />
+
+    <!-- Zero-PII Confirmation Bars -->
+    <rect x="356" y="244" width="156" height="44" rx="12" fill="#FFFFFF" opacity="0.1" />
+    <circle cx="376" cy="266" r="9" fill="#3C6E5A" />
+    <path d="M372 266L375 269L381 263" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="394" y="262" width="98" height="8" rx="4" fill="#FAF7F2" />
+
+    <rect x="356" y="298" width="156" height="38" rx="12" fill="#C27850" />
+    <rect x="378" y="313" width="112" height="8" rx="4" fill="#FFFFFF" />
+  </svg>
+</div>

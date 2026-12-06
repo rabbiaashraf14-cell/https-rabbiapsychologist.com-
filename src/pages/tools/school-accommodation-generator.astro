@@ -14,28 +14,28 @@ const breadcrumbs = [
 ---
 
 <BaseLayout title={title} description={description} canonicalURL={canonicalURL}>
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-4xl">
+  <div class="site-shell py-8 lg:py-12">
     <Breadcrumbs paths={breadcrumbs} />
 
-    <header class="mt-8 mb-10 text-center">
-      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold uppercase tracking-wider mb-3">
+    <header class="mt-8 mb-10 text-center max-w-4xl mx-auto">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm font-bold uppercase tracking-wider mb-3">
         Free Interactive Parent &amp; SENCO Tool
       </span>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mb-3">
-        IEP, 504, EHCP &amp; SEN Accommodation Generator
+      <h1 class="text-3xl sm:text-5xl xl:text-6xl font-extrabold text-brand-navy mb-3 leading-[1.12]">
+        IEP, 504, IPRC, EHCP &amp; SEN Accommodation Generator
       </h1>
-      <p class="text-base text-gray-700 max-w-2xl mx-auto">
+      <p class="text-base sm:text-lg text-slate-700 max-w-2xl mx-auto">
         Select your child's primary classroom challenge and school framework to generate neurodiversity-affirming accommodations and a ready-to-send teacher email.
       </p>
     </header>
 
-    <section class="bg-white rounded-3xl border border-[#E6DFD3] p-6 sm:p-8 shadow-sm mb-10">
+    <section class="max-w-5xl mx-auto bg-white rounded-3xl border border-[#E6DFD3] p-6 sm:p-8 shadow-sm mb-10">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div>
-          <label for="challenge-select" class="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-2">
+          <label for="challenge-select" class="block text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy mb-2">
             1. Primary Classroom Challenge
           </label>
-          <select id="challenge-select" class="w-full rounded-xl border border-gray-300 px-4 py-3 text-sm text-brand-navy bg-[#FAF7F2] focus:outline-none focus:ring-2 focus:ring-brand-navy">
+          <select id="challenge-select" class="w-full min-h-[48px] rounded-xl border border-gray-300 px-4 py-3 text-sm sm:text-base text-brand-navy bg-[#FAF7F2] focus:outline-none focus:ring-2 focus:ring-brand-navy">
             <option value="adhd-focus">ADHD Task Initiation &amp; Executive Dysfunction</option>
             <option value="sensory-overload">Sensory Overload &amp; Cafeteria/Assembly Distress</option>
             <option value="restraint-collapse">After-School Restraint Collapse &amp; Masking</option>
@@ -44,11 +44,12 @@ const breadcrumbs = [
         </div>
 
         <div>
-          <label for="system-select" class="block text-xs font-bold uppercase tracking-wider text-brand-navy mb-2">
+          <label for="system-select" class="block text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy mb-2">
             2. School System / Country
           </label>
-          <select id="system-select" class="w-full rounded-xl border border-gray-300 px-4 py-3 text-sm text-brand-navy bg-[#FAF7F2] focus:outline-none focus:ring-2 focus:ring-brand-navy">
+          <select id="system-select" class="w-full min-h-[48px] rounded-xl border border-gray-300 px-4 py-3 text-sm sm:text-base text-brand-navy bg-[#FAF7F2] focus:outline-none focus:ring-2 focus:ring-brand-navy">
             <option value="usa">USA (IEP / Section 504 Plan)</option>
+            <option value="canada">Canada (Provincial IEP / Ontario IPRC)</option>
             <option value="uk">UK (SEN Support / EHCP)</option>
             <option value="gulf">Saudi Arabia / UAE (International School / MoE)</option>
             <option value="singapore">Singapore (MOE Allied Educator / International)</option>
@@ -58,33 +59,33 @@ const breadcrumbs = [
 
       <div class="bg-[#FAF7F2] rounded-2xl border border-[#E6DFD3] p-5 sm:p-6 mb-6">
         <div class="flex items-center justify-between gap-2 mb-3">
-          <h2 class="text-lg font-bold text-brand-navy">Recommended Classroom Accommodations</h2>
-          <button id="copy-accom-btn" type="button" class="px-3 py-1.5 rounded-lg bg-brand-navy text-white text-xs font-bold hover:bg-slate-800 transition-colors cursor-pointer">
+          <h2 class="text-lg sm:text-xl font-bold text-brand-navy">Recommended Classroom Accommodations</h2>
+          <button id="copy-accom-btn" type="button" class="min-h-[44px] px-4 py-2 rounded-lg bg-brand-navy text-white text-xs sm:text-sm font-bold hover:bg-slate-800 transition-colors cursor-pointer">
             Copy List
           </button>
         </div>
-        <ul id="accom-output" class="space-y-2 text-sm text-gray-800 list-disc pl-5"></ul>
+        <ul id="accom-output" class="space-y-2.5 text-sm sm:text-base text-slate-800 list-disc pl-5"></ul>
       </div>
 
       <div class="bg-slate-50 rounded-2xl border border-slate-200 p-5 sm:p-6">
         <div class="flex items-center justify-between gap-2 mb-3">
-          <h2 class="text-lg font-bold text-brand-navy">Ready-to-Send Teacher / SENCO Email</h2>
-          <button id="copy-email-btn" type="button" class="px-3 py-1.5 rounded-lg bg-emerald-800 text-white text-xs font-bold hover:bg-emerald-900 transition-colors cursor-pointer">
+          <h2 class="text-lg sm:text-xl font-bold text-brand-navy">Ready-to-Send Teacher / SENCO Email</h2>
+          <button id="copy-email-btn" type="button" class="min-h-[44px] px-4 py-2 rounded-lg bg-emerald-800 text-white text-xs sm:text-sm font-bold hover:bg-emerald-900 transition-colors cursor-pointer">
             Copy Email
           </button>
         </div>
-        <pre id="email-output" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-gray-700 leading-relaxed bg-white p-4 rounded-xl border border-gray-200"></pre>
+        <pre id="email-output" class="whitespace-pre-wrap font-sans text-sm text-slate-700 leading-relaxed bg-white p-4 rounded-xl border border-gray-200"></pre>
       </div>
     </section>
 
-    <div class="bg-brand-navy text-white rounded-3xl p-8 text-center shadow-md mb-10">
-      <h2 class="text-2xl font-extrabold mb-2">Need Help Preparing for Your School Meeting?</h2>
-      <p class="text-sm text-gray-200 max-w-2xl mx-auto mb-5">
+    <div class="max-w-5xl mx-auto bg-brand-navy text-white rounded-3xl p-8 text-center shadow-md mb-10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Need Help Preparing for Your School Meeting?</h2>
+      <p class="text-sm sm:text-base text-gray-200 max-w-2xl mx-auto mb-5">
         Book a Report Review &amp; School Advocacy Session to translate your child's assessment report into a customized 1-page classroom accommodation brief.
       </p>
       <div class="flex flex-wrap justify-center gap-3">
-        <a href="/book/" class="px-6 py-3 rounded-xl bg-brand-gold text-brand-navy font-bold text-sm hover:bg-yellow-400 transition-colors">Book Consultation</a>
-        <a href="/report-review/" class="px-6 py-3 rounded-xl bg-white/10 text-white border border-white/20 font-semibold text-sm hover:bg-white/20 transition-colors">Explore Report Review</a>
+        <a href="/book/" class="min-h-[48px] inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-gold text-brand-navy font-bold text-sm sm:text-base hover:bg-yellow-400 transition-colors">Book Consultation</a>
+        <a href="/report-review/" class="min-h-[48px] inline-flex items-center justify-center px-6 py-3 rounded-xl bg-white/10 text-white border border-white/20 font-semibold text-sm sm:text-base hover:bg-white/20 transition-colors">Explore Report Review</a>
       </div>
     </div>
   </div>
@@ -121,6 +122,7 @@ const breadcrumbs = [
 
       const systemContext = {
         usa: { role: 'IEP / Section 504 Coordinator & Classroom Teacher', framework: 'Section 504 / IDEA functional support' },
+        canada: { role: 'Special Education Teacher / IPRC Coordinator', framework: 'provincial IEP & IPRC classroom accommodation guidelines' },
         uk: { role: 'SENCO & Class Teacher', framework: 'UK SEND Code of Practice Graduated Approach' },
         gulf: { role: 'Learning Support Coordinator / SENCO', framework: 'School Inclusion & IEP Policy' },
         singapore: { role: 'Form Teacher & SEN Officer / Allied Educator (LBS)', framework: 'MOE SEN classroom support' }

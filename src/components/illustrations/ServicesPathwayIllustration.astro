@@ -1,0 +1,68 @@
+---
+interface Props {
+  className?: string;
+}
+const { className = "w-full h-auto" } = Astro.props;
+---
+
+<div class="relative w-full">
+  <svg
+    viewBox="0 0 560 410"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    class={className}
+    role="img"
+    aria-label="2D illustration of clinical child psychology pathways covering parent coaching, ADHD routines, autism support, and school IEP guidance"
+  >
+    <rect width="560" height="410" rx="32" fill="#FFFFFF" />
+    <path
+      d="M44 96C68 38 176 22 288 34C400 46 504 60 518 158C532 256 482 366 372 382C262 398 110 384 60 310C10 236 20 154 44 96Z"
+      fill="#FAF7F2"
+    />
+    <circle cx="468" cy="96" r="46" fill="#EBF3EE" />
+    <circle cx="88" cy="336" r="38" fill="#F4EFEB" />
+
+    <!-- Center Video Consultation Window -->
+    <rect x="86" y="72" width="388" height="248" rx="26" fill="#FFFFFF" stroke="#E6DFD3" stroke-width="2" />
+    <rect x="106" y="92" width="206" height="208" rx="18" fill="#EBF3EE" />
+
+    <!-- Clinician 2D Character -->
+    <circle cx="209" cy="166" r="28" fill="#C27850" />
+    <path d="M181 164C181 142 197 132 212 132C228 132 238 144 236 164C228 152 210 148 194 152C187 154 183 159 181 164Z" fill="#0A233F" />
+    <path d="M148 270C152 224 178 206 209 206C240 206 266 224 270 270H148Z" fill="#0A233F" />
+    <rect x="122" y="106" width="84" height="22" rx="11" fill="#FFFFFF" />
+    <circle cx="136" cy="117" r="4" fill="#2F6352" />
+    <rect x="146" y="114" width="48" height="6" rx="3" fill="#0A233F" />
+
+    <!-- Right Column: 3 Pathway Action Blocks -->
+    <g>
+      <rect x="330" y="94" width="124" height="58" rx="14" fill="#0A233F" />
+      <circle cx="352" cy="123" r="10" fill="#2F6352" />
+      <path d="M348 123L351 126L357 120" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="370" y="114" width="68" height="8" rx="4" fill="#FAF7F2" />
+      <rect x="370" y="128" width="48" height="6" rx="3" fill="#FAF7F2" opacity="0.65" />
+    </g>
+
+    <g>
+      <rect x="330" y="167" width="124" height="58" rx="14" fill="#FAF7F2" stroke="#E6DFD3" stroke-width="1.5" />
+      <circle cx="352" cy="196" r="10" fill="#C27850" />
+      <path d="M348 196L351 199L357 193" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="370" y="187" width="68" height="8" rx="4" fill="#0A233F" />
+      <rect x="370" y="201" width="54" height="6" rx="3" fill="#3C6E5A" />
+    </g>
+
+    <g>
+      <rect x="330" y="240" width="124" height="58" rx="14" fill="#EBF3EE" />
+      <circle cx="352" cy="269" r="10" fill="#2F6352" />
+      <path d="M348 269L351 272L357 266" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="370" y="260" width="64" height="8" rx="4" fill="#0A233F" />
+      <rect x="370" y="274" width="46" height="6" rx="3" fill="#2F6352" />
+    </g>
+
+    <!-- Bottom Parent Action Pill -->
+    <rect x="136" y="334" width="288" height="46" rx="23" fill="#0A233F" />
+    <circle cx="164" cy="357" r="9" fill="#C27850" />
+    <rect x="184" y="352" width="150" height="10" rx="5" fill="#FAF7F2" />
+    <rect x="348" y="352" width="52" height="10" rx="5" fill="#3C6E5A" />
+  </svg>
+</div>

@@ -67,18 +67,18 @@ const faqSchema = {
   canonical={canonicalURL}
   schema={[serviceSchema, faqSchema]}
 >
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-5xl">
+  <div class="site-shell py-8 lg:py-12">
     <Breadcrumbs paths={breadcrumbs} />
 
     <!-- Hero Header -->
     <header class="mt-8 mb-12">
-      <div class="inline-flex items-center gap-2 px-3 py-1 bg-amber-100 text-amber-900 rounded-full text-xs font-semibold uppercase tracking-wider mb-4 border border-amber-300">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-amber-100 text-amber-900 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider mb-4 border border-amber-300">
         Australia • Sydney • Melbourne • Brisbane • Perth
       </div>
-      <h1 class="text-3xl md:text-5xl font-bold text-brand-navy mb-6 tracking-tight">
+      <h1 class="text-3xl md:text-5xl xl:text-6xl font-bold text-brand-navy mb-6 tracking-tight leading-[1.1]">
         Parent Guidance & Child Psychology Support for Australian Families
       </h1>
-      <p class="text-xl text-gray-700 leading-relaxed max-w-3xl">
+      <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-3xl">
         Expert, accessible online parent guidance, report translation, and school advocacy for families navigating ADHD, Autism, and learning differences in Australia.
       </p>
     </header>
@@ -99,22 +99,22 @@ const faqSchema = {
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 not-prose my-8">
           <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
-            <h3 class="text-lg font-bold text-brand-navy mb-2">School & ILP Advocacy</h3>
-            <p class="text-sm text-gray-600 leading-relaxed">
+            <h3 class="text-lg sm:text-xl font-bold text-brand-navy mb-2">School & ILP Advocacy</h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
               We help you understand your child’s learning profile and prepare you to advocate for appropriate accommodations under Individual Learning Plans (ILPs) or NCCD frameworks.
             </p>
           </div>
 
           <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
-            <h3 class="text-lg font-bold text-brand-navy mb-2">Report Translation</h3>
-            <p class="text-sm text-gray-600 leading-relaxed">
+            <h3 class="text-lg sm:text-xl font-bold text-brand-navy mb-2">Report Translation</h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
               Have an occupational therapy, speech, or psychoeducational assessment? We review it with you and translate clinical scores into actionable home routines.
             </p>
           </div>
 
           <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
-            <h3 class="text-lg font-bold text-brand-navy mb-2">Evidence-Based Coaching</h3>
-            <p class="text-sm text-gray-600 leading-relaxed">
+            <h3 class="text-lg sm:text-xl font-bold text-brand-navy mb-2">Evidence-Based Coaching</h3>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
               Practical strategies for ADHD, Autism, executive dysfunction, and emotional regulation designed to restore calm and consistency to your home.
             </p>
           </div>
@@ -124,49 +124,49 @@ const faqSchema = {
       <!-- Free Clinical Toolkits for Australian Parents -->
       <section class="my-12 not-prose bg-brand-cream/60 p-8 rounded-2xl border border-brand-gold/40">
         <div class="text-center max-w-2xl mx-auto mb-8">
-          <span class="text-xs font-bold uppercase tracking-wider text-brand-gold">Practical Parent Tools</span>
+          <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-gold">Practical Parent Tools</span>
           <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mt-1">Free Evidence-Based Downloads</h2>
-          <p class="text-sm text-gray-700 mt-2">
+          <p class="text-sm sm:text-base text-slate-700 mt-2">
             Clinical tools to help you track developmental observations and organize school meetings.
           </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between">
+          <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between">
             <div>
-              <span class="inline-block px-2.5 py-0.5 bg-blue-100 text-brand-navy rounded text-xs font-bold mb-2">School & ILP</span>
+              <span class="inline-block px-3 py-1 bg-blue-100 text-brand-navy rounded text-xs font-bold mb-2">School & ILP</span>
               <h3 class="font-bold text-brand-navy text-lg mb-1">School Meeting Checklist</h3>
-              <p class="text-xs text-gray-600 mb-4 leading-relaxed">
+              <p class="text-sm text-slate-600 mb-4 leading-relaxed">
                 Checklist and question templates to prepare for parent-teacher conferences and learning support reviews.
               </p>
             </div>
-            <a href="/free-downloads/school-iep-checklist/" class="text-sm font-bold text-brand-navy hover:text-brand-trust inline-flex items-center gap-1">
+            <a href="/free-downloads/school-iep-checklist/" class="min-h-[44px] text-sm font-bold text-brand-navy hover:text-brand-trust inline-flex items-center gap-1">
               Download Free PDF →
             </a>
           </div>
 
-          <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between">
+          <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between">
             <div>
-              <span class="inline-block px-2.5 py-0.5 bg-purple-100 text-purple-900 rounded text-xs font-bold mb-2">Observation</span>
+              <span class="inline-block px-3 py-1 bg-purple-100 text-purple-900 rounded text-xs font-bold mb-2">Observation</span>
               <h3 class="font-bold text-brand-navy text-lg mb-1">Autism Milestones Guide</h3>
-              <p class="text-xs text-gray-600 mb-4 leading-relaxed">
+              <p class="text-sm text-slate-600 mb-4 leading-relaxed">
                 Log social communication markers and sensory patterns to prepare clinical history for paediatrician visits.
               </p>
             </div>
-            <a href="/free-downloads/autism-observation-guide/" class="text-sm font-bold text-brand-navy hover:text-brand-trust inline-flex items-center gap-1">
+            <a href="/free-downloads/autism-observation-guide/" class="min-h-[44px] text-sm font-bold text-brand-navy hover:text-brand-trust inline-flex items-center gap-1">
               Download Free PDF →
             </a>
           </div>
 
-          <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between">
+          <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between">
             <div>
-              <span class="inline-block px-2.5 py-0.5 bg-amber-100 text-amber-900 rounded text-xs font-bold mb-2">Behaviour Support</span>
+              <span class="inline-block px-3 py-1 bg-amber-100 text-amber-900 rounded text-xs font-bold mb-2">Behaviour Support</span>
               <h3 class="font-bold text-brand-navy text-lg mb-1">Meltdown Tracker & ABC Diary</h3>
-              <p class="text-xs text-gray-600 mb-4 leading-relaxed">
+              <p class="text-sm text-slate-600 mb-4 leading-relaxed">
                 Record behavioural antecedents, sensory overload, and emotional triggers to find predictable patterns.
               </p>
             </div>
-            <a href="/free-downloads/behaviour-abc-tracker/" class="text-sm font-bold text-brand-navy hover:text-brand-trust inline-flex items-center gap-1">
+            <a href="/free-downloads/behaviour-abc-tracker/" class="min-h-[44px] text-sm font-bold text-brand-navy hover:text-brand-trust inline-flex items-center gap-1">
               Download Free PDF →
             </a>
           </div>
@@ -176,14 +176,14 @@ const faqSchema = {
       <!-- Important Boundaries (Australia) -->
       <section class="bg-gray-50 p-6 rounded-xl border border-gray-200 my-12">
         <h2 class="text-xl font-bold text-brand-navy mt-0 mb-3">Service Scope & Boundaries (Australia)</h2>
-        <p class="text-sm leading-relaxed text-gray-700 mb-3">
+        <p class="text-sm sm:text-base leading-relaxed text-slate-700 mb-3">
           Our online international services are classified as <strong>parent coaching, psychoeducation, and educational consultation</strong>:
         </p>
-        <ul class="text-sm text-gray-700 space-y-2 mb-0">
+        <ul class="text-sm sm:text-base text-slate-700 space-y-2 mb-0">
           <li>We are <strong>not</strong> an NDIS-registered provider, and services are not eligible for Medicare rebates or Mental Health Care Plan subsidies.</li>
           <li>We do <strong>not</strong> provide formal cross-border medical diagnosis or clinical psychometric testing for statutory NDIS funding. Formal diagnoses in Australia must be provided by local AHPRA-registered clinical psychologists or paediatricians.</li>
           <li>We do <strong>not</strong> provide crisis intervention. In Australia, for emergency mental health or medical assistance, please call 000 or Lifeline on 13 11 14.</li>
-          <li>All international sessions are billed in USD.</li>
+          <li>All international sessions are billed in USD / AUD.</li>
         </ul>
       </section>
 
@@ -194,21 +194,21 @@ const faqSchema = {
         <div class="space-y-4 not-prose">
           <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
             <h3 class="text-lg font-bold text-brand-navy mb-2">Are your services eligible for Medicare rebates or NDIS funding?</h3>
-            <p class="text-sm text-gray-700 leading-relaxed">
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
               No. We are an international private consultation practice and not an NDIS-registered provider. Services cannot be claimed through Medicare or Australian private health insurance. Families pay out-of-pocket in USD for direct parent guidance and report review.
             </p>
           </div>
 
           <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
             <h3 class="text-lg font-bold text-brand-navy mb-2">How can you help Australian families while on long waitlists?</h3>
-            <p class="text-sm text-gray-700 leading-relaxed">
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
               Waitlists for developmental paediatricians and clinical psychologists in Australia often exceed 12 months. We help parents immediately implement home-based behavioural strategies, sensory regulation routines, and antecedent modifications so your child is supported right away.
             </p>
           </div>
 
           <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm">
             <h3 class="text-lg font-bold text-brand-navy mb-2">Do you help with Individual Learning Plans (ILPs) in Australian schools?</h3>
-            <p class="text-sm text-gray-700 leading-relaxed">
+            <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
               Yes. We help parents prepare for school conferences and propose concrete classroom accommodations for Individual Learning Plans (ILPs) and NCCD (Nationally Consistent Collection of Data on School Students with Disability) documentation.
             </p>
           </div>
@@ -218,14 +218,14 @@ const faqSchema = {
       <!-- Booking CTA -->
       <div class="bg-brand-cream p-8 md:p-10 rounded-2xl border border-brand-gold text-center my-12 not-prose">
         <h2 class="text-2xl md:text-3xl font-bold text-brand-navy mb-4">Book an Australian Consultation</h2>
-        <p class="text-gray-700 max-w-2xl mx-auto mb-6 text-base">
+        <p class="text-slate-700 max-w-2xl mx-auto mb-6 text-base">
           Get practical clinical guidance, report reviews, and empowered school advocacy. Sessions are scheduled to suit Australian Eastern Standard Time (AEST) and Australian Western Standard Time (AWST).
         </p>
         <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-          <a href="/book/" class="w-full sm:w-auto bg-brand-navy text-white px-8 py-3.5 rounded-xl font-bold hover:bg-blue-900 transition-colors shadow-sm">
+          <a href="/book/" class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-brand-navy text-white px-8 py-3.5 rounded-xl font-bold hover:bg-blue-900 transition-colors shadow-sm">
             Schedule a Consultation
           </a>
-          <a href="/pricing/" class="w-full sm:w-auto bg-white text-brand-navy border-2 border-brand-navy px-8 py-3.5 rounded-xl font-bold hover:bg-gray-50 transition-colors">
+          <a href="/pricing/" class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-white text-brand-navy border-2 border-brand-navy px-8 py-3.5 rounded-xl font-bold hover:bg-gray-50 transition-colors">
             View International Pricing
           </a>
         </div>

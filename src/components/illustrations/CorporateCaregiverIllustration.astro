@@ -1,0 +1,84 @@
+---
+interface Props {
+  className?: string;
+}
+const { className = "w-full h-auto" } = Astro.props;
+---
+
+<div class="relative w-full">
+  <svg
+    viewBox="0 0 560 430"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    class={className}
+    role="img"
+    aria-label="2D illustration of a working parent supported by neurodiversity caregiver coaching and calm home routines"
+  >
+    <rect width="560" height="430" rx="32" fill="#FFFFFF" />
+    <path
+      d="M52 104C78 42 184 26 286 40C388 54 504 56 518 164C532 272 478 380 368 396C258 412 108 396 58 320C8 244 26 166 52 104Z"
+      fill="#FAF7F2"
+    />
+
+    <!-- Soft botanical leaves (calming sanctuary motif) -->
+    <path d="M72 346C72 300 104 274 134 278C134 318 106 348 72 346Z" fill="#EBF3EE" />
+    <path d="M484 138C484 98 456 76 428 80C428 118 452 142 484 138Z" fill="#EBF3EE" />
+
+    <!-- Main Desk & Working Parent Card -->
+    <rect x="64" y="96" width="256" height="248" rx="26" fill="#FFFFFF" stroke="#E6DFD3" stroke-width="2" />
+
+    <!-- Warm halo behind parent & child -->
+    <circle cx="192" cy="186" r="68" fill="#EBF3EE" />
+
+    <!-- Parent character (2D editorial flat style) -->
+    <path d="M138 270C138 232 162 214 192 214C222 214 246 232 246 270H138Z" fill="#0A233F" />
+    <circle cx="192" cy="176" r="24" fill="#C27850" />
+    <path d="M168 174C168 156 184 146 196 146C212 146 220 158 218 176C212 166 198 160 184 164C176 166 172 170 168 174Z" fill="#0A233F" />
+
+    <!-- Laptop / work surface -->
+    <rect x="122" y="268" width="140" height="10" rx="5" fill="#E6DFD3" />
+    <rect x="150" y="232" width="84" height="40" rx="8" fill="#2F6352" />
+    <circle cx="192" cy="252" r="6" fill="#FAF7F2" />
+
+    <!-- Calm status bar at bottom of left card -->
+    <rect x="92" y="298" width="200" height="26" rx="13" fill="#FAF7F2" stroke="#E6DFD3" stroke-width="1.5" />
+    <circle cx="110" cy="311" r="5" fill="#2F6352" />
+    <rect x="124" y="307" width="112" height="8" rx="4" fill="#0A233F" opacity="0.8" />
+
+    <!-- Right Floating Card 1: Sensory & Morning Routine -->
+    <g>
+      <rect x="296" y="72" width="214" height="122" rx="22" fill="#0A233F" />
+      <!-- Visual schedule blocks -->
+      <rect x="318" y="96" width="44" height="44" rx="12" fill="#2F6352" />
+      <circle cx="340" cy="118" r="10" fill="#FAF7F2" />
+      <rect x="374" y="102" width="114" height="10" rx="5" fill="#FAF7F2" />
+      <rect x="374" y="120" width="84" height="8" rx="4" fill="#FAF7F2" opacity="0.6" />
+      <rect x="318" y="156" width="170" height="16" rx="8" fill="#FFFFFF" opacity="0.14" />
+      <rect x="318" y="156" width="132" height="16" rx="8" fill="#C27850" />
+    </g>
+
+    <!-- Right Floating Card 2: School IEP / IPRC Advocacy -->
+    <g>
+      <rect x="308" y="220" width="202" height="134" rx="22" fill="#FFFFFF" stroke="#3C6E5A" stroke-width="2" />
+      <rect x="328" y="242" width="96" height="22" rx="11" fill="#EBF3EE" />
+      <rect x="340" y="250" width="72" height="6" rx="3" fill="#2F6352" />
+
+      <circle cx="340" cy="290" r="10" fill="#2F6352" />
+      <path d="M335 290L338.5 293.5L345 287" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="360" y="286" width="124" height="8" rx="4" fill="#0A233F" opacity="0.85" />
+
+      <circle cx="340" cy="322" r="10" fill="#C27850" />
+      <path d="M335 322L338.5 325.5L345 319" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="360" y="318" width="108" height="8" rx="4" fill="#0A233F" opacity="0.65" />
+    </g>
+
+    <!-- Connecting curved path -->
+    <path
+      d="M244 170C272 152 282 134 296 130"
+      stroke="#C27850"
+      stroke-width="3"
+      stroke-dasharray="5 5"
+      stroke-linecap="round"
+    />
+  </svg>
+</div>

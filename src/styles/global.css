@@ -2,8 +2,59 @@
 @import "./tokens.css";
 @import "./motion.css";
 
-body {
-  @apply bg-brand-cream text-brand-charcoal font-sans antialiased;
+@layer base {
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-cream text-brand-charcoal font-sans antialiased;
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .site-shell {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 2.5vw, 2.5rem);
+  }
+
+  .band-cream {
+    width: 100%;
+    background-color: var(--color-brand-cream);
+  }
+
+  .band-white {
+    width: 100%;
+    background-color: #ffffff;
+  }
+
+  .band-sage {
+    width: 100%;
+    background-color: var(--color-brand-sage-light);
+  }
+
+  .band-navy {
+    width: 100%;
+    background-color: var(--color-brand-navy);
+    color: #ffffff;
+  }
+
+  .text-readable {
+    font-size: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
+    line-height: 1.65;
+  }
+
+  .tap-target {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
 }
 
 /* Pricing Visibility Rules based on data-pricing-region */
@@ -85,6 +136,15 @@ input:focus, select:focus, textarea:focus {
 
 .hover-lift {
   @apply transition-transform duration-300 hover:-translate-y-1 hover:shadow-md;
+}
+
+@media (max-width: 767px) {
+  button,
+  [role="button"],
+  .apple-btn,
+  summary {
+    min-height: 44px;
+  }
 }
 
 

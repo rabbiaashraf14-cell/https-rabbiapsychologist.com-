@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/global/Breadcrumbs.astro';
+import SchoolInclusionIllustration from '../components/illustrations/SchoolInclusionIllustration.astro';
 
 const breadcrumbs = [
   { name: 'Services', href: '/services' },
@@ -80,84 +81,96 @@ const faqSchema = {
     <script is:inline type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   </Fragment>
 
-  <!-- Full-Width Container (max-w-7xl) -->
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 max-w-7xl">
-    <Breadcrumbs paths={breadcrumbs} />
+  <!-- Band 1: Full-Bleed Split Hero -->
+  <section class="band-cream pt-8 pb-14 lg:pb-20 border-b border-brand-border">
+    <div class="site-shell">
+      <Breadcrumbs paths={breadcrumbs} />
 
-    <!-- Hero Section -->
-    <section class="mt-6 mb-16 text-center max-w-5xl mx-auto">
-      <div class="inline-flex items-center gap-2 bg-[#EBF3EE] border border-[#3C6E5A]/30 text-[#2F6352] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6 shadow-2xs">
-        <span class="w-2 h-2 rounded-full bg-[#3C6E5A] animate-pulse"></span>
-        <span>Institutional Inclusion Advisory &bull; UK SEND, KHDA &amp; US IDEA Aligned</span>
-      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mt-4">
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-[#EBF3EE] border border-[#3C6E5A]/30 text-[#2F6352] px-4 py-2 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider mb-6 shadow-2xs">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#3C6E5A] animate-pulse"></span>
+            <span>Institutional Inclusion Advisory &bull; USA IDEA, Canada IEP/IPRC &amp; UK SEND</span>
+          </div>
 
-      <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold text-brand-navy mb-6 leading-tight tracking-tight">
-        School Partnerships &amp; <br class="hidden sm:inline" />
-        <span class="text-[#2F6352]">SENCO Clinical Retainers</span>
-      </h1>
+          <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-brand-navy mb-6 leading-[1.12] tracking-tight">
+            School Partnerships &amp; <br class="hidden sm:inline" />
+            <span class="text-[#2F6352]">SENCO Clinical Retainers</span>
+          </h1>
 
-      <p class="text-lg sm:text-xl text-gray-700 leading-relaxed mb-8 max-w-3xl mx-auto">
-        Schools do not need another generic recommendation. We provide <strong>actionable clinical psychology backing</strong> that teachers apply inside real classrooms, SENCOs monitor with measurable metrics, and parents continue at home.
-      </p>
+          <p class="text-readable text-gray-700 mb-8 max-w-2xl mx-auto lg:mx-0">
+            Schools do not need another generic recommendation. We provide <strong>actionable clinical psychology backing</strong> that teachers apply inside real classrooms, SENCOs monitor with measurable metrics, and parents continue at home.
+          </p>
 
-      <!-- Action Buttons -->
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a 
-          href="#senco-retainer" 
-          class="w-full sm:w-auto bg-[#2F6352] text-white text-base font-bold py-3.5 px-8 rounded-xl hover:bg-[#234b3e] transition-all shadow-md text-center"
-        >
-          View Retainer Tiers &darr;
-        </a>
-        <a 
-          href="#rfp" 
-          class="w-full sm:w-auto bg-brand-navy text-white text-base font-bold py-3.5 px-8 rounded-xl hover:bg-slate-900 transition-all shadow-md text-center"
-        >
-          Request Institutional RFP &rarr;
-        </a>
-        <a 
-          href="/enterprise/" 
-          class="w-full sm:w-auto bg-white border border-gray-300 text-brand-navy text-base font-bold py-3.5 px-6 rounded-xl hover:bg-gray-50 transition-all shadow-2xs text-center"
-        >
-          Autism Centers RFQ &rarr;
-        </a>
+          <!-- Action Buttons -->
+          <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3.5">
+            <a
+              href="#senco-retainer"
+              class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-[#2F6352] text-white text-base font-bold py-3.5 px-7 rounded-xl hover:bg-[#234b3e] transition-all shadow-md text-center"
+            >
+              View Retainer Tiers &darr;
+            </a>
+            <a
+              href="#rfp"
+              class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-brand-navy text-white text-base font-bold py-3.5 px-7 rounded-xl hover:bg-slate-900 transition-all shadow-md text-center"
+            >
+              Request Institutional RFP &rarr;
+            </a>
+            <a
+              href="/enterprise/"
+              class="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center bg-white border border-gray-300 text-brand-navy text-base font-bold py-3.5 px-6 rounded-xl hover:bg-gray-50 transition-all shadow-2xs text-center"
+            >
+              Enterprise &amp; Clinics RFQ &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl p-3 bg-white border border-brand-border shadow-md">
+            <SchoolInclusionIllustration />
+          </div>
+        </div>
       </div>
 
       <!-- Institutional Metrics Bar -->
-      <div class="mt-12 pt-8 border-t border-gray-200 grid grid-cols-2 lg:grid-cols-4 gap-4 text-left">
-        <div class="bg-white p-5 rounded-2xl border border-gray-200/80 shadow-2xs">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-brand-gold">Response SLA</div>
-          <div class="text-xl sm:text-2xl font-extrabold text-brand-navy mt-1">Under 48 Hours</div>
-          <div class="text-xs text-gray-500 mt-0.5">Priority Case Triage</div>
+      <div class="mt-12 pt-8 border-t border-brand-border grid grid-cols-2 lg:grid-cols-4 gap-5 text-left">
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs">
+          <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-gold">Response SLA</div>
+          <div class="text-2xl font-extrabold text-brand-navy mt-1">Under 48 Hours</div>
+          <p class="text-sm text-gray-600 mt-1">Priority Case Triage</p>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl border border-gray-200/80 shadow-2xs">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-[#2F6352]">Frameworks</div>
-          <div class="text-xl sm:text-2xl font-extrabold text-brand-navy mt-1">UK SEND &amp; IDEA</div>
-          <div class="text-xs text-gray-500 mt-0.5">Compliant IEP &amp; 504 Audits</div>
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs">
+          <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2F6352]">Frameworks</div>
+          <div class="text-2xl font-extrabold text-brand-navy mt-1">IDEA, IPRC &amp; SEND</div>
+          <p class="text-sm text-gray-600 mt-1">Compliant IEP &amp; 504 Audits</p>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl border border-gray-200/80 shadow-2xs">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-blue-600">Accreditation</div>
-          <div class="text-xl sm:text-2xl font-extrabold text-brand-navy mt-1">Certified ADOS-2</div>
-          <div class="text-xs text-gray-500 mt-0.5">VB-MAPP &amp; IBT Qualified</div>
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs">
+          <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-blue-700">Accreditation</div>
+          <div class="text-2xl font-extrabold text-brand-navy mt-1">Certified ADOS-2</div>
+          <p class="text-sm text-gray-600 mt-1">VB-MAPP &amp; IBT Qualified</p>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl border border-gray-200/80 shadow-2xs">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">Global Delivery</div>
-          <div class="text-xl sm:text-2xl font-extrabold text-brand-navy mt-1">Online &amp; In-Person</div>
-          <div class="text-xs text-gray-500 mt-0.5">UK, Gulf, USA &amp; Pakistan</div>
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs">
+          <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emerald-700">Global Delivery</div>
+          <div class="text-2xl font-extrabold text-brand-navy mt-1">Online &amp; In-Person</div>
+          <p class="text-sm text-gray-600 mt-1">USA, Canada, UK, Gulf &amp; PK</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
+
+  <div class="site-shell py-14">
 
     <!-- Core School Services Grid (Full-Width 2x2) -->
     <section class="mb-16">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-3 py-1 rounded-full">Multidisciplinary Support</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-3 mb-4">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-4 py-1.5 rounded-full">Multidisciplinary Support</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-4">
           Four Pillars of School Partnership
         </h2>
-        <p class="text-gray-700 text-base">
+        <p class="text-readable text-gray-700">
           Supporting students, teachers, and school leadership with clinical clarity, evidence-informed interventions, and zero bureaucratic delays.
         </p>
       </div>
@@ -165,129 +178,129 @@ const faqSchema = {
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         
         <!-- Pillar 1: Student Assessment & Case Consultation -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-2xl bg-blue-50 text-brand-navy flex items-center justify-center font-bold text-xl mb-6">
               01
             </div>
             <h3 class="text-2xl font-bold text-brand-navy mb-3">Student Assessment &amp; Case Consultation</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
               Objective clinical consultation for students experiencing developmental delays, challenging classroom behavior, ADHD executive dysfunction, social communication barriers, or school anxiety.
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Key Focus Areas:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Key Focus Areas:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Autism &amp; Social Communication:</strong> Decoding classroom withdrawal vs. sensory overload.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Disruptive &amp; Refusal Behaviors:</strong> Uncovering underlying academic frustration and executive lag.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>School Refusal &amp; Anxiety:</strong> Formulating phased reintegration and morning transition protocols.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-gray-100 text-xs text-gray-500">
+          <div class="pt-4 border-t border-gray-100 text-sm text-gray-600">
             Available online worldwide and in-person locally.
           </div>
         </div>
 
         <!-- Pillar 2: Teacher CPD & Staff Training -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-[#2F6352] flex items-center justify-center font-bold text-xl mb-6">
               02
             </div>
             <h3 id="teacher-training" class="text-2xl font-bold text-brand-navy mb-3 scroll-mt-32">Teacher CPD &amp; Professional Workshops</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
               Customized, high-impact in-service training for teachers, SENCOs, shadow aides, and coordinators. Giving teachers practical skills to manage diverse classrooms without burning out.
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Popular Workshop Modules:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Popular Workshop Modules:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Behavior Is Communication:</strong> Functional de-escalation rather than reactive discipline.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>ADHD &amp; Executive Function:</strong> Structuring desks, multi-step instructions, and transitions.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Communicating with Sensitive Parents:</strong> Sharing developmental red flags constructively.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-gray-100 text-xs text-gray-500">
+          <div class="pt-4 border-t border-gray-100 text-sm text-gray-600">
             Includes downloadable classroom resource packs &amp; certificates.
           </div>
         </div>
 
         <!-- Pillar 3: Classroom Observation & Behavior Planning -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-800 flex items-center justify-center font-bold text-xl mb-6">
               03
             </div>
             <h3 class="text-2xl font-bold text-brand-navy mb-3">Classroom Observation &amp; Behavior Support</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
               Direct or video-based observation to evaluate environmental triggers, sensory overstimulation, peer interactions, and instructional clarity in real learning settings.
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Actionable Deliverables:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Actionable Deliverables:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Antecedent Modification Plan:</strong> Seating, visual schedules, and sensory break zones.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Differential Reinforcement Systems:</strong> Token boards and replacement behavior formulas.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Teacher Daily Handoff Sheets:</strong> Streamlining communication between aide, teacher, and parent.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-gray-100 text-xs text-gray-500">
+          <div class="pt-4 border-t border-gray-100 text-sm text-gray-600">
             Conducted under strict ethical observation protocols.
           </div>
         </div>
 
         <!-- Pillar 4: IEP, 504 & Inclusion Audits -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-800 flex items-center justify-center font-bold text-xl mb-6">
               04
             </div>
             <h3 class="text-2xl font-bold text-brand-navy mb-3">IEP, 504 &amp; Individual Support Audits</h3>
-            <p class="text-sm text-gray-600 mb-6 leading-relaxed">
-              Assisting inclusion departments in drafting, auditing, and upgrading Individualized Education Plans (IEPs) to meet international standards (UK SEND Code of Practice, KHDA, and US IDEA).
+            <p class="text-base text-gray-700 mb-6 leading-relaxed">
+              Assisting inclusion departments in drafting, auditing, and upgrading Individualized Education Plans (IEPs) to meet international standards (US IDEA, Canadian IEP/IPRC, UK SEND, and KHDA).
             </p>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Compliance Benefits:</h4>
-            <ul class="text-xs text-gray-700 space-y-2 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Compliance Benefits:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Measurable SMART Goals:</strong> Moving away from vague targets to trackable learning metrics.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Exam &amp; Classroom Accommodations:</strong> Extra time, sensory breaks, and alternative formats.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Annual Review Defense:</strong> Objective data sheets ensuring smooth parent and inspection meetings.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-gray-100 text-xs text-gray-500">
+          <div class="pt-4 border-t border-gray-100 text-sm text-gray-600">
             Full compliance with local and international inspection frameworks.
           </div>
         </div>
@@ -298,13 +311,13 @@ const faqSchema = {
     <!-- Redesigned #senco-retainer Section (Full Width 3-Tier Grid) -->
     <section id="senco-retainer" class="bg-gradient-to-br from-white via-[#FAF7F2] to-gray-50 rounded-3xl p-8 sm:p-12 border border-[#E6DFD3] shadow-xs mb-16 scroll-mt-28">
       <div class="max-w-3xl mx-auto text-center mb-12">
-        <div class="inline-flex items-center gap-2 bg-[#EBF3EE] border border-[#3C6E5A]/30 text-[#2F6352] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4 shadow-2xs">
+        <div class="inline-flex items-center gap-2 bg-[#EBF3EE] border border-[#3C6E5A]/30 text-[#2F6352] px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider mb-4 shadow-2xs">
           <span>Institutional Retainer Packages</span>
         </div>
         <h2 class="text-3xl sm:text-5xl font-extrabold text-brand-navy mb-4">
           SENCO Advisory &amp; School Retainer Tiers
         </h2>
-        <p class="text-gray-700 text-base leading-relaxed">
+        <p class="text-readable text-gray-700">
           Predictable, flexible clinical backing for School Principals, Inclusion Directors, and SENCOs. Choose the tier that matches your school's caseload:
         </p>
       </div>
@@ -315,30 +328,30 @@ const faqSchema = {
         <!-- Tier 1: Single Student Case Audit (Ad-Hoc) -->
         <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Tier 1 &middot; Ad-Hoc / Single Case</div>
+            <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-gray-600 mb-2">Tier 1 &middot; Ad-Hoc / Single Case</div>
             <h3 class="text-2xl font-bold text-brand-navy mb-1">Targeted Case Audit &amp; IEP Formulation</h3>
-            <div class="text-xs text-[#2F6352] font-bold mb-4">For urgent or high-complexity student cases</div>
+            <div class="text-sm text-[#2F6352] font-bold mb-4">For urgent or high-complexity student cases</div>
             
-            <div class="bg-gray-50 p-4 rounded-2xl border border-gray-100 mb-6">
-              <div class="text-2xl font-extrabold text-brand-navy">$450 <span class="text-xs font-normal text-gray-500">/ case</span></div>
-              <div class="text-[11px] text-gray-500">PKR 35,000 / &pound;360 &bull; 48-Hour Delivery SLA</div>
+            <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100 mb-6">
+              <div class="text-3xl font-extrabold text-brand-navy">$450 <span class="text-sm font-normal text-gray-600">/ case</span></div>
+              <div class="text-sm text-gray-600 mt-1">PKR 35,000 / &pound;360 &bull; 48-Hour Delivery SLA</div>
             </div>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Inclusions:</h4>
-            <ul class="text-xs text-gray-700 space-y-2.5 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Inclusions:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Full Record &amp; Report Audit:</strong> Review of previous neuropsychological or medical files.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>60-Min Strategy Conference:</strong> Dedicated video call with SENCO and class teacher.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Written Action Brief:</strong> Concrete IEP accommodations &amp; antecedent behavior modifications.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Parent Summary Sheet:</strong> Constructive talking points for parent-teacher alignment.</span>
               </li>
@@ -346,7 +359,7 @@ const faqSchema = {
           </div>
           <a 
             href="#rfp" 
-            class="w-full block bg-gray-100 hover:bg-gray-200 text-brand-navy font-bold py-3 px-4 rounded-xl text-center text-xs transition-colors"
+            class="w-full min-h-[48px] inline-flex items-center justify-center bg-gray-100 hover:bg-gray-200 text-brand-navy font-bold py-3.5 px-4 rounded-xl text-center text-sm sm:text-base transition-colors"
             onclick="document.getElementById('services_req').value = 'Student consultation';"
           >
             Select Single Case Tier &rarr;
@@ -355,39 +368,39 @@ const faqSchema = {
 
         <!-- Tier 2: Term-Based SENCO Retainer (Featured) -->
         <div class="bg-white rounded-3xl p-8 border-2 border-[#2F6352] shadow-md relative flex flex-col justify-between">
-          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#2F6352] text-white text-[11px] font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-xs">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#2F6352] text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-xs whitespace-nowrap">
             Most Popular For Schools
           </div>
 
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-[#2F6352] mb-2 mt-1">Tier 2 &middot; Term Retainer</div>
+            <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2F6352] mb-2 mt-2">Tier 2 &middot; Term Retainer</div>
             <h3 class="text-2xl font-bold text-brand-navy mb-1">Term SENCO Advisory &amp; Case Pod</h3>
-            <div class="text-xs text-[#2F6352] font-bold mb-4">Continuous backing throughout the school term</div>
+            <div class="text-sm text-[#2F6352] font-bold mb-4">Continuous backing throughout the school term</div>
             
-            <div class="bg-[#EBF3EE] p-4 rounded-2xl border border-[#3C6E5A]/20 mb-6">
-              <div class="text-2xl font-extrabold text-[#2F6352]">$1,800 <span class="text-xs font-normal text-gray-600">/ term (or $650/mo)</span></div>
-              <div class="text-[11px] text-gray-600">PKR 140,000 / &pound;1,450 &bull; Priority Triage</div>
+            <div class="bg-[#EBF3EE] p-5 rounded-2xl border border-[#3C6E5A]/20 mb-6">
+              <div class="text-3xl font-extrabold text-[#2F6352]">$1,800 <span class="text-sm font-normal text-gray-700">/ term (or $650/mo)</span></div>
+              <div class="text-sm text-gray-700 mt-1">PKR 140,000 / &pound;1,450 &bull; Priority Triage</div>
             </div>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Inclusions:</h4>
-            <ul class="text-xs text-gray-700 space-y-2.5 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Inclusions:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Up to 4 In-Depth Student Case Audits:</strong> Complete IEP/BIP roadmaps per term.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Bi-Weekly Clinical Supervision Pod:</strong> 45-min virtual case-reviews with SENCO team.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
-                <span><strong>Priority 48-Hour Response SLA:</strong> WhatsApp/email triage for emergent classroom crises.</span>
+                <span><strong>Priority 48-Hour Response SLA:</strong> Direct triage for emergent classroom crises.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Digital Classroom Toolkits:</strong> Visual schedules, First-Then boards &amp; sensory checklists.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>1x Staff Lunch &amp; Learn Workshop:</strong> Interactive 45-min teacher training session.</span>
               </li>
@@ -395,7 +408,7 @@ const faqSchema = {
           </div>
           <a 
             href="#rfp" 
-            class="w-full block bg-[#2F6352] hover:bg-[#234b3e] text-white font-bold py-3.5 px-4 rounded-xl text-center text-xs transition-colors shadow-sm"
+            class="w-full min-h-[48px] inline-flex items-center justify-center bg-[#2F6352] hover:bg-[#234b3e] text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm sm:text-base transition-colors shadow-sm"
             onclick="document.getElementById('services_req').value = 'Term based partnership';"
           >
             Select Term Retainer &rarr;
@@ -405,34 +418,34 @@ const faqSchema = {
         <!-- Tier 3: Annual Institutional Partnership -->
         <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-brand-gold mb-2">Tier 3 &middot; Full Academic Year</div>
+            <div class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-gold mb-2">Tier 3 &middot; Full Academic Year</div>
             <h3 class="text-2xl font-bold text-brand-navy mb-1">Annual Institutional Inclusion Partner</h3>
-            <div class="text-xs text-gray-500 font-bold mb-4">Complete whole-school psychological infrastructure</div>
+            <div class="text-sm text-gray-600 font-bold mb-4">Complete whole-school psychological infrastructure</div>
             
-            <div class="bg-gray-50 p-4 rounded-2xl border border-gray-100 mb-6">
-              <div class="text-2xl font-extrabold text-brand-navy">$4,500 <span class="text-xs font-normal text-gray-500">/ academic year</span></div>
-              <div class="text-[11px] text-gray-500">Billed termly or annually &bull; Dedicated Clinical Desk</div>
+            <div class="bg-gray-50 p-5 rounded-2xl border border-gray-100 mb-6">
+              <div class="text-3xl font-extrabold text-brand-navy">$4,500 <span class="text-sm font-normal text-gray-600">/ academic year</span></div>
+              <div class="text-sm text-gray-600 mt-1">Billed termly or annually &bull; Dedicated Clinical Desk</div>
             </div>
 
-            <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider mb-3">Inclusions:</h4>
-            <ul class="text-xs text-gray-700 space-y-2.5 mb-6">
-              <li class="flex items-start gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-gray-900 uppercase tracking-wider mb-3">Inclusions:</h4>
+            <ul class="text-sm sm:text-base text-gray-700 space-y-2.5 mb-6">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Whole-School Inclusion Audit:</strong> Reviewing referral pathways and IEP templates.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Up to 12 Student Case Reviews:</strong> Spread across Fall, Spring, and Summer terms.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>3x Full-Staff CPD Workshops:</strong> Delivered online or in-person with verifiable hours.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Early-Years Screening System:</strong> Standardized developmental intake triage tools.</span>
               </li>
-              <li class="flex items-start gap-2">
+              <li class="flex items-start gap-2.5">
                 <span class="text-[#2F6352] font-bold">&#10003;</span>
                 <span><strong>Direct SENCO Emergency Hotline:</strong> On-call guidance for critical school dilemmas.</span>
               </li>
@@ -440,7 +453,7 @@ const faqSchema = {
           </div>
           <a 
             href="#rfp" 
-            class="w-full block bg-brand-navy hover:bg-blue-900 text-white font-bold py-3 px-4 rounded-xl text-center text-xs transition-colors"
+            class="w-full min-h-[48px] inline-flex items-center justify-center bg-brand-navy hover:bg-blue-900 text-white font-bold py-3.5 px-4 rounded-xl text-center text-sm sm:text-base transition-colors"
             onclick="document.getElementById('services_req').value = 'Annual school partnership';"
           >
             Select Annual Partnership &rarr;
@@ -453,72 +466,72 @@ const faqSchema = {
     <!-- How the Partnership Works (5-Step Sequence) -->
     <section class="mb-16">
       <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-3 py-1 rounded-full">Streamlined Onboarding</span>
-        <h2 class="text-3xl font-extrabold text-brand-navy mt-3 mb-3">How We Partner with Your School</h2>
-        <p class="text-gray-600 text-sm">A transparent, five-step pathway designed for busy educational leaders.</p>
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-4 py-1.5 rounded-full">Streamlined Onboarding</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-3">How We Partner with Your School</h2>
+        <p class="text-gray-700 text-base">A transparent, five-step pathway designed for busy educational leaders.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
-        <div class="bg-white p-5 rounded-2xl border border-gray-200 shadow-2xs text-left">
-          <div class="text-xs font-bold text-[#2F6352] mb-1">Step 1</div>
-          <h3 class="font-bold text-sm text-brand-navy mb-1.5">Submit RFP Scope</h3>
-          <p class="text-xs text-gray-600">Share your student numbers, current inclusion challenges, and timeline.</p>
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-5">
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs text-left">
+          <div class="text-sm font-bold text-[#2F6352] mb-1.5">Step 1</div>
+          <h3 class="font-bold text-base text-brand-navy mb-2">Submit RFP Scope</h3>
+          <p class="text-sm text-gray-700">Share your student numbers, current inclusion challenges, and timeline.</p>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl border border-gray-200 shadow-2xs text-left">
-          <div class="text-xs font-bold text-[#2F6352] mb-1">Step 2</div>
-          <h3 class="font-bold text-sm text-brand-navy mb-1.5">Discovery Call</h3>
-          <p class="text-xs text-gray-600">30-min strategy session with our clinical lead to align on specific needs.</p>
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs text-left">
+          <div class="text-sm font-bold text-[#2F6352] mb-1.5">Step 2</div>
+          <h3 class="font-bold text-base text-brand-navy mb-2">Discovery Call</h3>
+          <p class="text-sm text-gray-700">30-min strategy session with our clinical lead to align on specific needs.</p>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl border border-gray-200 shadow-2xs text-left">
-          <div class="text-xs font-bold text-[#2F6352] mb-1">Step 3</div>
-          <h3 class="font-bold text-sm text-brand-navy mb-1.5">Custom Proposal</h3>
-          <p class="text-xs text-gray-600">Receive a formalized proposal, SLA agreement, and NDA within 48 hours.</p>
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs text-left">
+          <div class="text-sm font-bold text-[#2F6352] mb-1.5">Step 3</div>
+          <h3 class="font-bold text-base text-brand-navy mb-2">Custom Proposal</h3>
+          <p class="text-sm text-gray-700">Receive a formalized proposal, SLA agreement, and NDA within 48 hours.</p>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl border border-gray-200 shadow-2xs text-left">
-          <div class="text-xs font-bold text-[#2F6352] mb-1">Step 4</div>
-          <h3 class="font-bold text-sm text-brand-navy mb-1.5">Service Delivery</h3>
-          <p class="text-xs text-gray-600">Case pods, teacher workshops, and IEP reviews begin according to plan.</p>
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs text-left">
+          <div class="text-sm font-bold text-[#2F6352] mb-1.5">Step 4</div>
+          <h3 class="font-bold text-base text-brand-navy mb-2">Service Delivery</h3>
+          <p class="text-sm text-gray-700">Case pods, teacher workshops, and IEP reviews begin according to plan.</p>
         </div>
 
-        <div class="bg-white p-5 rounded-2xl border border-gray-200 shadow-2xs text-left">
-          <div class="text-xs font-bold text-[#2F6352] mb-1">Step 5</div>
-          <h3 class="font-bold text-sm text-brand-navy mb-1.5">Termly Review</h3>
-          <p class="text-xs text-gray-600">Continuous monitoring of behavioral metrics and teacher confidence.</p>
+        <div class="bg-white p-6 rounded-2xl border border-brand-border shadow-2xs text-left">
+          <div class="text-sm font-bold text-[#2F6352] mb-1.5">Step 5</div>
+          <h3 class="font-bold text-base text-brand-navy mb-2">Termly Review</h3>
+          <p class="text-sm text-gray-700">Continuous monitoring of behavioral metrics and teacher confidence.</p>
         </div>
       </div>
     </section>
 
     <!-- Institutional RFP & Tender Portal (#rfp) -->
-    <section id="rfp" class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-gray-200 mb-16 scroll-mt-28">
+    <section id="rfp" class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-brand-border mb-16 scroll-mt-28">
       <div class="max-w-3xl mb-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-3 py-1 rounded-full">Institutional RFP Submission</span>
-        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-navy mt-3 mb-3">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-4 py-1.5 rounded-full">Institutional RFP Submission</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-3">
           Request a School Partnership Proposal
         </h2>
-        <p class="text-sm text-gray-700 leading-relaxed">
+        <p class="text-base text-gray-700 leading-relaxed">
           Submit your school's details below to receive a formal statement of work. Submissions are delivered directly to <a href="mailto:psychologistrabbia@gmail.com" class="text-brand-navy font-bold underline">psychologistrabbia@gmail.com</a>.
         </p>
       </div>
 
       <!-- Quick Document Attachment Callout -->
-      <div class="bg-[#EBF3EE]/60 border border-[#3C6E5A]/30 rounded-2xl p-5 mb-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-[#2F6352] text-white flex items-center justify-center shrink-0">
+      <div class="bg-[#EBF3EE]/60 border border-[#3C6E5A]/30 rounded-2xl p-6 mb-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-xl bg-[#2F6352] text-white flex items-center justify-center shrink-0">
             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
             </svg>
           </div>
           <div>
-            <div class="text-xs font-bold text-brand-navy">Have an existing School Tender, Scope Brief, or RFP PDF?</div>
-            <div class="text-xs text-gray-600">Email your documentation directly to our institutional review team.</div>
+            <div class="text-sm sm:text-base font-bold text-brand-navy">Have an existing School Tender, Scope Brief, or RFP PDF?</div>
+            <div class="text-sm text-gray-600">Email your documentation directly to our institutional review team.</div>
           </div>
         </div>
         <a 
           href="mailto:psychologistrabbia@gmail.com?subject=%5BSchool%20Partnership%20RFP%5D%20Tender%20Documents&body=Dear%20Rabbia%20Psychologist%20Team,%0A%0APlease%20find%20attached%20our%20school%20partnership%20request%20for%20proposal%20(RFP)%20documents.%0A%0ASchool%20Name:%0ALocation%20(City/Country):%0AStudent%20Count:%0AKey%20Contact%20Name%20%26%20Role:%0AWhatsApp%20/%20Phone:%0ATimeline:%0A%0AThank%20you!" 
-          class="shrink-0 bg-[#2F6352] text-white text-xs font-bold py-2.5 px-5 rounded-xl hover:bg-[#234b3e] transition-colors shadow-2xs"
+          class="shrink-0 min-h-[44px] inline-flex items-center bg-[#2F6352] text-white text-sm font-bold py-2.5 px-5 rounded-xl hover:bg-[#234b3e] transition-colors shadow-2xs"
         >
           Email Tender Files &rarr;
         </a>
@@ -532,56 +545,56 @@ const faqSchema = {
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label for="name" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Your Full Name *</label>
-            <input type="text" id="name" name="name" required placeholder="e.g. Sarah Jenkins / Dr. Imran Khan" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="name" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Your Full Name *</label>
+            <input type="text" id="name" name="name" required placeholder="e.g. Sarah Jenkins / Dr. Imran Khan" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
           <div>
-            <label for="position" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Position or Role *</label>
-            <input type="text" id="position" name="position" required placeholder="e.g. SENCO / Head of Inclusion / Principal" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label for="school" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">School / Organization Name *</label>
-            <input type="text" id="school" name="school" required placeholder="e.g. Dubai British Academy / Beaconhouse" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
-          </div>
-          <div>
-            <label for="website" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">School Website (Optional)</label>
-            <input type="url" id="website" name="website" placeholder="https://www.yourschool.edu" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="position" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Position or Role *</label>
+            <input type="text" id="position" name="position" required placeholder="e.g. SENCO / Head of Inclusion / Principal" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label for="email" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Official Work Email *</label>
-            <input type="email" id="email" name="email" required placeholder="senco@school.edu" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="school" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">School / Organization Name *</label>
+            <input type="text" id="school" name="school" required placeholder="e.g. Dubai British Academy / Beaconhouse" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
           <div>
-            <label for="phone" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Phone or WhatsApp *</label>
-            <input type="tel" id="phone" name="phone" required placeholder="+971 50 123 4567 or +44 7123 456789" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="website" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">School Website (Optional)</label>
+            <input type="url" id="website" name="website" placeholder="https://www.yourschool.edu" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="email" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Official Work Email *</label>
+            <input type="email" id="email" name="email" required placeholder="senco@school.edu" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
+          </div>
+          <div>
+            <label for="phone" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Phone or WhatsApp *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 000-0000 or +44 7123 456789" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label for="city" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">City *</label>
-            <input type="text" id="city" name="city" required placeholder="e.g. Dubai / London / Lahore" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="city" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">City *</label>
+            <input type="text" id="city" name="city" required placeholder="e.g. Toronto / London / Dubai" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
           <div>
-            <label for="country" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Country *</label>
-            <input type="text" id="country" name="country" required placeholder="e.g. UAE / UK / Pakistan / USA" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="country" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Country *</label>
+            <input type="text" id="country" name="country" required placeholder="e.g. USA / Canada / UK / UAE" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
           <div>
-            <label for="num_students" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Approx. Student Body *</label>
-            <input type="text" id="num_students" name="num_students" required placeholder="e.g. 500 students" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="num_students" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Approx. Student Body *</label>
+            <input type="text" id="num_students" name="num_students" required placeholder="e.g. 500 students" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label for="services_req" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Partnership Model of Interest *</label>
-            <select id="services_req" name="services_req" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352] bg-white">
+            <label for="services_req" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Partnership Model of Interest *</label>
+            <select id="services_req" name="services_req" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352] bg-white">
               <option value="Term based partnership">Tier 2: Term-Based SENCO Advisory Retainer (Most Popular)</option>
               <option value="Annual school partnership">Tier 3: Annual Institutional Inclusion Partnership</option>
               <option value="Student consultation">Tier 1: Single Student Targeted Case Audit ($450)</option>
@@ -591,23 +604,23 @@ const faqSchema = {
             </select>
           </div>
           <div>
-            <label for="timeline" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Target Start Timeline *</label>
-            <input type="text" id="timeline" name="timeline" required placeholder="e.g. Immediately / Next Academic Term" class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]" />
+            <label for="timeline" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Target Start Timeline *</label>
+            <input type="text" id="timeline" name="timeline" required placeholder="e.g. Immediately / Next Academic Term" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]" />
           </div>
         </div>
 
         <div>
-          <label for="message" class="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">Specific Challenges or Objectives *</label>
-          <textarea id="message" name="message" rows="3" required placeholder="Tell us about the key behavioral, learning, or inclusion priorities your school team is currently navigating..." class="w-full px-4 py-2.5 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-[#2F6352]"></textarea>
+          <label for="message" class="block text-xs sm:text-sm font-bold text-gray-800 uppercase tracking-wider mb-1.5">Specific Challenges or Objectives *</label>
+          <textarea id="message" name="message" rows="3" required placeholder="Tell us about the key behavioral, learning, or inclusion priorities your school team is currently navigating..." class="w-full px-4 py-3 rounded-xl border border-gray-300 text-base focus:ring-2 focus:ring-[#2F6352]"></textarea>
         </div>
 
-        <button type="submit" id="submit-btn" class="w-full bg-[#2F6352] text-white font-bold py-3.5 px-6 rounded-xl hover:bg-[#234b3e] transition-colors shadow-sm text-sm cursor-pointer flex items-center justify-center gap-2">
+        <button type="submit" id="submit-btn" class="w-full min-h-[48px] bg-[#2F6352] text-white font-bold py-3.5 px-6 rounded-xl hover:bg-[#234b3e] transition-colors shadow-sm text-base cursor-pointer flex items-center justify-center gap-2">
           <span>Submit School RFP Request &rarr;</span>
         </button>
-        <div id="form-result" class="hidden p-4 rounded-xl text-xs font-bold text-center mt-3"></div>
+        <div id="form-result" class="hidden p-4 rounded-xl text-sm font-bold text-center mt-3"></div>
 
         <div class="text-center pt-2">
-          <a href="https://wa.me/923364114002?text=Hello%20Rabbia,%20I%20am%20reaching%20out%20from%20a%20school%20to%20discuss%20an%20institutional%20partnership%20or%20SENCO%20retainer." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs text-[#2F6352] font-bold hover:underline">
+          <a href="https://wa.me/923364114002?text=Hello%20Rabbia,%20I%20am%20reaching%20out%20from%20a%20school%20to%20discuss%20an%20institutional%20partnership%20or%20SENCO%20retainer." target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center gap-1.5 text-sm text-[#2F6352] font-bold hover:underline">
             <span>Or message our clinical desk directly on WhatsApp (+92 336 4114002)</span>
           </a>
         </div>
@@ -615,51 +628,51 @@ const faqSchema = {
     </section>
 
     <!-- Frequently Asked Questions -->
-    <section class="bg-gray-50 rounded-3xl p-8 sm:p-12 border border-gray-200 mb-16">
+    <section class="bg-white rounded-3xl p-8 sm:p-12 border border-brand-border mb-12">
       <div class="max-w-3xl mb-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-3 py-1 rounded-full">School FAQs</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-3 mb-2">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-[#2F6352] bg-[#EBF3EE] px-4 py-1.5 rounded-full">School FAQs</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-4 mb-2">
           Frequently Asked Questions from Schools &amp; SENCOs
         </h2>
       </div>
 
       <div class="space-y-4">
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
+        <details class="bg-brand-cream/40 rounded-2xl p-6 border border-brand-border shadow-2xs group cursor-pointer">
+          <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
             <span>Can you work with individual students referred by our school?</span>
             <span class="text-[#2F6352] group-open:rotate-180 transition-transform">&darr;</span>
           </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
+          <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
             Yes. The appropriate service depends on the student’s concern, location, available records, parental consent, and whether consultation, classroom observation, screening, assessment, or external referral is required.
           </p>
         </details>
 
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
+        <details class="bg-brand-cream/40 rounded-2xl p-6 border border-brand-border shadow-2xs group cursor-pointer">
+          <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
             <span>Can you train our entire teaching and learning-support team?</span>
             <span class="text-[#2F6352] group-open:rotate-180 transition-transform">&darr;</span>
           </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
+          <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
             Yes. Interactive CPD workshops are customized for teachers, coordinators, classroom aides, and school leaders on topics like ADHD classroom management, autism de-escalation, positive behavior support, and reducing teacher burnout.
           </p>
         </details>
 
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
+        <details class="bg-brand-cream/40 rounded-2xl p-6 border border-brand-border shadow-2xs group cursor-pointer">
+          <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
             <span>Do you provide online consultation for schools in different time zones?</span>
             <span class="text-[#2F6352] group-open:rotate-180 transition-transform">&darr;</span>
           </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
-            Yes. We regularly deliver online case conferences, SENCO supervision pods, and virtual staff training across the UK, UAE, Saudi Arabia, the US, and Pakistan, scheduled according to school hours.
+          <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
+            Yes. We regularly deliver online case conferences, SENCO supervision pods, and virtual staff training across the USA, Canada, UK, UAE, Saudi Arabia, and Pakistan, scheduled according to school hours.
           </p>
         </details>
 
-        <details class="bg-white rounded-2xl p-5 border border-gray-200 shadow-2xs group cursor-pointer">
-          <summary class="font-bold text-sm text-brand-navy flex justify-between items-center list-none">
+        <details class="bg-brand-cream/40 rounded-2xl p-6 border border-brand-border shadow-2xs group cursor-pointer">
+          <summary class="font-bold text-base text-brand-navy flex justify-between items-center list-none min-h-[44px]">
             <span>Is student information kept strictly confidential?</span>
             <span class="text-[#2F6352] group-open:rotate-180 transition-transform">&darr;</span>
           </summary>
-          <p class="text-xs text-gray-600 mt-3 leading-relaxed">
+          <p class="text-sm sm:text-base text-gray-700 mt-3 leading-relaxed">
             Student and family confidentiality is paramount. All international case reviews are processed using strict de-identification standards under secure encrypted protocols. We sign mutual NDAs with all school partners.
           </p>
         </details>
@@ -667,7 +680,7 @@ const faqSchema = {
     </section>
 
     <!-- Ethical Governance Notice -->
-    <div class="bg-[#FAF7F2] p-6 rounded-2xl border border-[#E6DFD3] text-xs text-gray-600 italic leading-relaxed text-center">
+    <div class="bg-white p-6 rounded-2xl border border-[#E6DFD3] text-sm text-gray-600 italic leading-relaxed text-center">
       School services are educational, consultative, developmental, and professional support services. Availability of formal diagnosis, psychotherapy, or regulated medical services depends on the professional’s credentials, student location, informed parental consent, and applicable legal jurisdictions.
     </div>
 

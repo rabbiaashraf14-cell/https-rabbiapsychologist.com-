@@ -1,0 +1,279 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/global/Breadcrumbs.astro';
+import PrivacyFirewallIllustration from '../../components/illustrations/PrivacyFirewallIllustration.astro';
+
+const title = "Enterprise Trust, Privacy & Clinical Governance Center | Rabbia Psychologist";
+const description = "Enterprise security, US HIPAA/FERPA & Canada PIPEDA privacy alignment, zero-employer-visibility firewall, de-identification protocols, and clinical scope governance for B2B partners.";
+const canonicalURL = "https://www.rabbiapsychologist.com/enterprise/trust-and-security/";
+
+const breadcrumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Enterprise & RFQ', href: '/enterprise/' },
+  { name: 'Trust & Security Center', href: '/enterprise/trust-and-security/' }
+];
+
+const trustSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": title,
+  "description": description,
+  "url": canonicalURL,
+  "about": {
+    "@type": "Organization",
+    "name": "Rabbia Psychologist Child Development Services",
+    "url": "https://www.rabbiapsychologist.com"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Rabbia Ashraf",
+    "jobTitle": "Lead Clinical Psychologist & Certified ADOS-2 Practitioner",
+    "url": "https://www.rabbiapsychologist.com/credentials/"
+  }
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does an employer ever see which employees use caregiver support or what is discussed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Under our Employer Confidentiality Firewall, employers receive zero individual-level data—no participant names, child names, diagnostic details, or session notes. HR receives only anonymized, aggregated utilization metrics and broad organizational themes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you handle HIPAA and FERPA compliance for US enterprise back-office clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our asynchronous IEP, 504, and BIP drafting workflow operates on strict de-identification protocols—all student names, dates of birth, SSNs, and school identifiers are stripped and replaced with anonymized Case IDs prior to transfer. We also execute mutual NDAs and Business Associate Agreements (BAAs) during enterprise onboarding."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you align with Canadian privacy and regulatory standards?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For Canadian employers and families, data handling aligns with federal PIPEDA principles and provincial health privacy norms (such as Ontario PHIPA). Caregiver coaching is strictly scoped as non-medical psychoeducational guidance and Canadian IEP/IPRC preparation, respecting provincial psychology regulatory colleges."
+      }
+    }
+  ]
+};
+---
+
+<BaseLayout canonicalURL={canonicalURL} title={title} description={description}>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(trustSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+
+  <!-- Band 1: Split Hero with 2D Firewall Illustration -->
+  <section class="band-cream pt-8 pb-14 lg:pb-20 border-b border-brand-border">
+    <div class="site-shell">
+      <Breadcrumbs paths={breadcrumbs} />
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mt-4">
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm font-bold px-4 py-2 rounded-full uppercase tracking-wider mb-5">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+            Enterprise Trust, Privacy &amp; Clinical Governance
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-brand-navy mb-5 leading-[1.12] tracking-tight">
+            Built for HR, Legal &amp; Clinical <br class="hidden sm:inline" />
+            <span class="text-brand-green">Due Diligence Across North America.</span>
+          </h1>
+
+          <p class="text-readable text-gray-700 mb-8 max-w-2xl mx-auto lg:mx-0">
+            US and Canadian employers, autism centers, and school districts require clear answers on privacy, cross-border scope, and data minimization before signing an agreement. Here is the exact governance architecture behind every enterprise partnership.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 text-sm font-bold">
+            <a href="/enterprise/#rfq-form" class="min-h-[48px] inline-flex items-center bg-brand-navy text-white px-6 py-3 rounded-xl hover:bg-blue-900 transition-colors shadow-xs">
+              Request Security &amp; Vendor Packet &rarr;
+            </a>
+            <a href="/enterprise/outcomes-and-roi/" class="min-h-[48px] inline-flex items-center bg-white text-brand-navy border border-gray-300 px-6 py-3 rounded-xl hover:bg-gray-50 transition-colors">
+              View Outcomes &amp; 90-Day Pilot &rarr;
+            </a>
+            <a href="/credentials/" class="min-h-[48px] inline-flex items-center bg-white text-brand-navy border border-gray-300 px-6 py-3 rounded-xl hover:bg-gray-50 transition-colors">
+              Verify Clinical Lead Credentials &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl p-3 bg-white border border-brand-border shadow-md">
+            <PrivacyFirewallIllustration />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 2: Employer Confidentiality Firewall -->
+  <section class="band-white py-14 lg:py-20 border-b border-gray-100">
+    <div class="site-shell">
+      <div class="max-w-4xl mb-10">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 px-3.5 py-1.5 rounded-full">Pillar 1 &middot; Clinical Separation</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-3">
+          The Employer Confidentiality Firewall ("Zero Employer Visibility")
+        </h2>
+        <p class="text-readable text-gray-700">
+          Employees only use caregiver and neurodiversity benefits when they trust that their family challenges will never appear in HR records or performance reviews. We enforce strict clinical separation between employee support and corporate reporting.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-emerald-50/60 border border-emerald-200 rounded-3xl p-8">
+          <h3 class="text-xl sm:text-2xl font-bold text-emerald-950 mb-4 flex items-center gap-2.5">
+            <span>&#10003;</span> What Employers &amp; HR Receive
+          </h3>
+          <ul class="space-y-3 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li><strong>Aggregated Utilization Rate:</strong> Total sessions delivered and workshop attendance percentages (reported at cohort level when minimum group thresholds are met).</li>
+            <li><strong>Anonymized Theme Trends:</strong> High-level topic distribution (e.g., 42% ADHD executive function, 31% school IEP prep, 27% sensory/sleep dysregulation).</li>
+            <li><strong>Cohort Outcome Deltas:</strong> Pre- vs. post-program changes in caregiver strain, daily routine stability, and self-reported work focus.</li>
+          </ul>
+        </div>
+
+        <div class="bg-rose-50/50 border border-rose-200 rounded-3xl p-8">
+          <h3 class="text-xl sm:text-2xl font-bold text-rose-950 mb-4 flex items-center gap-2.5">
+            <span>&#10005;</span> What Employers Never Receive
+          </h3>
+          <ul class="space-y-3 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li><strong>Zero Participant Identifiers:</strong> Employers never see employee names, departments, emails, or who booked 1-on-1 office hours.</li>
+            <li><strong>Zero Child or Family Data:</strong> Child names, ages, diagnoses, assessment reports, and school names are never shared with HR.</li>
+            <li><strong>Zero Session Records:</strong> Consultation notes and private action plans remain strictly confidential and cannot be tied to personnel files.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 3: Multi-Jurisdiction Regulatory & Legal Scope Matrix -->
+  <section class="band-cream py-14 lg:py-20 border-b border-brand-border">
+    <div class="site-shell">
+      <div class="mb-10 max-w-4xl">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-navy bg-white border border-brand-border px-3.5 py-1.5 rounded-full">Pillar 2 &middot; Regulatory Clarity</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-4 mb-3">
+          USA, Canada &amp; Global Compliance Architecture
+        </h2>
+        <p class="text-readable text-gray-700">
+          Every enterprise Statement of Work (SOW) explicitly maps data privacy, educational vs. clinical boundaries, and local sign-off responsibilities to your jurisdiction.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-2xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-xl font-bold text-brand-navy">&#127482;&#127480; United States</h3>
+            <span class="text-xs sm:text-sm font-bold px-3 py-1 rounded-full bg-blue-50 text-brand-navy">HIPAA, FERPA &amp; IDEA Conscious</span>
+          </div>
+          <ul class="space-y-3 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li><strong>Corporate Caregiver Benefits:</strong> Delivered strictly as non-medical psychoeducational parent coaching, executive-function structuring, and IDEA/Section 504 advocacy prep—respecting state psychology licensure boundaries.</li>
+            <li><strong>Autism Centers &amp; School Back-Office:</strong> Operates exclusively via de-identified Case IDs. Local US in-state licensed psychologists or BCBAs retain final diagnostic and clinical sign-off.</li>
+            <li><strong>Contractual Readiness:</strong> Mutual NDA, Data Processing Addendum (DPA), Business Associate Agreement (BAA) workflows, and W-8BEN-E tax documentation.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-2xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-xl font-bold text-brand-navy">&#127464;&#127462; Canada</h3>
+            <span class="text-xs sm:text-sm font-bold px-3 py-1 rounded-full bg-red-50 text-red-900">PIPEDA &amp; Provincial Aligned</span>
+          </div>
+          <ul class="space-y-3 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li><strong>Privacy Alignment:</strong> Data collection, consent, and minimization follow Canada's federal <strong>PIPEDA</strong> principles and align with provincial health information expectations (e.g., Ontario <strong>PHIPA</strong>).</li>
+            <li><strong>Provincial Scope Clarity:</strong> Delivered as non-medical parent education, behavioral routines, and Canadian school <strong>IEP / IPRC</strong> preparation—respecting provincial psychology regulatory colleges.</li>
+            <li><strong>Procurement Readiness:</strong> Supports CAD &amp; USD invoicing, bilingual/multicultural workforce support, and North American Eastern/Pacific scheduling.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-2xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-xl font-bold text-brand-navy">&#127468;&#127463; United Kingdom &amp; Europe</h3>
+            <span class="text-xs sm:text-sm font-bold px-3 py-1 rounded-full bg-indigo-50 text-indigo-900">UK GDPR &amp; SEND Code</span>
+          </div>
+          <ul class="space-y-3 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li><strong>HCPC Title Transparency:</strong> Delivered as International Parent Guidance and SEN Educational Advisory rather than UK domestic statutory treatment.</li>
+            <li><strong>School &amp; Employer Alignment:</strong> EHCP / Assess-Plan-Do-Review aligned drafts and UK/EU GDPR data minimization with explicit user deletion rights.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-brand-border shadow-2xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-xl font-bold text-brand-navy">&#127462;&#127466; UAE, Saudi Arabia &amp; APAC</h3>
+            <span class="text-xs sm:text-sm font-bold px-3 py-1 rounded-full bg-amber-50 text-amber-900">PDPL, KHDA &amp; PDPA</span>
+          </div>
+          <ul class="space-y-3 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li><strong>Regional School Frameworks:</strong> Aligns with KHDA Dubai Inclusive Education, ADEK, and Singapore MOE support tiers.</li>
+            <li><strong>Cross-Border Controls:</strong> Adult/staff-facing consultation, encrypted document review, and AED/USD corporate invoicing.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Technical & Operational Safeguards -->
+  <section class="band-navy py-14 lg:py-20">
+    <div class="site-shell">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs sm:text-sm font-bold uppercase tracking-wider text-brand-gold bg-white/10 px-3.5 py-1.5 rounded-full">Pillar 3 &middot; Data &amp; Technical Controls</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-4 mb-3">
+          De-Identification, Encryption &amp; Access Hygiene
+        </h2>
+        <p class="text-base sm:text-lg text-gray-200 leading-relaxed">
+          We practice strict data minimization: the safest personal health data is data that never leaves your organization's local environment in identifiable form.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-sm sm:text-base">
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6">
+          <div class="text-brand-gold font-bold text-lg mb-2">1. Zero-PII Case ID Protocol</div>
+          <p class="text-gray-200 leading-relaxed">For B2B clinical back-office clients, student names, DOBs, and school identifiers are redacted before sharing and tracked only via partner-assigned Case IDs.</p>
+        </div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6">
+          <div class="text-brand-gold font-bold text-lg mb-2">2. Encrypted Video &amp; Transfer</div>
+          <p class="text-gray-200 leading-relaxed">Live caregiver consultations and supervision pods run over encrypted enterprise video channels (Zoom Healthcare / Google Workspace) with no unconsented recording.</p>
+        </div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6">
+          <div class="text-brand-gold font-bold text-lg mb-2">3. Access Control &amp; Retention</div>
+          <p class="text-gray-200 leading-relaxed">Strict least-privilege document access, MFA-protected workspaces, and contractual data deletion SLAs at pilot or retainer conclusion.</p>
+        </div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6">
+          <div class="text-brand-gold font-bold text-lg mb-2">4. Explicit Informed Consent</div>
+          <p class="text-gray-200 leading-relaxed">Every North American corporate participant signs a plain-language scope notice distinguishing psychoeducational coaching from emergency medical care.</p>
+        </div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6">
+          <div class="text-brand-gold font-bold text-lg mb-2">5. Crisis Escalation Routing</div>
+          <p class="text-gray-200 leading-relaxed">If acute self-harm, abuse, or psychiatric emergency arises, standardized warm-handoff scripts route families immediately to 988 / local emergency / core EAP crisis lines.</p>
+        </div>
+        <div class="bg-white/5 border border-white/15 rounded-2xl p-6">
+          <div class="text-brand-gold font-bold text-lg mb-2">6. Verifiable Clinical Oversight</div>
+          <p class="text-gray-200 leading-relaxed">All protocols are designed and overseen by Lead Clinical Psychologist Rabbia Ashraf (M.Phil, MS Clinical Psychology, ADOS-2, IBT).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 5: Bottom CTA -->
+  <section class="band-cream py-14">
+    <div class="site-shell">
+      <div class="bg-white rounded-3xl p-8 md:p-12 border border-brand-border shadow-xs text-center">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mb-3">Need Our NDA, BAA/DPA Template, or Vendor Packet?</h2>
+        <p class="text-base text-gray-700 max-w-2xl mx-auto mb-7">
+          Request our standard enterprise compliance summary, sample anonymized employer report, and W-8BEN-E procurement packet—delivered within 24–48 business hours.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-3.5">
+          <a href="/enterprise/#rfq-form" class="min-h-[48px] inline-flex items-center justify-center bg-brand-navy text-white text-base font-bold px-7 py-3 rounded-xl hover:bg-blue-900 transition-colors">
+            Submit Enterprise RFQ &rarr;
+          </a>
+          <a href="/international-governance/" class="min-h-[48px] inline-flex items-center justify-center bg-brand-cream text-brand-navy text-base font-bold px-7 py-3 rounded-xl hover:bg-brand-mist transition-colors">
+            Read Full Jurisdiction Matrix
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
