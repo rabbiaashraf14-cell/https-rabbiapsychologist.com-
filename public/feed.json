@@ -1,14 +1,61 @@
 {
-  "version": "https://jsonfeed.org/version/1",
+  "version": "https://jsonfeed.org/version/1.1",
   "title": "Rabbia Psychologist Child Development Services",
-  "home_page_url": "https://rabbiapsychologist.com",
-  "feed_url": "https://rabbiapsychologist.com/feed.json",
+  "home_page_url": "https://www.rabbiapsychologist.com/",
+  "feed_url": "https://www.rabbiapsychologist.com/feed.json",
+  "description": "Evidence-based parent guidance, autism and ADHD support, child psychological report decoding, and school consultation guides.",
+  "authors": [
+    {
+      "name": "Rabbia Ashraf, M.Phil, MS Clinical Psychology",
+      "url": "https://www.rabbiapsychologist.com/about/"
+    }
+  ],
   "items": [
     {
-      "id": "1",
-      "title": "JSON Feed Coming Soon",
-      "url": "https://rabbiapsychologist.com/blog",
-      "content_text": "We will be launching our professional content and parent guidance feed soon."
+      "id": "https://www.rabbiapsychologist.com/press/rabbia-psychologist-enterprise-insurer-clinic-partnerships-2026/",
+      "url": "https://www.rabbiapsychologist.com/press/rabbia-psychologist-enterprise-insurer-clinic-partnerships-2026/",
+      "title": "2027 Strategic Partnerships Open for Enterprises, Insurers, and Pediatric Clinics",
+      "date_published": "2026-12-06T00:00:00Z",
+      "date_modified": "2026-12-06T00:00:00Z",
+      "content_text": "December 2026 institutional announcement inviting corporate HR benefits teams, health insurers, EAPs, schools, and pediatric or ABA clinics to partner for scheduled parent guidance and waitlist-bridge family care."
+    },
+    {
+      "id": "https://www.rabbiapsychologist.com/parent-dilemmas/",
+      "url": "https://www.rabbiapsychologist.com/parent-dilemmas/",
+      "title": "31 Top Parent Dilemmas: Educational Perspectives on Autism, ADHD & Meltdowns",
+      "date_published": "2026-12-06T00:00:00Z",
+      "date_modified": "2026-12-06T00:00:00Z",
+      "content_text": "Evidence-informed educational perspectives on 31 real parent dilemmas covering unexpected-change meltdowns, breath-holding, ADOS-2 testing vs CARS-2, APD vs inattentive ADHD, PDA, and IEP disputes."
+    },
+    {
+      "id": "https://www.rabbiapsychologist.com/blog/is-it-normal-4-year-old-still-has-major-meltdowns/",
+      "url": "https://www.rabbiapsychologist.com/blog/is-it-normal-4-year-old-still-has-major-meltdowns/",
+      "title": "4-Year-Old Meltdowns: Typical Tantrums vs. Clinical Neurodivergence",
+      "date_published": "2026-10-15T00:00:00Z",
+      "date_modified": "2026-12-06T00:00:00Z",
+      "content_text": "Clinical breakdown of extreme 4-year-old meltdowns, unexpected transition collapse, clothing safety autonomy battles, breath-holding history, and post-meltdown somatic recovery."
+    },
+    {
+      "id": "https://www.rabbiapsychologist.com/blog/understanding-psychological-reports/",
+      "url": "https://www.rabbiapsychologist.com/blog/understanding-psychological-reports/",
+      "title": "How to Read a Child Psychological Report: Scores & Next Steps",
+      "date_published": "2024-02-15T00:00:00Z",
+      "date_modified": "2026-12-06T00:00:00Z",
+      "content_text": "Decode standard scores, percentiles, WISC-V, BAS-3, ADOS-2, and Conners results into school IEP/504 accommodations."
+    },
+    {
+      "id": "https://www.rabbiapsychologist.com/compare/ados-2-vs-cars-2-autism-assessment/",
+      "url": "https://www.rabbiapsychologist.com/compare/ados-2-vs-cars-2-autism-assessment/",
+      "title": "ADOS-2 Test vs. CARS-2: Autism Testing Comparison & Parent Prep",
+      "date_modified": "2026-12-06T00:00:00Z",
+      "content_text": "Comparison of ADOS-2 testing vs. CARS-2 for hospital diagnostic clarity, modules, and pre-assessment parent preparation."
+    },
+    {
+      "id": "https://www.rabbiapsychologist.com/compare/inattentive-adhd-vs-auditory-processing-disorder/",
+      "url": "https://www.rabbiapsychologist.com/compare/inattentive-adhd-vs-auditory-processing-disorder/",
+      "title": "Inattentive ADHD vs. Auditory Processing Disorder (APD)",
+      "date_modified": "2026-12-06T00:00:00Z",
+      "content_text": "Differential signs of auditory processing disorder vs inattentive ADHD executive function challenges."
     }
   ]
 }

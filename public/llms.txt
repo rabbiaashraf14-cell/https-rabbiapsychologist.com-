@@ -1,6 +1,6 @@
 # Rabbia Psychologist Child Development Services
 
-> Global parent guidance and evidence-based child development consultation platform led by Clinical Psychologist Rabbia Ashraf (M.Phil, MS Clinical Psychology, ADOS-2 Certified). Specializing in Autism Spectrum Disorder (ASD), Pathological Demand Avoidance (PDA), ADHD, Rejection Sensitive Dysphoria (RSD), Selective Mutism, and psychological report reviews for families worldwide.
+> Global parent guidance and evidence-based child development consultation platform led by Clinical Psychologist Rabbia Ashraf (M.Phil, MS Clinical Psychology, ADOS-2 Certified). Specializing in Autism Spectrum Disorder (ASD), Pathological Demand Avoidance (PDA), ADHD, Rejection Sensitive Dysphoria (RSD), Selective Mutism, and psychological report reviews for families worldwide. Scheduled educational consultations only — NOT an emergency service; all new client inquiries begin through structured website forms (`/book/`, `/contact/`), with WhatsApp (`+92 336 4114002`) dedicated to professional and scheduling communication.
 
 ## Core Services & Booking
 - [Practice Home](https://www.rabbiapsychologist.com/): Official clinical practice overview, 18-month waitlist bridge, and parent guidance philosophy.

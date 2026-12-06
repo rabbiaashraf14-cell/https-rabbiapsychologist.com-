@@ -6,7 +6,6 @@ interface Props {
   ogTitle?: string;
   ogDescription?: string;
   ogImage?: string;
-  noindex?: boolean;
   schema?: any;
   keywords?: string;
   type?: string;
@@ -20,7 +19,6 @@ const {
   ogTitle = title,
   ogDescription = description,
   ogImage = "/og-brand-card.png",
-  noindex = false,
   schema,
   keywords,
   type = "website",
@@ -50,10 +48,10 @@ const defaultEntitySchema = {
   "@id": "https://www.rabbiapsychologist.com/#organization",
   "name": "Rabbia Psychologist Child Development Services",
   "alternateName": "Rabbia Ashraf Clinical Psychology Practice",
-  "url": "https://www.rabbiapsychologist.com",
+  "url": "https://www.rabbiapsychologist.com/",
   "logo": "https://www.rabbiapsychologist.com/favicon.png",
   "image": "https://www.rabbiapsychologist.com/og-brand-card.png",
-  "description": "Global parent guidance and evidence-based child development consultation platform led by Clinical Psychologist Rabbia Ashraf (ADOS-2 Certified). Specializing in Autism, ADHD, executive function, sensory accommodations, and neuropsychological report reviews for families worldwide.",
+  "description": "Global parent guidance and evidence-based child development consultation platform led by Clinical Psychologist Rabbia Ashraf (ADOS-2 Certified). Specializing in Autism, ADHD, executive function, sensory accommodations, and neuropsychological report reviews for families worldwide. Scheduled educational consultation only (not an emergency service).",
   "medicalSpecialty": [
     "ClinicalPsychology",
     "PediatricPsychology",
@@ -62,7 +60,13 @@ const defaultEntitySchema = {
   "priceRange": "$$",
   "currenciesAccepted": ["USD", "GBP", "AED", "AUD", "CAD", "PKR"],
   "telephone": "+923364114002",
-  "email": "psychologistrabbia@gmail.com",
+  "publishingPrinciples": "https://www.rabbiapsychologist.com/credentials/",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "clinical intake and scheduling",
+    "url": "https://www.rabbiapsychologist.com/contact/",
+    "availableLanguage": ["English", "Urdu"]
+  },
   "hasCredential": [
     {
       "@type": "EducationalOccupationalCredential",
@@ -101,7 +105,7 @@ const defaultEntitySchema = {
     "@id": "https://www.rabbiapsychologist.com/#rabbia-ashraf",
     "name": "Rabbia Ashraf",
     "jobTitle": "Clinical Psychologist & Child Development Specialist",
-    "url": "https://www.rabbiapsychologist.com/about",
+    "url": "https://www.rabbiapsychologist.com/about/",
     "sameAs": [
       "https://www.linkedin.com/in/rabbiapsychologist",
       "https://www.rabbiapsychologist.com/credentials/"
@@ -164,8 +168,7 @@ const defaultEntitySchema = {
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 {keywords && <meta name="keywords" content={keywords} />}
-{noindex && <meta name="robots" content="noindex, nofollow" />}
-{!noindex && <meta name="robots" content="index, follow" />}
+<meta name="robots" content="index, follow" />
 <link rel="canonical" href={canonicalNormalized} />
 
 <!-- Open Graph for Third-Party Apps (WhatsApp, iMessage, Facebook, LinkedIn, Slack) -->

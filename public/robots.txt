@@ -20,6 +20,12 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: BingPreview
+Allow: /
+
+User-agent: MicrosoftPreview
+Allow: /
+
 User-agent: Applebot
 Allow: /
 

@@ -3,7 +3,7 @@ export interface PressRelease {
   title: string;
   headline: string;
   subheadline: string;
-  category: 'Accreditation' | 'Symposium' | 'Facilitation' | 'Research' | 'Workshop' | 'Community';
+  category: 'Accreditation' | 'Symposium' | 'Facilitation' | 'Research' | 'Workshop' | 'Community' | 'Partnership';
   categoryLabel: string;
   date: string;
   displayDate: string;
@@ -17,6 +17,18 @@ export interface PressRelease {
   cmeOrHours?: string;
   credentialsSigners?: string[];
   keyPoints: string[];
+  bodyParagraphs?: string[];
+  partnerTracks?: {
+    title: string;
+    audience: string;
+    impact: string;
+    ctaLabel: string;
+    ctaHref: string;
+  }[];
+  primaryCta?: {
+    label: string;
+    href: string;
+  };
   quote: {
     text: string;
     author: string;
@@ -26,20 +38,142 @@ export interface PressRelease {
 
 export const pressReleases: PressRelease[] = [
   {
+    slug: 'rabbia-psychologist-enterprise-insurer-clinic-partnerships-2026',
+    title: 'Rabbia Psychologist Opens 2027 Strategic Partnerships for Enterprises, Insurers, and Pediatric & Autism Clinics',
+    headline: 'Bringing Child Development & Parent Support Into Everyday Life: 2027 Partnerships Open for Enterprises, Insurers, and Clinics',
+    subheadline: 'HR benefit leaders, health insurers, EAPs, schools, and pediatric or ABA clinics are invited to partner with Rabbia Psychologist Child Development Services to deliver structured, non-emergency caregiver guidance and waitlist-bridge support worldwide.',
+    category: 'Partnership',
+    categoryLabel: 'Enterprise, Insurer & Clinic Partnerships',
+    date: '2026-12-06',
+    displayDate: 'December 6, 2026',
+    location: 'Global (UK, USA, Canada, Gulf & Pakistan)',
+    institution: 'Rabbia Psychologist Child Development Services — Institutional & B2B Desk',
+    badge: 'December 2026 Release',
+    image: '/brand/og-brand-card.jpg',
+    imageAlt: 'Rabbia Psychologist Child Development Services Institutional Partnership Announcement',
+    excerpt: 'Why leading employers, health insurers, EAPs, and pediatric/autism clinics partner with Rabbia Ashraf to place evidence-based behavioral support directly into employees’, members’, and clinic families’ lives.',
+    featured: true,
+    cmeOrHours: 'B2B / Institutional Track',
+    credentialsSigners: [
+      'Rabbia Ashraf, M.Phil, MS Clinical Psychology — Certified ADOS-2 Practitioner & IBT',
+      'Multilingual Delivery: English & Urdu across UK, North America, Gulf & Pakistan time zones'
+    ],
+    keyPoints: [
+      'For Enterprises & HR Benefits: Cuts working-parent burnout, late mornings, and caregiver attrition caused by 12–24 month neurodevelopmental diagnostic waitlists.',
+      'For Insurers & EAP Networks: Offers cost-effective, high-utilization non-diagnostic parent coaching and structured behavioral prevention before family distress escalates.',
+      'For Autism, ABA & Pediatric Clinics: Offloads FBA/BIP/IEP documentation back-office drafting (48–72 hr turnaround) and delivers parent generalization coaching.',
+      'Strict Clinical Protection: Every case begins with a brief developmental history and at least an initial 50-minute caregiver session—never generic crisis advice.'
+    ],
+    bodyParagraphs: [
+      'LAHORE, LONDON, TORONTO & GLOBAL — Rabbia Psychologist Child Development Services today announced the expansion of its 2027 Institutional & Strategic Partnership Program, formally inviting corporate employers, employee assistance programs (EAPs), health & supplemental insurers, international schools, and autism or pediatric therapy clinics to collaborate in bringing practical child-development support into the daily lives of working families and patients.',
+      'Across the United Kingdom, United States, Canada, the Gulf, and Pakistan, families raising children with suspected or diagnosed autism, ADHD, speech delays, or extreme behavioral transitions frequently face 12-to-24-month statutory assessment waitlists. During those months of uncertainty, morning coat-and-clothing battles, school suspension warnings, after-school restraint collapse, and homework paralysis spill directly into parental absenteeism, workplace turnover, insurer utilization spikes, and clinician burnout.',
+      'Traditional clinical models ask families to figure things out alone between brief 15-minute medical checkups. Through our partnership tracks, organizations no longer leave caregivers unsupported: parents gain rapid telehealth access to ADOS-2, IBT, and VB-MAPP informed parent guidance, clear psychological report decoding, and practical ABC antecedent modification routines engineered around real household life.',
+      'Every clinical consultation—whether individual or sponsored through an employer, insurer, or partner clinic—follows strict ethical and educational boundaries. Public resources are strictly educational; tailored strategies always require a brief developmental history and at least one dedicated 50-minute initial session, and all services operate strictly for scheduled, non-emergency care.'
+    ],
+    partnerTracks: [
+      {
+        title: '1. Enterprises, HR & Employee Benefits Teams',
+        audience: 'Corporate Employers, Tech, Healthcare, Finance & EAP Providers',
+        impact: 'Launch a 90-day working-parent neurodiversity pilot featuring confidential 1:1 caregiver triage sessions, bilingual English/Urdu coaching, and aggregated anonymized ROI reporting without exposing individual employee health details.',
+        ctaLabel: 'Explore Corporate Pilot →',
+        ctaHref: '/corporate/#corporate-inquiry'
+      },
+      {
+        title: '2. Health Insurers, Benefit Platforms & TPAs',
+        audience: 'Private Medical Insurers, Family Benefit Aggregators & Care Navigators',
+        impact: 'Embed structured waitlist-bridge parent coaching and psychological report explanation pods into family plans—reducing preventable emergency utilization while members await local statutory diagnostic clinics.',
+        ctaLabel: 'Review Insurer & B2B Desk →',
+        ctaHref: '/enterprise/#rfq-form'
+      },
+      {
+        title: '3. Pediatric, ABA & Autism Therapy Clinics',
+        audience: 'BCBAs, Pediatricians, Multi-Site Clinics & Neurodevelopmental Centers',
+        impact: 'Partner for compliant back-office IEP/PLAAFP/FBA/BIP clinical drafting (48–72 hr turnaround) alongside trauma-informed parent generalization workshops that double home follow-through.',
+        ctaLabel: 'View Clinic Partnership Scope →',
+        ctaHref: '/enterprise/#rfq-form'
+      },
+      {
+        title: '4. International & Inclusive Schools',
+        audience: 'Principals, SENCOs, School Counselors & Inclusion Boards',
+        impact: 'Engage term-based SENCO advisory retainers, classroom ABC de-escalation observations, and teacher CPD workshops covering Autism, ADHD, Selective Mutism, and PDA profiles.',
+        ctaLabel: 'Request School Partnership →',
+        ctaHref: '/school-partnerships/#rfq-form'
+      }
+    ],
+    primaryCta: {
+      label: 'Submit Partnership RFQ',
+      href: '/enterprise/#rfq-form'
+    },
+    quote: {
+      text: 'When employers, insurers, and clinics invest in practical parent support early, they protect far more than a clinical metric—they stabilize a child’s nervous system at 7:30 AM before school, keep parents confident in their careers, and turn months of helpless waiting into structured daily progress.',
+      author: 'Rabbia Ashraf',
+      role: 'Founder & Principal Clinical Child Psychologist'
+    }
+  },
+  {
+    slug: 'rabbia-psychologist-caregiver-waitlist-bridge-benefits-expansion-2026',
+    title: 'Closing the 18-Month Autism & ADHD Waitlist Gap: New Employer, Insurer, and School Caregiver Bridge Model',
+    headline: 'Turning Waitlist Months Into Structured Progress: Inside Our Global Caregiver Bridge Initiative',
+    subheadline: 'Updated December 2026 framework equips benefits buyers, clinics, and diaspora employers with scalable parent-mediated routines grounded in ADOS-2, IBT, and functional behavior science.',
+    category: 'Partnership',
+    categoryLabel: 'Waitlist-Bridge & Clinical Access',
+    date: '2026-12-03',
+    displayDate: 'December 3, 2026',
+    location: 'UK, North America, UAE & Pakistan',
+    institution: 'Rabbia Psychologist Child Development Services — Caregiver Bridge Program',
+    badge: 'Updated Dec 2026',
+    image: '/images/press/rabbia-ashraf-ibt-international-behavior-therapist-certification.webp',
+    imageAlt: 'International Behavior Therapist clinical credential supporting caregiver waitlist-bridge initiative',
+    excerpt: 'An evidence-informed Caregiver Bridge Program enabling HR leaders, health insurers, and partner clinics to support families during long diagnostic waitlists through structured 50-minute triage and home strategy roadmaps.',
+    featured: true,
+    cmeOrHours: '4-Session Waitlist Bridge',
+    credentialsSigners: [
+      'Rabbia Ashraf, MS Clinical Psychology — Certified ADOS-2 Practitioner & IBT'
+    ],
+    keyPoints: [
+      'Addresses urgent daily realities raised by parents: unexpected-change meltdowns, breath-holding & post-meltdown exhaustion, school refusal, and IEP deadlocks.',
+      'Replaces unvetted social media hacks with brief developmental intake, ABC function mapping, and assent-based co-regulation protocols.',
+      'Flexible cross-border institutional invoicing (USD, GBP, EUR, CAD, AED, PKR) with dedicated website RFP coordination and non-emergency WhatsApp scheduling.'
+    ],
+    bodyParagraphs: [
+      'GLOBAL TELEHEALTH HUB — New family intake data and international parent search patterns from late 2026 confirm a stark clinical gap: millions of parents suspect autism, ADHD, auditory processing overlap, or PDA months or years before a hospital clinic ever sees their child.',
+      'During that diagnostic void, families are often given either generic advice that escalates nervous-system panic or contradictory suggestions across online forums. Meanwhile, employers absorb hidden presenteeism losses, insurers absorb crisis spillovers, and schools struggle with preventable exclusions.',
+      'Under the updated Caregiver Bridge Model, partner organizations can sponsor fast-track 50-minute Clinical Strategy & Triage sessions or 4-session behavioral bridge blocks. Clinicians review existing school notes and brief developmental histories first, giving families calm, tailored communication scripts and sensory-safety accommodations while preserving formal local diagnostic pathways.'
+    ],
+    partnerTracks: [
+      {
+        title: 'Employee & Insurer Member Sponsored Triage',
+        audience: 'Global HR, Health Plans & Relocating Families',
+        impact: 'Give parents a judgment-free 50-minute starting point even when they are unsure whether behaviors reflect autism, ADHD, anxiety, or sensory overwhelm.',
+        ctaLabel: 'Inquire for Your Organization →',
+        ctaHref: '/enterprise/#rfq-form'
+      }
+    ],
+    primaryCta: {
+      label: 'Schedule Clinical Consultation or Partner Brief',
+      href: '/enterprise/#rfq-form'
+    },
+    quote: {
+      text: 'Parents should never have to hit a crisis breaking point before someone sits down, reads their child’s history, and maps out what to do before tomorrow morning’s coat or homework transition.',
+      author: 'Rabbia Ashraf',
+      role: 'Clinical Child Psychologist & Certified ADOS-2 Practitioner'
+    }
+  },
+  {
     slug: 'rabbia-ashraf-certified-ados-2-practitioner-autism-assessment',
     title: 'Rabbia Ashraf Attains International Accreditation as Certified ADOS-2 Clinical Practitioner',
     headline: 'Rabbia Ashraf Attains International Accreditation as Certified ADOS-2 Clinical Practitioner',
-    subheadline: 'The milestone credential reinforces Rabbia Psychologist Child Development Services as a regional and international center of clinical excellence for gold-standard autism observational assessment.',
+    subheadline: 'Updated December 2026: Reinforcing Rabbia Psychologist Child Development Services as an international center for gold-standard ADOS-2 observational familiarity, waitlist-bridge parent triage, and B2B clinic & insurer support.',
     category: 'Accreditation',
     categoryLabel: 'Gold-Standard Clinical Accreditation',
     date: '2026-10-20',
-    displayDate: 'October 20, 2026',
+    displayDate: 'October 20, 2026 (Updated Dec 2026)',
     location: 'Lahore & International',
     institution: 'Autism Assessment KC, GAIN (University of Kansas) & Thompson Center (University of Missouri)',
     badge: 'Clinical Gold Standard',
     image: '/images/press/rabbia-ashraf-ados-2-clinical-certification.webp',
     imageAlt: 'ADOS-2 Clinical Training Verification Letter for Rabbia Ashraf from Autism Assessment KC',
-    excerpt: 'Clinical Child Psychologist Rabbia Ashraf achieves certified practitioner credentials in the ADOS-2 (Autism Diagnostic Observation Schedule, Second Edition), setting a benchmark for gold-standard autism evaluation.',
+    excerpt: 'Clinical Child Psychologist Rabbia Ashraf holds certified practitioner credentials in the ADOS-2 (Autism Diagnostic Observation Schedule, Second Edition), supporting global families, employers, insurers, and partner clinics.',
     featured: true,
     cmeOrHours: '16 Clinical Hours',
     credentialsSigners: [
@@ -47,9 +181,9 @@ export const pressReleases: PressRelease[] = [
       'Stephen M. Kanne, Ph.D., ABPP — Professor, Thompson Center for Autism, University of Missouri'
     ],
     keyPoints: [
-      'Comprehensive clinical administration across ADOS-2 Modules 1 through 4.',
+      'Comprehensive clinical administration training across ADOS-2 Modules 1 through 4.',
       'Rigorous diagnostic fidelity and inter-rater reliability eliminating subjective assessment bias.',
-      'Translating clinical observation into actionable IEP accommodations and home sensory plans.'
+      'Directly supports hospital report decoding, waitlist-bridge parent prep, and institutional clinic partnerships.'
     ],
     quote: {
       text: 'An autism assessment should never be a tick-box exercise or an intimidating barrier for parents. Accurate, neurodiversity-affirming, and clinically rigorous observation with the ADOS-2 gives families a compassionate blueprint of how their child communicates, interacts, and perceives the world.',

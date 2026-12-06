@@ -441,8 +441,8 @@ export const comparisons: ComparisonItem[] = [
   },
   {
     slug: 'inattentive-adhd-vs-auditory-processing-disorder',
-    title: 'Inattentive ADHD vs Auditory Processing Disorder (APD): The "Listening Problem" Decoded',
-    metaDescription: 'Does your child not listen because they are distracted or because their auditory cortex cannot decode sound? Clinical comparison of ADHD and APD testing.',
+    title: 'Inattentive ADHD vs Auditory Processing Disorder (APD)',
+    metaDescription: 'Child not listening? Compare inattentive ADHD vs auditory processing disorder (APD)—causes, testing differences & practical classroom fixes.',
     category: 'Diagnostic & Symptoms',
     badgeText: 'Auditory & Attention Processing',
     readTime: '6 min read',
@@ -539,8 +539,8 @@ export const comparisons: ComparisonItem[] = [
   },
   {
     slug: 'ados-2-vs-cars-2-autism-assessment',
-    title: 'ADOS-2 Test vs. CARS-2: Autism Testing Comparison & What Parents Should Expect',
-    metaDescription: 'Comparing ADOS-2 testing vs. CARS-2 for autism diagnosis? See clinical accuracy, hospital acceptance, modules, and how to prepare for an ADOS-2 test.',
+    title: 'ADOS-2 Testing vs. CARS-2: Autism Assessment Guide',
+    metaDescription: 'Comparing ADOS-2 testing vs. CARS-2 for autism diagnosis? See accuracy, hospital report acceptance, modules & how to prepare for an ADOS-2 test.',
     category: 'Assessment & Testing',
     badgeText: 'Gold-Standard Assessment Battery',
     readTime: '7 min read',

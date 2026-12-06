@@ -478,6 +478,36 @@
       "permanent": true
     },
     {
+      "source": "/for-schools",
+      "destination": "/school-partnerships/",
+      "permanent": true
+    },
+    {
+      "source": "/for-schools/",
+      "destination": "/school-partnerships/",
+      "permanent": true
+    },
+    {
+      "source": "/behavior-support-planning",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/behavior-support-planning/",
+      "destination": "/services/behaviour-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/school-iep-consultation",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
+      "source": "/school-iep-consultation/",
+      "destination": "/services/school-consultation/",
+      "permanent": true
+    },
+    {
       "source": "/resources/resource-vault/",
       "destination": "/resource-vault/",
       "permanent": true

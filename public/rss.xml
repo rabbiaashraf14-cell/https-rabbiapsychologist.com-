@@ -1,13 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Rabbia Psychologist Child Development Services</title>
-    <link>https://rabbiapsychologist.com</link>
-    <description>Global Parent Guidance and Child Development Support</description>
+    <link>https://www.rabbiapsychologist.com/</link>
+    <atom:link href="https://www.rabbiapsychologist.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Evidence-based parent guidance, autism and ADHD support, child psychological report decoding, and developmental strategies by Clinical Psychologist Rabbia Ashraf.</description>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
     <item>
-      <title>RSS Feed Coming Soon</title>
-      <link>https://rabbiapsychologist.com/blog</link>
-      <description>We will be launching our professional content and parent guidance feed soon.</description>
+      <title>2027 Strategic Partnerships Open for Enterprises, Insurers, and Pediatric Clinics</title>
+      <link>https://www.rabbiapsychologist.com/press/rabbia-psychologist-enterprise-insurer-clinic-partnerships-2026/</link>
+      <guid>https://www.rabbiapsychologist.com/press/rabbia-psychologist-enterprise-insurer-clinic-partnerships-2026/</guid>
+      <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
+      <description>December 2026 Press Release: Why HR employers, health insurers, EAPs, and autism or pediatric clinics partner with Rabbia Psychologist to bring child-development support into everyday family life.</description>
+    </item>
+    <item>
+      <title>31 Top Parent Dilemmas (Educational Clinical Guide Hub)</title>
+      <link>https://www.rabbiapsychologist.com/parent-dilemmas/</link>
+      <guid>https://www.rabbiapsychologist.com/parent-dilemmas/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:30:00 +0000</pubDate>
+      <description>Educational perspectives on top Reddit autism, ADHD, PDA, IEP, selective mutism, and meltdown discussions—highlighting why a brief developmental history and initial session precede personalized advice.</description>
+    </item>
+    <item>
+      <title>4-Year-Old Meltdowns: Typical Tantrums vs. Clinical Neurodivergence</title>
+      <link>https://www.rabbiapsychologist.com/blog/is-it-normal-4-year-old-still-has-major-meltdowns/</link>
+      <guid>https://www.rabbiapsychologist.com/blog/is-it-normal-4-year-old-still-has-major-meltdowns/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Understand unexpected-change meltdowns, clothing safety transitions, breath-holding history, and post-meltdown somatic recovery in 4-year-olds.</description>
+    </item>
+    <item>
+      <title>How to Read a Child Psychological Report: Scores &amp; Next Steps</title>
+      <link>https://www.rabbiapsychologist.com/blog/understanding-psychological-reports/</link>
+      <guid>https://www.rabbiapsychologist.com/blog/understanding-psychological-reports/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Decode WISC-V, BAS-3, ADOS-2, and Conners percentiles and turn evaluation results into actionable school IEP and home accommodations.</description>
+    </item>
+    <item>
+      <title>ADOS-2 Test vs. CARS-2: Autism Testing Comparison &amp; Parent Prep</title>
+      <link>https://www.rabbiapsychologist.com/compare/ados-2-vs-cars-2-autism-assessment/</link>
+      <guid>https://www.rabbiapsychologist.com/compare/ados-2-vs-cars-2-autism-assessment/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Clinical comparison of ADOS-2 testing and CARS-2, hospital report acceptance, modules, and how to prepare while on an assessment waitlist.</description>
+    </item>
+    <item>
+      <title>Inattentive ADHD vs. Auditory Processing Disorder (APD)</title>
+      <link>https://www.rabbiapsychologist.com/compare/inattentive-adhd-vs-auditory-processing-disorder/</link>
+      <guid>https://www.rabbiapsychologist.com/compare/inattentive-adhd-vs-auditory-processing-disorder/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Clinical breakdown of auditory processing challenges versus inattentive ADHD working memory and school classroom accommodations.</description>
+    </item>
+    <item>
+      <title>Child Behaves at School, Melts Down at Home: Restraint Collapse</title>
+      <link>https://www.rabbiapsychologist.com/blog/child-behaves-at-school-but-not-at-home/</link>
+      <guid>https://www.rabbiapsychologist.com/blog/child-behaves-at-school-but-not-at-home/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Why masking in class leads to explosive after-school restraint collapse and the 5-step decompression routine that restores calm.</description>
+    </item>
+    <item>
+      <title>Selective Mutism vs. Shyness: Why Children Freeze at School</title>
+      <link>https://www.rabbiapsychologist.com/blog/selective-mutism-vs-shyness-when-child-freezes/</link>
+      <guid>https://www.rabbiapsychologist.com/blog/selective-mutism-vs-shyness-when-child-freezes/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+      <description>How to tell the neurological freeze response of Selective Mutism from temperamental shyness, plus zero-pressure classroom steps.</description>
     </item>
   </channel>
 </rss>

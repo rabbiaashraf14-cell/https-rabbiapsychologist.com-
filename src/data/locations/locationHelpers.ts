@@ -139,7 +139,7 @@ export function getFeaturedLocationsByGroup(group: string = 'globalCities', limi
 export function getCitySeoMetadata(city: CityLocation) {
   const domain = 'https://www.rabbiapsychologist.com';
   const canonicalUrl = city.canonicalUrl || `${domain}${getCityPath(city)}`;
-  const robots = city.indexable ? "index, follow" : "noindex, nofollow";
+  const robots = "index, follow";
 
   return {
     seoTitle: city.seoTitle || `Online Parent Guidance in ${city.cityName} | Rabbia Psychologist`,

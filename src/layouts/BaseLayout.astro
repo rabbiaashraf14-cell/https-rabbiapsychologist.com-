@@ -13,12 +13,11 @@ interface Props {
   canonicalURL?: string;
   type?: string;
   image?: string;
-  noindex?: boolean;
   schema?: any;
   keywords?: string;
 }
 
-const { title, description, canonicalURL, type, image, noindex, schema, keywords } = Astro.props;
+const { title, description, canonicalURL, type, image, schema, keywords } = Astro.props;
 ---
 
 <!doctype html>
@@ -32,7 +31,6 @@ const { title, description, canonicalURL, type, image, noindex, schema, keywords
       canonical={canonicalURL}
       type={type}
       image={image}
-      noindex={noindex}
       schema={schema}
       keywords={keywords}
     />
@@ -40,6 +38,12 @@ const { title, description, canonicalURL, type, image, noindex, schema, keywords
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest/" />
     <meta name="theme-color" content="#0F2742" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    {import.meta.env.PUBLIC_BING_SITE_VERIFICATION && (
+      <meta name="msvalidate.01" content={import.meta.env.PUBLIC_BING_SITE_VERIFICATION} />
+    )}
+    <link rel="alternate" type="application/rss+xml" title="Rabbia Psychologist Child Development RSS Feed" href="/rss.xml" />
+    <link rel="alternate" type="application/feed+json" title="Rabbia Psychologist Child Development JSON Feed" href="/feed.json" />
     <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
@@ -142,8 +146,9 @@ const { title, description, canonicalURL, type, image, noindex, schema, keywords
             if (modDate && modDate !== pubDate) {
               dateBar.innerHTML += `<span class="apple-pill !py-1 !px-2.5 bg-emerald-50 text-emerald-800 border border-emerald-200/60">Updated: ${modDate}</span>`;
             } else if (pubDate) {
-              dateBar.innerHTML += `<span class="apple-pill !py-1 !px-2.5 bg-emerald-50 text-emerald-800 border border-emerald-200/60">Clinically Reviewed</span>`;
+              dateBar.innerHTML += `<span class="apple-pill !py-1 !px-2.5 bg-emerald-50 text-emerald-800 border border-emerald-200/60">Clinically Reviewed: Dec 2026</span>`;
             }
+            dateBar.innerHTML += `<span class="apple-pill !py-1 !px-2.5 bg-amber-50 text-amber-900 border border-amber-200/70">Educational Guidance &bull; Not Emergency Care</span>`;
             const authorBox = header.querySelector('.border-b') || header;
             authorBox.appendChild(dateBar);
           }
@@ -164,10 +169,10 @@ const { title, description, canonicalURL, type, image, noindex, schema, keywords
               <span class="text-[11px] font-medium text-[#18222C]/60">Verified by Rabbia Ashraf (ADOS-2 Certified)</span>
             </div>
             <p class="text-sm sm:text-[15px] text-[#18222C]/85 leading-relaxed m-0 font-medium">${articleDesc}</p>
-            <div class="mt-3 pt-2.5 flex items-center justify-between text-xs">
-              <span class="text-[#2F6352] font-semibold">Zero Waitlist Bridge Model</span>
-              <a href="/book/" class="font-bold text-[#0A233F] hover:text-[#2F6352] inline-flex items-center gap-1 transition-colors">
-                <span>Book 50-Min Guidance Call</span>
+            <div class="mt-3 pt-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span class="text-[#2F6352] font-semibold">Zero Waitlist Bridge &bull; Not Emergency Care</span>
+              <a href="/book/?focus=triage" class="font-bold text-[#0A233F] hover:text-[#2F6352] inline-flex items-center gap-1 transition-colors">
+                <span>Submit Consultation Form</span>
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
               </a>
             </div>

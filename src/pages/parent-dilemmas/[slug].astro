@@ -28,8 +28,8 @@ const breadcrumbs = [
 const qaSchema = {
   "@context": "https://schema.org",
   "@type": "QAPage",
-  "dateModified": "2026-11-29",
-  "lastReviewed": "2026-11-29",
+  "dateModified": "2026-12-06",
+  "lastReviewed": "2026-12-06",
   "mainEntity": {
     "@type": "Question",
     "name": item.title,
@@ -87,14 +87,23 @@ const qaSchema = {
       </h1>
 
       <!-- Clinician Byline -->
-      <div class="flex items-center gap-4 py-4 border-y border-gray-200 text-sm text-slate-600">
-        <div class="w-10 h-10 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-base shrink-0 shadow-xs">
-          RA
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-gray-200 text-sm text-slate-600">
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-base shrink-0 shadow-xs">
+            RA
+          </div>
+          <div>
+            <div class="font-bold text-brand-navy">Rabbia Ashraf, MSc, M.Phil</div>
+            <div class="text-slate-600">Clinical Psychologist &bull; Certified ADOS-2 Practitioner &bull; Pediatric Neurodevelopment</div>
+          </div>
         </div>
-        <div>
-          <div class="font-bold text-brand-navy">Rabbia Ashraf, MSc, M.Phil</div>
-          <div class="text-slate-600">Clinical Psychologist &bull; Certified ADOS-2 Practitioner &bull; Pediatric Neurodevelopment</div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">Reviewed Dec 2026</span>
+          <span class="px-2.5 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200 font-semibold">Not Emergency Care</span>
         </div>
+      </div>
+      <div class="mt-4 text-xs sm:text-sm text-amber-950 bg-amber-50 border border-amber-200 rounded-2xl p-4 leading-relaxed">
+        <strong>Educational Perspective &amp; Clinical Protection Notice:</strong> This breakdown offers an educational overview of developmental neuroscience and home regulation patterns. It is <strong>not individual psychotherapy, formal medical diagnosis, or emergency care</strong>. Every child’s history, medical context, and sensory profile differ—meaning <strong>a brief developmental history and at least an initial 50-minute parent consultation session</strong> are needed before personalized support recommendations can be safely tailored to your family.
       </div>
     </header>
 
@@ -146,7 +155,15 @@ const qaSchema = {
         </p>
       </div>
 
-      <div class="space-y-6">
+        <!-- Brief History & Initial Session Protection Box -->
+        <div class="bg-white/95 rounded-2xl p-5 border border-blue-200 shadow-2xs mb-8">
+          <div class="font-bold text-brand-navy text-sm sm:text-base mb-1">Protective Clinical Boundary Before Personalizing Any Strategy</div>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed m-0">
+            Generic scripts never substitute for context: because breath-holding history, sleep disorders, auditory processing, sensory pain, or school stress all overlap, an initial <strong>50-minute educational parent consultation plus brief developmental history review</strong> is recommended before committing to intensive changes.
+          </p>
+        </div>
+
+        <div class="space-y-6">
         {item.actionableProtocolTonight.map(step => (
           <div class="bg-white rounded-2xl p-6 border border-blue-100 shadow-xs">
             <div class="flex items-center gap-3 mb-3">
@@ -235,18 +252,21 @@ const qaSchema = {
       </p>
       <div class="flex flex-wrap justify-center gap-4">
         <a 
-          href="/book/"
+          href="/book/?focus=triage"
           class="min-h-[48px] inline-flex items-center justify-center px-6 py-3 rounded-xl bg-brand-gold text-brand-navy font-bold hover:bg-yellow-400 transition-all shadow-md text-base"
         >
-          Book 1-on-1 Clinical Session &rarr;
+          Submit Consultation Form &rarr;
         </a>
         <a 
-          href="https://wa.me/923364114002"
+          href="/contact/#contact-form"
           class="min-h-[48px] px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold transition-all border border-white/20 text-base inline-flex items-center gap-2"
         >
-          WhatsApp Direct Inquiry
+          Send Enquiry Form
         </a>
       </div>
+      <p class="text-xs sm:text-sm text-blue-100/90 mt-5 mb-0">
+        Scheduled parent consultation only &mdash; <strong>not for emergencies</strong>. Professional &amp; scheduling WhatsApp desk: +92 336 4114002.
+      </p>
     </footer>
   </article>
 </BaseLayout>

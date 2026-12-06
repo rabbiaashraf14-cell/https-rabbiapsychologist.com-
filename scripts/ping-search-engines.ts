@@ -52,15 +52,9 @@ async function pingSearchEngines() {
     console.log('ℹ️ IndexNow ping network note:', err.message);
   }
 
-  // 2. Ping Google sitemap
-  try {
-    console.log('\n📡 Pinging Google Sitemap crawler...');
-    const googlePingUrl = `https://www.google.com/ping?sitemap=https://${host}/sitemap.xml`;
-    const gResponse = await fetch(googlePingUrl);
-    console.log(`✅ Google sitemap ping response status: ${gResponse.status}`);
-  } catch (err: any) {
-    console.log('ℹ️ Google ping status note:', err.message);
-  }
+  // 2. Microsoft Bing & Copilot Sitemap Verification Note
+  console.log('\nℹ️ Google retired its unauthenticated /ping?sitemap endpoint; Google discovers updates via Search Console & sitemap.xml.');
+  console.log(`ℹ️ Verify Bingbot & Copilot indexing via Microsoft Bing Webmaster Tools using https://${host}/sitemap.xml and IndexNow.`);
 
   console.log('\n====================================================');
   console.log('🎯 NEXT STEPS IN GOOGLE SEARCH CONSOLE:');
