@@ -1,0 +1,58 @@
+{
+  "company": {
+    "name": "Your Company Name",
+    "legalName": "Your Company (Private) Limited",
+    "tagline": "YOUR INDUSTRY LEADER",
+    "website": "https://yourcompany.com",
+    "contactEmail": "hello@yourcompany.com"
+  },
+  "browser": {
+    "channel": "chrome",
+    "headless": false,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "profileDir": "./profiles/chrome_session",
+    "localProfileDir": "./profiles/chrome_session",
+    "fallbackUserProfileDir": ".chrome-social-agent"
+  },
+  "platforms": {
+    "twitter": {
+      "enabled": true,
+      "username": "your_twitter_handle",
+      "composeUrl": "https://x.com/compose/post",
+      "profileUrl": "https://x.com/your_twitter_handle"
+    },
+    "linkedin": {
+      "enabled": true,
+      "companyId": "YOUR_LINKEDIN_COMPANY_NUMERIC_ID",
+      "adminPostsUrl": "https://www.linkedin.com/company/YOUR_LINKEDIN_COMPANY_NUMERIC_ID/admin/page-posts/",
+      "feedUrl": "https://www.linkedin.com/feed/"
+    },
+    "pinterest": {
+      "enabled": true,
+      "username": "your_pinterest_handle",
+      "creationUrl": "https://www.pinterest.com/pin-creation-tool/",
+      "profileUrl": "https://www.pinterest.com/your_pinterest_handle/",
+      "defaultBoard": "General"
+    },
+    "instagram": {
+      "enabled": true,
+      "mode": "handoff",
+      "handoffDir": "./instagram_handoff",
+      "driveFolderName": "Instagram Reels Ready",
+      "driveFolderId": "",
+      "autoUploadToDrive": true,
+      "username": "your_instagram_handle",
+      "homeUrl": "https://www.instagram.com/",
+      "profileUrl": "https://www.instagram.com/your_instagram_handle/"
+    }
+  },
+  "timeouts": {
+    "navigationMs": 45000,
+    "elementWaitMs": 15000,
+    "uploadProcessingMs": 6000,
+    "postSubmissionMs": 10000
+  }
+}

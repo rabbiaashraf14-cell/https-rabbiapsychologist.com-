@@ -1,0 +1,65 @@
+# Instagram Reel Posting Guide
+
+- **Campaign:** Decoding Distraction — 15s UMT Happiness Center Webinar Recap Reel
+- **Campaign ID:** campaign_decoding_distraction_reel
+- **Target Account:** @child_psychologist_rabbia
+- **Target Google Drive Folder:** Instagram Reels Ready/campaign_decoding_distraction_reel
+- **Media Files Included:** Decoding_Distraction_Reel_15s_Silent.mp4
+
+---
+
+## 1. Full Caption (Ready to Copy & Paste)
+```
+Why is it so hard to focus? 🧠✨
+
+Sharing highlights from our UMT School of Professional Psychology (SPP) — Happiness Center webinar on “Decoding Distraction: Understanding Inattention and Impulsivity in University Students” (13 November 2026).
+
+Together with co-panelist Dr. Nelofar Rauf (Quaid-i-Azam University) and Moderator Muhammad Ali Jawad, we explored:
+• Why executive dysregulation is often mislabeled as laziness
+• How inattention and impulsivity show up in adolescents and university students
+• Evidence-based strategies for focus, regulation, and academic resilience
+
+Thank you to the UMT SPP Happiness Center and Organizer Dr. Hina Javed Rana for hosting this meaningful discussion!
+
+📌 Save & share this recap with students, parents, and educators.
+🌐 Clinical assessments & consultations: https://www.rabbiapsychologist.com
+📩 psychologistrabbia@gmail.com
+
+#DecodingDistraction #UMTHappinessCenter #AdolescentADHD #StudentMentalHealth #Inattention #Impulsivity #ClinicalPsychology #ExecutiveFunctioning #Neurodiversity #RabbiaAshraf #TheBehaviorArchitect #RabbiaPsychologist
+```
+
+## 2. Caption Text Only (Without Hashtag Block)
+```
+Why is it so hard to focus? 🧠✨
+
+Sharing highlights from our UMT School of Professional Psychology (SPP) — Happiness Center webinar on “Decoding Distraction: Understanding Inattention and Impulsivity in University Students” (13 November 2026).
+
+Together with co-panelist Dr. Nelofar Rauf (Quaid-i-Azam University) and Moderator Muhammad Ali Jawad, we explored:
+• Why executive dysregulation is often mislabeled as laziness
+• How inattention and impulsivity show up in adolescents and university students
+• Evidence-based strategies for focus, regulation, and academic resilience
+
+Thank you to the UMT SPP Happiness Center and Organizer Dr. Hina Javed Rana for hosting this meaningful discussion!
+
+📌 Save & share this recap with students, parents, and educators.
+🌐 Clinical assessments & consultations: https://www.rabbiapsychologist.com
+📩 psychologistrabbia@gmail.com
+```
+
+## 3. Hashtags Only
+```
+#DecodingDistraction #UMTHappinessCenter #AdolescentADHD #StudentMentalHealth #Inattention #Impulsivity #ClinicalPsychology #ExecutiveFunctioning #Neurodiversity #RabbiaAshraf #TheBehaviorArchitect #RabbiaPsychologist
+```
+
+## 4. Recommended Instagram Settings & Checklist
+- **Format:** Reel (9:16 Vertical (1080x1920))
+- **Audio / Music:** Tap Audio -> Search & pick a Trending Song (keep song volume ~15-30% if video already has voice/music, or 100% if silent Reel)
+- **Cover Image / Frame:** Select the clearest title/hook frame, then tap "Profile Grid" to center the text inside the square preview
+- **Share to Feed:** ON (Also share to Feed so it appears on your main profile grid)
+- **Add Topics (Reels):** Parenting, Mental Health, Child Development / Education (pick up to 3)
+- **Location:** Optional (Leave blank for global reach, or set Lahore, Pakistan)
+- **Audience:** Everyone (Public)
+- **Alt Text (Advanced Settings -> Accessibility):** Clinical child psychology educational graphic/video by Rabbia Ashraf, The Behavior Architect.
+- **Captions / Closed Captions:** Auto-generated captions ON if spoken audio; OFF if music-only
+- **Paid Partnership / AI Info Labels:** OFF (Organic educational content)
+- **High-Quality Uploads (Settings -> Data usage):** Keep "Upload at highest quality" ON

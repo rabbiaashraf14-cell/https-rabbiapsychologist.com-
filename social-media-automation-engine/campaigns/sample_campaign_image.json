@@ -1,0 +1,26 @@
+{
+  "id": "sample_image_campaign",
+  "name": "Sample Infographic Campaign Template",
+  "platforms": ["twitter", "linkedin", "pinterest", "instagram"],
+  "content": {
+    "twitter": {
+      "copy": "Replace this with your concise tweet copy. Include strong value proposition and call to action.\n\nLearn more:\nhttps://yourcompany.com\n\n#Business #Growth ",
+      "media": "./assets/sample_infographic.png"
+    },
+    "linkedin": {
+      "copy": "Replace this with your long form thought leadership post for LinkedIn.\n\nHighlight industry challenges, practical solutions, and key business outcomes:\n\n• Point 1: Operational efficiency\n• Point 2: Cost reduction\n• Point 3: Seamless deployment\n\nVisit our portal to learn more:\nhttps://yourcompany.com\n\n#Enterprise #Leadership #Innovation",
+      "media": "./assets/sample_infographic.png"
+    },
+    "pinterest": {
+      "title": "Your Engaging Pin Title | Key Industry Topic",
+      "description": "Enter a detailed description optimized with high value search keywords for your target audience. Visit yourcompany.com for complete details.",
+      "link": "https://yourcompany.com",
+      "media": "./assets/sample_infographic.png",
+      "board": "General"
+    },
+    "instagram": {
+      "caption": "Your compelling Instagram caption goes here.\n\nExplain the story behind the infographic and provide actionable insights.\n\nLink in bio or visit:\nyourcompany.com\n\n#Business #Marketing #Design #Strategy",
+      "media": "./assets/sample_infographic.png"
+    }
+  }
+}

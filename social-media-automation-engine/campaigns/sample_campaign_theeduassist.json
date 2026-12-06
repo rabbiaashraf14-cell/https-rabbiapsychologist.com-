@@ -1,0 +1,26 @@
+{
+  "id": "campaign_flagship_compliance",
+  "name": "Industrial Safety and Compliance Microlearning Campaign",
+  "platforms": ["twitter", "linkedin", "pinterest", "instagram"],
+  "content": {
+    "twitter": {
+      "copy": "Why 120 slide safety decks provide zero legal defense during an OSHA audit:\n\nTheEduAssist builds turnkey 3m mobile safety microlearning with 5s offline QR gate passes and 1 click audit logs in 14 days.\n\nSimulate:\nhttps://theeduassist.com\n\n#SafetyFirst #WorkplaceSafety ",
+      "media": "./assets/sample_infographic.png"
+    },
+    "linkedin": {
+      "copy": "Why 120 slide safety decks fail legal inspection after an industrial incident:\n\nIndustrial operators spend thousands of hours each year herding shift crews into job trailers for mandatory compliance refreshers.\n\nYet when OSHA, MSHA, or provincial safety regulators investigate after an incident, passive attendance on slide decks provides zero legal defense.\n\nAuditors do not ask if workers watched a slide. They inspect verified comprehension, timestamped mastery, and practical field application.\n\nAs an enterprise eLearning design agency, TheEduAssist transforms dense safety manuals into high impact mobile microlearning:\n\n• Turnkey Mobile Modules: 3 minute interactive hazard recognition scenarios completed on ruggedized phones during morning tailgate briefings.\n• Instant Gate Clearance: 5 second offline QR verification passes for replacement subcontractors before they enter active facilities.\n• Digital Compliance Logs: 1 click audit exports satisfying Section 10 of the Alberta OHS Act, MSHA Form 5000 23, and OSHA 1910 standards.\n• Cut Lost Production Time: Save 42 minutes per worker per cycle while eliminating expensive third party classroom trainers.\n\nYour internal safety team provides the raw manuals. We deliver your complete, branded digital safety gateway ready for deployment in under 14 days.\n\nExplore our interactive verification simulator and supervisor ROI calculator:\nhttps://theeduassist.com\n\nDirect corporate inquiries: info@theeduassist.com\n\n#WorkplaceSafety #IndustrialSafety #MineSafety #PlantOperations #SafetyFirst #ContractorSafety #OHSAlberta #CorporateCompliance #TheEduAssist #ELearningAgency",
+      "media": "./assets/sample_infographic.png"
+    },
+    "pinterest": {
+      "title": "Why 120 Slide Safety Decks Fail Audits | Mobile Safety Microlearning",
+      "description": "Why passive compliance decks provide zero legal defense during industrial inspections. TheEduAssist transforms dense standard operating manuals into 3 minute mobile microlearning with 5 second offline QR gate verification passes and 1 click audit logs in under 14 days. Explore our live simulator at theeduassist.com. Contact info@theeduassist.com.",
+      "link": "https://theeduassist.com",
+      "media": "./assets/sample_infographic.png",
+      "board": "E-Learning Solutions"
+    },
+    "instagram": {
+      "caption": "Why 120 slide compliance decks cause workplace incidents:\n\nIndustrial operators waste hundreds of hours herding crews into trailers for annual compliance slides.\n\nYet when an incident occurs, passive slide clicks provide zero legal defense.\n\nTheEduAssist solves this field bottleneck:\n⚡ 3 Minute Microlearning: Interactive hazard spotting modules completed on shift phones.\n⚡ 5 Second Gate Clearance: Instant offline QR passes for incoming trades.\n⚡ Audit Proof Logs: Automated compliance exports satisfying Section 10 Alberta OHS.\n\nCut training delivery time by 93% without losing a single compliance point.\n\nTest the interactive simulator via the link in our bio or visit:\ntheeduassist.com\n\nContact: info@theeduassist.com\n\n#WorkplaceSafety #IndustrialSafety #MineSafety #PlantOperations #SafetyFirst #ContractorSafety #OHSAlberta #CorporateCompliance #TheEduAssist #ELearningAgency",
+      "media": "./assets/sample_infographic.png"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "company": {
+    "name": "Rabbia Psychologist Child Development Services",
+    "legalName": "Rabbia Ashraf - The Behavior Architect | Consultant Clinical Psychologist",
+    "tagline": "The Behavior Architect | Child Neurodevelopment, ADHD & Parent Guidance at Home",
+    "website": "https://www.rabbiapsychologist.com",
+    "contactEmail": "psychologistrabbia@gmail.com"
+  },
+  "browser": {
+    "channel": "chrome",
+    "headless": true,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "profileDir": "AUTO",
+    "localProfileDir": "./profiles/chrome_session",
+    "fallbackUserProfileDir": ".chrome-social-agent"
+  },
+  "platforms": {
+    "twitter": {
+      "enabled": true,
+      "username": "rabbiapsychologist",
+      "composeUrl": "https://x.com/compose/post",
+      "profileUrl": "https://x.com/home"
+    },
+    "linkedin": {
+      "enabled": true,
+      "companyId": "",
+      "adminPostsUrl": "",
+      "feedUrl": "https://www.linkedin.com/feed/"
+    },
+    "pinterest": {
+      "enabled": true,
+      "username": "rabbiapsychologist",
+      "creationUrl": "https://www.pinterest.com/pin-creation-tool/",
+      "profileUrl": "https://www.pinterest.com/",
+      "defaultBoard": "Child Development & ADHD Support"
+    },
+    "instagram": {
+      "enabled": true,
+      "mode": "handoff",
+      "handoffDir": "./instagram_handoff",
+      "driveFolderName": "Instagram Reels Ready",
+      "driveFolderId": "1iKcLjEEWDvmkBH__GjOXa0hyKm-4KILB",
+      "autoUploadToDrive": true,
+      "username": "child_psychologist_rabbia",
+      "homeUrl": "https://www.instagram.com/",
+      "profileUrl": "https://www.instagram.com/child_psychologist_rabbia/"
+    }
+  },
+  "timeouts": {
+    "navigationMs": 45000,
+    "elementWaitMs": 45000,
+    "uploadProcessingMs": 8000,
+    "postSubmissionMs": 15000
+  }
+}

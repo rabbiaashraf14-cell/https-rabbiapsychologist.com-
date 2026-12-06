@@ -1,0 +1,15 @@
+{
+  "id": "sample_text_only_campaign",
+  "name": "Sample Text Only Social Campaign",
+  "platforms": ["twitter", "linkedin"],
+  "content": {
+    "twitter": {
+      "copy": "Quick operational tip for enterprise leaders:\n\nIf your compliance refreshers take more than 5 minutes to complete on shift, your frontline workers are not absorbing the material.\n\nMicrolearning delivers 3x higher retention in a fraction of the time.\n\n#Leadership #Operations ",
+      "media": null
+    },
+    "linkedin": {
+      "copy": "Quick operational observation from working with industrial safety teams:\n\nIf your mandatory compliance refreshers require pulling frontline workers into trailers for 45 minute video sessions, your operational downtime is costing you more than the training itself.\n\nWhen training is split into 3 minute mobile microlearning modules completed directly before shift starts:\n\n1. Comprehension rates increase significantly\n2. Shift disruption drops to zero\n3. Regulators receive timestamped audit proof with verified mastery\n\nWhat format does your organization use for recurring safety updates?\n\n#WorkplaceSafety #Compliance #FrontlineOperations #EnterpriseLearning",
+      "media": null
+    }
+  }
+}

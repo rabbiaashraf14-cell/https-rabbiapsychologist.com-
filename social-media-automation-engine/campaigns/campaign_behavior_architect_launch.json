@@ -1,0 +1,23 @@
+{
+  "id": "campaign_behavior_architect_launch",
+  "name": "Personal Brand Launch: The Behavior Architect Manifesto",
+  "platforms": [
+    "linkedin",
+    "twitter",
+    "instagram"
+  ],
+  "content": {
+    "linkedin": {
+      "copy": "In pediatric therapy, we often try to \"fix\" the child.\n\nAfter 7+ years in hospital clinics and international telehealth consultations, here is the truth:\n\nYou don't fix a child. You architect their environment.\n\nThat is why I work as The Behavior Architect.\n\nWhen a child with Autism, ADHD, or sensory processing challenges experiences meltdowns, emotional dysregulation, or task paralysis—it is rarely willful defiance.\n\nIt is an engineering failure of their immediate environment:\n• Sensory loads exceeding nervous system capacity\n• Working memory buffers flooded by verbal commands\n• Unscaffolded transitions that feel like free-falls\n\nTraditional therapy often forces a dysregulated child to sit in front of a webcam or a clinician for 45 minutes once a week. But true behavioral transformation doesn't happen in that isolated 45 minutes.\n\nIt happens at 7:30 AM when you're getting shoes on.\nIt happens at 3:30 PM when they collapse after masking all day.\nIt happens at 8:00 PM during the bedtime battle.\n\nAs The Behavior Architect, my clinical philosophy is simple:\n\n1. Zero Child Webcam Stress: We stop forcing overstimulated children into artificial video therapy.\n2. Parent-Led Scaffolding: We empower parents—the true emotional anchor—with clinical tools, visual architectures, and regulation blueprints.\n3. Diagnostic Precision: Demystifying complex assessment reports (ADOS-2, ADHD evaluations) into practical daily playbooks.\n\nWhen you redesign the architecture around a child, the behavior follows naturally.\n\nWhat is the single hardest daily transition in your household right now?\n\n🌐 Clinical Consultations & Evidence-Based Parent Guides: https://www.rabbiapsychologist.com\n📩 Direct inquiries: psychologistrabbia@gmail.com\n\n#TheBehaviorArchitect #ChildPsychology #AutismSupport #ADHDCoaching #ExecutiveFunctioning #ParentGuidance #Neurodiversity #BehaviorTherapy #ADOS2 #RabbiaPsychologist",
+      "media": "./assets/rabbia_ashraf_profile.png"
+    },
+    "twitter": {
+      "copy": "You don't \"fix\" a neurodivergent child. You architect their environment.\n\nSensory loads, visual sequencing, and nervous system safety.\n\nWhen you redesign the architecture, the behavior follows.\n\nhttps://www.rabbiapsychologist.com\n\n#TheBehaviorArchitect #ADHD #Autism",
+      "media": "./assets/rabbia_ashraf_profile.png"
+    },
+    "instagram": {
+      "caption": "Why I practice as \"The Behavior Architect\" 🏛️🧠\n\nWhen a child with Autism or ADHD experiences meltdowns, emotional dysregulation, or shutdown, it's rarely intentional defiance.\n\nIt is an engineering collapse between nervous system capacity and environmental demands.\n\nInstead of stressing children with artificial webcam appointments, we architect:\n✨ Predictable visual routines\n✨ Sensory decompression zones\n✨ Regulated parent-led responses\n\nWhen the architecture changes, the child thrives.\n\nExplore our specialist parent consultations and free clinical guides at the link in bio:\nrabbiapsychologist.com\n\n#TheBehaviorArchitect #ChildPsychology #ADHDSupport #AutismParenting #BehaviorTherapy #RabbiaPsychologist",
+      "media": "./assets/rabbia_ashraf_profile.png"
+    }
+  }
+}

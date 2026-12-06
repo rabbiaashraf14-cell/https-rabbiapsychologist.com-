@@ -1,0 +1,22 @@
+{
+  "id": "sample_gif_campaign",
+  "name": "Sample Animated GIF Campaign Template",
+  "platforms": ["twitter", "linkedin", "pinterest"],
+  "content": {
+    "twitter": {
+      "copy": "SaaS founders admit 60% of month 2 churn happens because onboarding is a 50 page text wiki nobody reads.\n\nInteractive sandboxes cut time to value to 48 hours.\n\nExplore:\nhttps://yourcompany.com\n\n#SaaS #CustomerSuccess ",
+      "media": "./assets/sample_animation.gif"
+    },
+    "linkedin": {
+      "copy": "Why B2B startups quietly lose customers in month two:\n\nExit interviews show the root cause is rarely software bugs or missing features. It is onboarding friction.\n\nWhen a newly closed account receives a 50 page text manual and an unedited webinar, operators freeze.\n\nModern interactive sandboxes let users practice safely and achieve activation within 48 hours.\n\nRead our complete analysis:\nhttps://yourcompany.com\n\n#CustomerOnboarding #ProductGrowth #SaaS",
+      "media": "./assets/sample_animation.gif"
+    },
+    "pinterest": {
+      "title": "How SaaS Teams Cut Churn with Interactive Guided Sandboxes",
+      "description": "Discover how simulated software environments eliminate user drop off and boost Day 30 retention to 85 percent. Explore our live interactive simulator at yourcompany.com.",
+      "link": "https://yourcompany.com",
+      "media": "./assets/sample_animation.gif",
+      "board": "General"
+    }
+  }
+}

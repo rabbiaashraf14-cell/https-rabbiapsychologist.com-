@@ -1,0 +1,33 @@
+{
+  "id": "campaign_parental_guidance",
+  "name": "Why Parental Guidance Matters for Child Development (Platform-Tailored Campaign)",
+  "platforms": [
+    "instagram",
+    "pinterest",
+    "linkedin"
+  ],
+  "content": {
+    "instagram": {
+      "caption": "Why does parental guidance matter so deeply for your child’s brain development? 🧠🌱\n\nIt isn’t about strict control or demanding perfection. In pediatric psychology, parental guidance is the daily emotional scaffolding your child borrows until their own brain is ready to carry it.\n\n✨ Slide 1: Why your guidance wires focus & safety\n✨ Slide 2: You are their external brain (prefrontal cortex support)\n✨ Slide 3: Co-regulation comes before self-regulation\n✨ Slide 4: Predictable boundaries act like a lighthouse for ADHD & Autistic kids\n✨ Slide 5: Presence over perfection 💛\n\n📌 Save this carousel for the tough parenting days when you feel unsure if your patience is making a difference—it is.\n💬 Question for parents: Which part of guiding your child feels hardest right now (routines, emotional meltdowns, or transitions)? Share below!\n\nLooking for 1-on-1 clinical parent guidance for Autism, ADHD, or behavioral challenges? Book a consultation via the link in bio or visit:\n🌐 https://www.rabbiapsychologist.com\n📩 psychologistrabbia@gmail.com\n\n#ChildDevelopment #ParentalGuidance #ChildPsychology #NeurodivergentParenting #ADHDParenting #AutismSupport #GentleParenting #CoRegulation #TheBehaviorArchitect #RabbiaPsychologist",
+      "media": [
+        "./assets/parental_guidance_ig_carousel/ig_guidance_slide_1.png",
+        "./assets/parental_guidance_ig_carousel/ig_guidance_slide_2.png",
+        "./assets/parental_guidance_ig_carousel/ig_guidance_slide_3.png",
+        "./assets/parental_guidance_ig_carousel/ig_guidance_slide_4.png",
+        "./assets/parental_guidance_ig_carousel/ig_guidance_slide_5.png"
+      ]
+    },
+    "pinterest": {
+      "title": "4 Reasons Parental Guidance Is Crucial for Child Brain Development",
+      "description": "Save this parent cheat sheet! Discover how parental guidance wires executive functioning, teaches nervous system co-regulation, reduces anxiety in ADHD & Autistic children through predictable boundaries, and builds lifelong confidence. Evidence-based child development guidance by Rabbia Ashraf, Consultant Clinical Child Psychologist (MS, ADOS-2). Read more at rabbiapsychologist.com.",
+      "link": "https://www.rabbiapsychologist.com",
+      "board": "Child Development & ADHD Support",
+      "media": "./assets/pinterest_parental_guidance_pin.png"
+    },
+    "linkedin": {
+      "author": "personal",
+      "copy": "In pediatric neuropsychology, parental guidance is often mistaken for behavioral micromanagement or strict discipline.\n\nIn reality, attentive parental guidance is a biological necessity—serving as the external neurodevelopmental scaffold a child’s brain relies on while maturing.\n\nHere is why structured caregiver mentorship transforms developmental trajectories:\n\n1️⃣ External Executive Proxy:\nThe prefrontal cortex—responsible for impulse control, working memory, and planning—does not fully mature until a person’s mid-20s. Guided routines act as an external organizer until neural myelination catches up.\n\n2️⃣ HPA-Axis Stress Buffering:\nUnassisted distress floods developing neural circuits with cortisol. Calm adult co-regulation actively buffers stress hormones and trains the vagus nerve to recover to baseline safety.\n\n3️⃣ Affect Labeling & Emotional Literacy:\nNaming sensory and emotional states calmly connects left-hemisphere language networks to right-hemisphere arousal, reducing reactive behaviors.\n\n4️⃣ Neurodiversity-Affirming Predictability:\nFor children with ADHD or Autism, clear, loving boundaries and visual scaffolding reduce cognitive ambiguity—preserving energy for classroom learning and social connection.\n\nChildren do not outgrow the need for guidance; effective scaffolding simply evolves from hands-on co-regulation in early childhood to collaborative autonomy in adolescence.\n\n🌐 Clinical consultations & parent frameworks: https://www.rabbiapsychologist.com\n📩 psychologistrabbia@gmail.com\n\n#ChildDevelopment #PediatricPsychology #Neurodiversity #ExecutiveFunctioning #ParentalGuidance #ADHD #AutismSupport #DevelopmentalPsychology #TheBehaviorArchitect #RabbiaPsychologist",
+      "media": "./assets/linkedin_parental_guidance_square.png"
+    }
+  }
+}

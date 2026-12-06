@@ -1,0 +1,53 @@
+{
+  "company": {
+    "name": "TheEduAssist",
+    "legalName": "TheEduAssist (Private) Limited",
+    "tagline": "E-LEARNING AGENCY",
+    "website": "https://theeduassist.com",
+    "contactEmail": "info@theeduassist.com"
+  },
+  "browser": {
+    "channel": "chrome",
+    "headless": false,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "profileDir": "AUTO",
+    "localProfileDir": "./profiles/chrome_session",
+    "fallbackUserProfileDir": ".chrome-social-agent"
+  },
+  "platforms": {
+    "twitter": {
+      "enabled": true,
+      "username": "theeduassist",
+      "composeUrl": "https://x.com/compose/post",
+      "profileUrl": "https://x.com/theeduassist"
+    },
+    "linkedin": {
+      "enabled": true,
+      "companyId": "106924999",
+      "adminPostsUrl": "https://www.linkedin.com/company/106924999/admin/page-posts/",
+      "feedUrl": "https://www.linkedin.com/feed/"
+    },
+    "pinterest": {
+      "enabled": true,
+      "username": "eduassisttalk",
+      "creationUrl": "https://www.pinterest.com/pin-creation-tool/",
+      "profileUrl": "https://www.pinterest.com/eduassisttalk/",
+      "defaultBoard": "E-Learning Solutions"
+    },
+    "instagram": {
+      "enabled": true,
+      "username": "theeduassist",
+      "homeUrl": "https://www.instagram.com/",
+      "profileUrl": "https://www.instagram.com/theeduassist/"
+    }
+  },
+  "timeouts": {
+    "navigationMs": 45000,
+    "elementWaitMs": 15000,
+    "uploadProcessingMs": 6000,
+    "postSubmissionMs": 10000
+  }
+}

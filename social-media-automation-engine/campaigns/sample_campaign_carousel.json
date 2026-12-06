@@ -1,0 +1,31 @@
+{
+  "id": "sample_carousel_campaign",
+  "name": "Sample Multi Slide Carousel Campaign Template",
+  "platforms": ["twitter", "linkedin", "pinterest", "instagram"],
+  "content": {
+    "twitter": {
+      "copy": "High ticket courses fail when creators rely on passive slides and zero practice.\n\nTurn dense slides into interactive scenario simulations that guarantee 85% completion.\n\nExplore:\nhttps://yourcompany.com\n\n#EdTech #CourseCreation ",
+      "media": "./assets/carousel_slide_1.png"
+    },
+    "linkedin": {
+      "copy": "Why 90% of high ticket online courses fail student completion benchmarks:\n\nMost course creators spend weeks recording endless video lectures.\n\nYet students drop out by module three because passive consumption builds zero practical skill.\n\nBy converting passive content into guided practice sandboxes, completion rates jump from 12% to over 85%.\n\nReview our complete course architecture framework:\nhttps://yourcompany.com\n\n#CourseDesign #ELearning #StudentRetention #HigherEd",
+      "media": "./assets/carousel_slide_1.png"
+    },
+    "pinterest": {
+      "title": "Why Courses Fail | Turn Passive Slides into Interactive Sandboxes",
+      "description": "Discover why 90 percent of online students drop out and how interactive scenario based learning achieves 85 percent completion. Learn more at yourcompany.com.",
+      "link": "https://yourcompany.com",
+      "media": "./assets/carousel_slide_1.png",
+      "board": "General"
+    },
+    "instagram": {
+      "caption": "Swipe left to see why 90% of online courses fail 👉\n\nSlide 1: The passive slide trap\nSlide 2: Student drop off reality\nSlide 3: Interactive scenario simulation\nSlide 4: 85% verified mastery benchmark\n\nStop delivering boring video lectures and build high retention academies.\n\nLink in bio or visit:\nyourcompany.com\n\n#CourseCreation #EdTech #OnlineLearning #CourseDesign #Retention",
+      "media": [
+        "./assets/carousel_slide_1.png",
+        "./assets/carousel_slide_2.png",
+        "./assets/carousel_slide_3.png",
+        "./assets/carousel_slide_4.png"
+      ]
+    }
+  }
+}

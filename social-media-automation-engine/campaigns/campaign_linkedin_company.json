@@ -1,0 +1,14 @@
+{
+  "id": "campaign_linkedin_company",
+  "name": "LinkedIn Company: Clinical Advisory on Evening Dysregulation & Between-Session Care",
+  "platforms": [
+    "linkedin"
+  ],
+  "content": {
+    "linkedin": {
+      "author": "company",
+      "copy": "Clinical Advisory: Managing After-School Sensory Decompensation & Task Initiation in Pediatric Neurodiversity.\n\nIn developmental psychology consultations, one of the most common referral concerns from parents is rapid behavioral deterioration following school dismissal.\n\nFrom a clinical and behavioral perspective, this is not oppositional defiant behavior; it is acute executive fatigue combined with sensory overload.\n\nAt Rabbia Psychologist Child Development Services, we equip families and schools with actionable, between-session scaffolding to stabilize evening routines:\n\nClinical Protocol for Evening Dysregulation:\n\n• Phase 1: Sensory Regulation Over Verbal Processing\nDirect verbal questioning triggers cognitive resistance in an overstimulated nervous system. Replace verbal debriefs with tactile, proprioceptive inputs (deep-pressure seating, weighted lap pads, rhythmic movement).\n\n• Phase 2: Predictable Visual Sequencing\nChildren with executive dysfunction cannot sequence evening tasks verbally. Permanent, visual checklist boards positioned at eye level reduce power struggles and preserve parental working memory.\n\n• Phase 3: Segmented Homework Sprints\nBreak academic assignments into 10-minute focus sprints separated by 3-minute physical movement intervals, rather than demanding continuous 45-minute focus.\n\nComprehensive Clinical Guidance Beyond the Clinic Room:\nConsistent progress does not happen in a 45-minute weekly session—it happens through the structure built at home and in the classroom.\n\nOur practice provides global parent consultations, individualized ADHD/ASD behavioral scaffolding, school IEP collaboration, and comprehensive diagnostic report reviews for families worldwide.\n\nExplore our evidence-based parenting guides, free downloadable routine frameworks, and specialist consultation booking:\nhttps://www.rabbiapsychologist.com\n\nDirect clinical inquiries: psychologistrabbia@gmail.com\n\n#ChildPsychology #ADHDSupport #AutismAssessment #ExecutiveFunctioning #BehaviorSupport #ParentGuidance #SENCO #SpecialEducationalNeeds #ClinicalPsychology #ExpatFamilies #DubaiParents #UKParenting #BetweenSessionCare #RabbiaPsychologist",
+      "media": "./assets/company_brand_white.png"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "campaign_tantrum_vs_meltdown",
+  "name": "Tantrum vs. Sensory Meltdown: Clinical De-escalation Carousel",
+  "platforms": [
+    "instagram",
+    "pinterest",
+    "linkedin"
+  ],
+  "content": {
+    "instagram": {
+      "caption": "They look identical from across the room, but your child's brain is in two completely different universes. 🧠⚡\n\nWhen a child has a Tantrum, their thinking brain is still online. It is goal-driven, needs an audience, and stops when boundaries are held or goals are met.\n\nWhen a child has a Sensory Meltdown, their nervous system has been hijacked by fight-or-flight. There is no goal, no audience needed, and zero conscious control.\n\n💡 The Golden Rule: Disciplining a child during a sensory meltdown only pours gasoline on nervous system panic.\n\nSwipe through the slides for the complete clinical de-escalation cheat sheet! 👉\n\n📌 Save this guide so you have it ready for the next difficult transition.\n💬 Question for parents: Which one does your child experience more often? Let's talk in the comments.\n\nNeed 1-on-1 personalized guidance for your family? Book a specialist consultation via the link in our bio or visit:\nrabbiapsychologist.com\n\nContact: psychologistrabbia@gmail.com\n\n#ChildPsychology #TantrumsVsMeltdowns #SensoryProcessing #AutismParenting #ADHDSupport #GentleParenting #TheBehaviorArchitect #ParentingTips #Neurodiversity #RabbiaPsychologist",
+      "media": [
+        "./assets/carousel_beige_meltdown/beige_carousel_slide_1.png",
+        "./assets/carousel_beige_meltdown/beige_carousel_slide_2.png",
+        "./assets/carousel_beige_meltdown/beige_carousel_slide_3.png",
+        "./assets/carousel_beige_meltdown/beige_carousel_slide_4.png",
+        "./assets/carousel_beige_meltdown/beige_carousel_slide_5.png"
+      ]
+    },
+    "pinterest": {
+      "title": "Tantrum vs. Sensory Meltdown: How to Tell the Difference & What to Do",
+      "description": "They look identical on the surface, but require opposite responses. Discover why sensory meltdowns cannot be disciplined away and how to calm nervous system overload with clinical guidance from Rabbia Ashraf, Consultant Clinical Psychologist. Read full guides at rabbiapsychologist.com.",
+      "link": "https://www.rabbiapsychologist.com",
+      "board": "Child Development & ADHD Support",
+      "media": "./assets/carousel_beige_meltdown/beige_carousel_slide_1.png"
+    },
+    "linkedin": {
+      "author": "personal",
+      "copy": "In pediatric clinical practice, the single most common mistake parents and educators make is treating a sensory meltdown like a behavioral tantrum.\n\nThey look identical on the surface: screaming, tears, flailing, and resistance.\n\nBut neurobiologically, they exist in opposite hemispheres:\n\n1. A Tantrum is Behavioral:\nIt is goal-oriented, requires an audience, and conscious control remains intact. The appropriate intervention is calm, unwavering boundaries and neutral attention.\n\n2. A Meltdown is Neurological:\nThe amygdala has initiated a full fight-or-flight cascade due to sensory overload or cognitive fatigue. There is zero conscious control and no goal. Consequences or lectures during this state only intensify neurochemical panic.\n\nReview the attached clinical response matrix to differentiate between behavioral resistance and neurological overload, and scaffold calmer recoveries.\n\n🌐 Evidence-based parenting frameworks & consultations: https://www.rabbiapsychologist.com\n📩 psychologistrabbia@gmail.com\n\n#ChildPsychology #TheBehaviorArchitect #Neurodiversity #PediatricMentalHealth #ADHD #AutismSupport #PositiveBehaviorSupport #SpecialEducation #RabbiaPsychologist",
+      "media": "./assets/linkedin_tantrum_vs_meltdown_square.png"
+    }
+  }
+}

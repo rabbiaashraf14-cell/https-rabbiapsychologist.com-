@@ -1,0 +1,30 @@
+{
+  "name": "social-media-automation-engine",
+  "version": "1.0.0",
+  "description": "Enterprise automated multi-platform social publisher for Twitter, LinkedIn, Pinterest, and Instagram",
+  "main": "lib/orchestrator.js",
+  "scripts": {
+    "login": "node lib/verify_sessions.js --open",
+    "verify": "node lib/verify_sessions.js",
+    "dispatch": "node lib/orchestrator.js",
+    "dispatch:twitter": "node lib/orchestrator.js --platform twitter",
+    "dispatch:linkedin": "node lib/orchestrator.js --platform linkedin",
+    "dispatch:pinterest": "node lib/orchestrator.js --platform pinterest",
+    "dispatch:instagram": "node lib/orchestrator.js --platform instagram"
+  },
+  "keywords": [
+    "social-media",
+    "automation",
+    "playwright",
+    "twitter",
+    "linkedin",
+    "pinterest",
+    "instagram",
+    "campaign-publisher"
+  ],
+  "author": "TheEduAssist",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}

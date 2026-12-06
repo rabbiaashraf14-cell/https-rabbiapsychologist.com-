@@ -1,0 +1,31 @@
+{
+    "id":  "campaign_adhd_parent_strategies",
+    "name":  "Evidence-Based Executive Function \u0026 ADHD Support Strategies",
+    "platforms":  [
+                      "twitter",
+                      "linkedin",
+                      "pinterest",
+                      "instagram"
+                  ],
+    "content":  {
+                    "twitter":  {
+                                    "copy":  "Children with ADHD aren\u0027t refusing to listen — their executive functioning system needs external structure.\n\nReplace 5-step verbal demands with 1 visual cue and immediate positive feedback.\n\nPractical parent strategies:\nhttps://www.rabbiapsychologist.com\n\n#ADHD #ChildDevelopment #ParentingTips ",
+                                    "media":  "./assets/sample_infographic.png"
+                                },
+                    "linkedin":  {
+                                     "copy":  "Why executive dysfunction in children is frequently misdiagnosed as intentional defiance:\n\nIn pediatric developmental consultations, parents often share the same exhausting cycle: \"I have to repeat myself seven times before my child even acknowledges me.\"\n\nFrom a neuropsychological and behavioral perspective, children diagnosed with ADHD or executive dysfunction do not lack intelligence or motivation — they experience working memory bottlenecks and delayed dopamine signaling.\n\nWhen we give a child with executive challenges a multi-step instruction (\"Go upstairs, brush your teeth, put on your pajamas, and pack your backpack\"), their cognitive buffer drops steps 3 and 4 before their feet reach the staircase.\n\nClinical strategies that shift family dynamics:\n\n• Micro-Routines Over Verbal Commands: Replace repeated verbal reminders with permanent visual sequence boards positioned at eye level.\n• The 5-Second Response Window: Give instructions in close physical proximity, confirm eye contact or a hand gesture, and wait 5 seconds before speaking again.\n• Scaffolded Executive Coaching: Break down homework and self-care into 10-minute focused sprints with tactile timers.\n• Positive Reinforcement Loops: Acknowledge the initiation of a task within 3 seconds of execution, reinforcing internal dopamine pathways.\n\nWhen parents understand the cognitive architecture behind executive functioning, punishment is replaced by predictable scaffolding.\n\nExplore our clinical guides, free downloadable parenting routines, and specialist consultation booking:\nhttps://www.rabbiapsychologist.com\n\nDirect inquiries: psychologistrabbia@gmail.com\n\n#ChildDevelopment #ParentingSupport #ADHD #ExecutiveFunctioning #ChildPsychology #BehaviorTherapy #AutismSupport #RabbiaPsychologist",
+                                     "media":  "./assets/company_brand_white.png"
+                                 },
+                    "pinterest":  {
+                                      "title":  "Executive Dysfunction vs Defiance in Children | Pediatric Psychology Guide",
+                                      "description":  "Why children with ADHD struggle with multi-step routines and how visual scaffolding transforms behavior at home. Evidence-based executive functioning strategies and clinical parent resources by Rabbia Ashraf, Child Psychologist \u0026 ABA Specialist. Learn more at rabbiapsychologist.com.",
+                                      "link":  "https://www.rabbiapsychologist.com",
+                                      "media":  "./assets/sample_infographic.png",
+                                      "board":  "Child Development \u0026 ADHD Support"
+                                  },
+                    "instagram":  {
+                                      "caption":  "Why children with ADHD struggle with multi-step directions (and what parents can do instead):\n\nWhen you say:\n\"Put your shoes on, grab your backpack, wash your hands, and meet me at the car...\"\n\nA child with executive dysfunction often hears only step 1 or gets sidetracked on step 2.\n\nThis isn\u0027t defiance — it is working memory overload.\n\n3 evidence-based shifts for calmer routines:\n✨ One Step at a Time: Deliver instructions one task at a time, at eye level.\n✨ Visual Cue Boards: Replace verbal repetition with permanent visual checklists.\n✨ Immediate Acknowledgment: Celebrate task initiation within 3 seconds to trigger natural motivation loops.\n\nRead our comprehensive parent guidance resources and book a 1-on-1 consultation via the link in our bio or visit:\nrabbiapsychologist.com\n\nContact: psychologistrabbia@gmail.com\n\n#ChildPsychology #ADHDSupport #ParentingTips #ExecutiveFunctioning #ChildDevelopment #AutismParenting #BehaviorTherapy #RabbiaPsychologist",
+                                      "media":  "./assets/sample_infographic.png"
+                                  }
+                }
+}
