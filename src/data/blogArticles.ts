@@ -15,6 +15,30 @@ export interface BlogArticle {
 
 export const articles: BlogArticle[] = [
   {
+    title: "AuDHD in Children: Understanding Co-Occurring Autism and ADHD (And Why Their Brain Feels Like a Tug-of-War)",
+    excerpt: "What is AuDHD? Discover how co-occurring Autism and ADHD interact in 50–70% of autistic kids, the 5 daily internal tug-of-war contradictions, why one masks the other, and 5 practical parenting strategies.",
+    author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
+    date: "Dec 14, 2026",
+    categories: ["Autism", "ADHD", "Emotional Regulation", "Parent Guidance"],
+    href: "/blog/audhd-in-children-autism-and-adhd-together/",
+    featured: true,
+    readTime: "6 min read",
+    targetKeywords: ["AuDHD in children", "autism and ADHD together child", "co occurring autism and ADHD symptoms", "how to parent an AuDHD child"],
+    keyTakeaway: "AuDHD is its own distinct neurotype where autistic predictability collides with ADHD novelty-seeking. Build 'flexible anchors'—predictable daily sequences with motivating micro-choices—and seek a dual-lens assessment."
+  },
+  {
+    title: "Twice-Exceptional (2e) Children: Why Gifted Kids With ADHD, Autism, or Learning Differences Get Missed",
+    excerpt: "Searching for 'twice-exceptional disorder'? Learn what 2e means clinically, the 3 masking traps that make gifted neurodivergent kids look 'average,' asynchronous development, and 5 home & school strategies.",
+    author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
+    date: "Dec 14, 2026",
+    categories: ["Learning Difficulties", "ADHD", "Autism", "Parent Guidance"],
+    href: "/blog/twice-exceptional-2e-children-gifted-and-neurodivergent/",
+    featured: true,
+    readTime: "6 min read",
+    targetKeywords: ["twice exceptional disorder", "twice exceptional 2e child", "gifted and ADHD autism child", "2e asynchronous development masking"],
+    keyTakeaway: "Twice-exceptional (2e) is a dual profile pairing high intellectual/creative ability with a neurodevelopmental or learning difference. Feed strengths and accommodate bottlenecks simultaneously—never withhold enrichment as punishment."
+  },
+  {
     title: "How a Child with a Cognitive Deficit Develops Low Self-Esteem (And How to Rebuild It)",
     excerpt: "Why children with working memory, processing speed, or reasoning differences whisper 'I'm stupid'—the 5-stage pathway from academic friction to shame, hidden signs, and clinical strategies to rebuild confidence.",
     author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",

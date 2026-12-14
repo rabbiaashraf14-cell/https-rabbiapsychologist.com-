@@ -40,6 +40,8 @@ export function getCategoryFallbackSvg(categories: string[]) {
 // Canonical alias map connecting article slugs to their dedicated illustrations in src/assets/blog/
 export const SLUG_IMAGE_MAP: Record<string, string> = {
   // New gold-standard clinical pillars
+  'audhd-in-children-autism-and-adhd-together': 'audhd-in-children-autism-and-adhd-together',
+  'twice-exceptional-2e-children-gifted-and-neurodivergent': 'twice-exceptional-2e-children-gifted-and-neurodivergent',
   'how-cognitive-deficits-cause-low-self-esteem-in-children': 'how-cognitive-deficits-cause-low-self-esteem-in-children',
   'why-does-my-child-obsess-over-fairness-justice-sensitivity': 'rejection-sensitive-dysphoria-adhd-children',
   'screen-time-transitions-without-tears-adhd-autism': 'the-science-of-screen-time-why-it-is-so-hard-for-children-to-unplug',
