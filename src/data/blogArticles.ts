@@ -15,6 +15,18 @@ export interface BlogArticle {
 
 export const articles: BlogArticle[] = [
   {
+    title: "When an Autistic Child Runs Into the Street Without Clothes: Understanding Autism Elopement, Clothing Sensory Pain & Our Community Duty",
+    excerpt: "When a sensory-overloaded autistic child bolts into the street undressed and faces mocking or thrown stones, it is a community emergency. Learn the neuroscience of tactile pain, autism elopement, and the 5-step Bystander Dignity Protocol.",
+    author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
+    date: "Dec 18, 2026",
+    categories: ["Autism", "Sensory Processing", "Parent Guidance"],
+    href: "/blog/autism-elopement-sensory-clothing-community-awareness/",
+    featured: true,
+    readTime: "6 min read",
+    targetKeywords: ["autism elopement wandering children", "autistic child takes off clothes sensory", "autism community awareness bystanders", "how to prevent autism bolting home safety"],
+    keyTakeaway: "Clothing refusal stems from tactile sensory pain and nearly half of autistic children attempt elopement. Communities must replace mockery and chaos with calm protection, road-hazard shielding, and neurodiversity empathy."
+  },
+  {
     title: "AuDHD in Children: Understanding Co-Occurring Autism and ADHD (And Why Their Brain Feels Like a Tug-of-War)",
     excerpt: "What is AuDHD? Discover how co-occurring Autism and ADHD interact in 50–70% of autistic kids, the 5 daily internal tug-of-war contradictions, why one masks the other, and 5 practical parenting strategies.",
     author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
