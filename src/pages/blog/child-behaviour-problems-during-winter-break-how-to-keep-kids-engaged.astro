@@ -1,0 +1,660 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/global/Breadcrumbs.astro';
+import ProgressBar from '../../components/blog/ProgressBar.astro';
+import ArticleAuthor from '../../components/blog/ArticleAuthor.astro';
+import BlogCTA from '../../components/blog/BlogCTA.astro';
+import CalloutBox from '../../components/blog/CalloutBox.astro';
+import WhatYouWillLearn from '../../components/blog/WhatYouWillLearn.astro';
+import MythVsFact from '../../components/blog/MythVsFact.astro';
+import KeyTakeaways from '../../components/blog/KeyTakeaways.astro';
+import ExpertTip from '../../components/blog/ExpertTip.astro';
+import TableOfContents from '../../components/blog/TableOfContents.astro';
+import FAQAccordion from '../../components/blog/FAQAccordion.astro';
+
+import heroImage from '../../assets/blog/child-behaviour-problems-during-winter-break-how-to-keep-kids-engaged.webp';
+import indoorActivityImage from '../../assets/blog/winter-break-indoor-sensory-engagement.webp';
+import routineImage from '../../assets/blog/conceptual/routineBoard.webp';
+
+const title = "Child Behaviour Problems During Winter Break: Why Meltdowns Spike & How to Keep Kids Engaged";
+const description = "Why do kids act out, fight, and melt down during winter school holidays? A clinical child psychologist explains the hidden triggers and shares simple indoor activities, visual rhythms, and word-for-word scripts to keep children happily engaged.";
+const canonicalURL = "https://www.rabbiapsychologist.com/blog/child-behaviour-problems-during-winter-break-how-to-keep-kids-engaged/";
+const publishedDate = "2026-12-26";
+const lastUpdated = "2026-12-26";
+
+const breadcrumbs = [
+  { name: 'Blog', href: '/blog/' },
+  { name: 'Winter Break Behaviour & Engagement', href: '/blog/child-behaviour-problems-during-winter-break-how-to-keep-kids-engaged/' }
+];
+
+const faqs = [
+  {
+    question: "Why does my child's behaviour suddenly get worse during winter break?",
+    answer: "School days provide invisible predictability, regular movement breaks, and steady sleep-wake cues. When winter break abruptly removes that structure—and cold weather traps energetic kids indoors—their nervous system loses its anchors, leading to restlessness, sibling friction, whining, and emotional meltdowns."
+  },
+  {
+    question: "How much screen time is okay during winter holidays without causing meltdowns?",
+    answer: "Rather than stressing over an exact minute count, focus on predictable screen windows and smooth transitions. Pair screen time with a visual timer, give 10-minute and 2-minute warnings, and follow screens with a physical or hands-on 'landing pad' (like a snack or pillow obstacle course) so your child avoids a sharp dopamine crash."
+  },
+  {
+    question: "Should I schedule every single hour of winter break?",
+    answer: "No. Over-scheduling exhausts parents and steals children's chance to build independent play skills. Aim instead for 3 or 4 loose 'Winter Anchor Blocks'—Morning Movement, Creative/Hands-On Time, Quiet Rest, and Free Play—so your child knows what comes next without feeling micromanaged."
+  },
+  {
+    question: "What can I do when it's too cold to go outside and my child is bouncing off the walls?",
+    answer: "Use indoor 'heavy work'—activities that push, pull, lift, or press against resistance. Kneading baking dough, building a heavy couch-cushion fort, crab-walking across the hallway, carrying laundry baskets, or squeezing playdough calms the proprioceptive system just like outdoor playground play."
+  },
+  {
+    question: "How do I respond when my child says 'I'm bored!' ten times a day?",
+    answer: "Resist the urge to immediately entertain them or hand over a tablet. Keep a pre-made 'Winter Boredom Jar' filled with 15 simple picture/word slips (like building a blanket tent, drawing a comic, or sorting LEGO by color) and calmly invite them to pull one slip and start for 10 minutes."
+  }
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "image": "https://www.rabbiapsychologist.com" + heroImage.src,
+  "author": {
+    "@type": "Person",
+    "name": "Rabbia Ashraf",
+    "jobTitle": "Clinical Psychologist & Certified ADOS-2 Practitioner",
+    "url": "https://www.rabbiapsychologist.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Rabbia Psychologist Child Development Services",
+    "url": "https://www.rabbiapsychologist.com/"
+  },
+  "datePublished": publishedDate,
+  "dateModified": lastUpdated,
+  "mainEntityOfPage": canonicalURL
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(f => ({
+    "@type": "Question",
+    "name": f.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": f.answer
+    }
+  }))
+};
+---
+
+<BaseLayout canonicalURL={canonicalURL} title={title} description={description} type="article">
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </Fragment>
+
+  <ProgressBar />
+
+  <div class="site-shell py-8 max-w-5xl winter-article-shell">
+    <Breadcrumbs paths={breadcrumbs} />
+
+    <header class="mt-8 mb-8">
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-900 bg-amber-100 border border-amber-200 px-3 py-1 rounded-full">★ Seasonal Parent Guide</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-3 py-1 rounded-full">Behaviour</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-3 py-1 rounded-full">Parent Guidance</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-trust bg-brand-cream px-3 py-1 rounded-full">Routines</span>
+        <span class="text-xs font-semibold text-gray-500 ml-auto">⏱️ 6-Min Read</span>
+      </div>
+
+      <h1 class="winter-serif text-3xl md:text-5xl font-extrabold text-brand-navy mb-5 leading-tight tracking-tight">{title}</h1>
+
+      <p class="text-lg md:text-xl text-slate-600 mb-6 leading-relaxed max-w-3xl">
+        Winter break is supposed to feel cozy and restorative. Yet by day three, many parents are dealing with louder meltdowns, endless <em>"I'm bored!"</em> whining, sibling battles, and bedtime chaos. Here is why it happens—and how to bring calm, joyful engagement back into your home.
+      </p>
+
+      <!-- Readable Font Size Comfort Toggle Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-brand-cream/70 border border-brand-warm/30 rounded-2xl px-4 py-3 mb-7">
+        <div class="flex items-center gap-2 text-sm font-semibold text-brand-navy">
+          <span aria-hidden="true">Aa</span>
+          <span>Reading Comfort: Adjust Font Size</span>
+        </div>
+        <div class="inline-flex items-center gap-1.5" role="group" aria-label="Adjust article font size">
+          <button type="button" data-font-size="normal" class="font-toggle-btn is-active px-3 py-1.5 rounded-lg text-xs font-bold border border-brand-navy/20 bg-brand-navy text-white cursor-pointer transition">Standard</button>
+          <button type="button" data-font-size="large" class="font-toggle-btn px-3 py-1.5 rounded-lg text-xs font-bold border border-brand-navy/20 bg-white text-brand-navy hover:bg-brand-cream cursor-pointer transition">Large (A+)</button>
+          <button type="button" data-font-size="xlarge" class="font-toggle-btn px-3 py-1.5 rounded-lg text-xs font-bold border border-brand-navy/20 bg-white text-brand-navy hover:bg-brand-cream cursor-pointer transition">Extra Large (A++)</button>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden shadow-lg border border-brand-warm/20 mb-8 bg-brand-cream/30">
+        <Image
+          src={heroImage}
+          alt="A cozy sunlit wooden play table beside a winter window with Montessori rainbow arches, watercolor paints, an open sketchbook, soft wool blanket, and a warm mug of cocoa"
+          class="w-full h-auto object-cover"
+          loading="eager"
+        />
+        <div class="p-3.5 text-sm text-slate-600 text-center bg-white border-t border-gray-100">
+          Cozy Structure Wins: A warm, predictable indoor rhythm turns winter cabin fever into calm, creative play.
+        </div>
+      </div>
+    </header>
+
+    <TableOfContents />
+
+    <article id="winter-article-body" class="winter-prose max-w-none text-slate-800">
+      <p class="lead-para">
+        You looked forward to slow mornings with no school lunches to pack and no alarm clocks ringing. Then winter break actually arrived—and suddenly your normally cooperative child is picking fights with their sibling, melting down over the wrong snack bowl, and clinging to the tablet like oxygen.
+      </p>
+
+      <p>
+        Take a deep breath first: <strong>nothing is wrong with your child, and you are not failing as a parent.</strong>
+      </p>
+
+      <p>
+        In clinical child psychology, holiday behavioural spikes are one of the most predictable patterns we see all year. When a child's brain loses its familiar daily anchors—and cold winter weather shrinks their physical world to four indoor walls—behaviour becomes their loudest way of asking for structure and sensory release.
+      </p>
+
+      <WhatYouWillLearn items={[
+        "The 5 hidden reasons child behaviour suddenly worsens during winter break.",
+        "Interactive Key Concept Toggles: tap any psychology word below to see plain-English meanings.",
+        "Click-to-open scripts for the 4 biggest holiday triggers (boredom, screens, siblings, and bedtime).",
+        "The gentle 4-Block Winter Anchor Rhythm that keeps kids grounded without strict schedules.",
+        "Age-by-age screen-free indoor engagement ideas for Toddlers, Primary Kids, and Tweens."
+      ]} />
+
+      <!-- SECTION 1: INTERACTIVE TOGGLE WORDS -->
+      <h2 class="winter-serif text-2xl md:text-3xl font-bold text-brand-navy mt-12 mb-4">Quick Key Words (Tap Any Toggle Word to Learn)</h2>
+      <p>
+        Before we dive into solutions, tap any of the key child-psychology words below to open a quick, parent-friendly explanation of what is happening inside your child's brain this winter:
+      </p>
+
+      <div class="toggle-words-grid my-6 not-prose">
+        <details class="toggle-word-card">
+          <summary class="toggle-word-pill">
+            <span>🧠 Routine Vacuum</span>
+            <span class="toggle-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div class="toggle-word-body">
+            <strong>What it means:</strong> During school weeks, bells, classrooms, and timetables act as an external organizer for your child's brain. When winter break leaves 12 wide-open, unstructured hours, young brains—especially kids with <a href="/blog/how-to-support-executive-function-at-home/" class="text-brand-trust font-semibold underline">executive function or ADHD needs</a>—feel unanchored and anxious.
+          </div>
+        </details>
+
+        <details class="toggle-word-card">
+          <summary class="toggle-word-pill">
+            <span>🏃 Heavy Work</span>
+            <span class="toggle-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div class="toggle-word-body">
+            <strong>What it means:</strong> Any movement that pushes, pulls, lifts, or squeezes muscles and joints (like kneading dough, building cushion forts, or carrying groceries). Heavy work sends a deeply calming signal to the nervous system when cold weather cancels outdoor playground time.
+          </div>
+        </details>
+
+        <details class="toggle-word-card">
+          <summary class="toggle-word-pill">
+            <span>📱 Dopamine Cliff</span>
+            <span class="toggle-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div class="toggle-word-body">
+            <strong>What it means:</strong> Fast-paced holiday cartoons and video games flood the brain with rapid reward chemicals. Turning the screen off abruptly causes a sudden chemical drop—making ordinary toys feel painfully dull and sparking instant tears or anger.
+          </div>
+        </details>
+
+        <details class="toggle-word-card">
+          <summary class="toggle-word-pill">
+            <span>🫶 Co-Regulation</span>
+            <span class="toggle-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div class="toggle-word-body">
+            <strong>What it means:</strong> Lending your calm nervous system to your child before correcting them. A lower voice, relaxed shoulders, and steady presence help an overwhelmed child's thinking brain come back online far faster than shouting or lectures.
+          </div>
+        </details>
+
+        <details class="toggle-word-card">
+          <summary class="toggle-word-pill">
+            <span>⚡ Sensory Overload</span>
+            <span class="toggle-chevron" aria-hidden="true">▾</span>
+          </summary>
+          <div class="toggle-word-body">
+            <strong>What it means:</strong> Winter gatherings, itchy sweaters, noisy living rooms, extra sugar, and late nights fill a child's sensory bucket fast. Once it overflows, even a tiny "no" triggers a full <a href="/blog/tantrum-vs-meltdown/" class="text-brand-trust font-semibold underline">autonomic meltdown</a>.
+          </div>
+        </details>
+      </div>
+
+      <!-- SECTION 2: WHY BEHAVIOUR SPIKES -->
+      <h2 class="winter-serif text-2xl md:text-3xl font-bold text-brand-navy mt-12 mb-4">Why Do Behaviour Problems Spike During Winter Break?</h2>
+      <p>
+        Children rarely wake up deciding to ruin a holiday morning. Almost every winter-break clash traces back to five biological shifts happening all at once:
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6 not-prose">
+        <div class="bg-white rounded-2xl p-5 border border-brand-warm/30 shadow-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-trust mb-1">Trigger 01</div>
+          <h3 class="winter-serif text-xl font-bold text-brand-navy mb-2">Sudden Loss of Predictability</h3>
+          <p class="text-base text-slate-700 leading-relaxed m-0">Without knowing what happens next, children constantly test limits to see where the invisible boundaries still are.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-brand-warm/30 shadow-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800 mb-1">Trigger 02</div>
+          <h3 class="winter-serif text-xl font-bold text-brand-navy mb-2">Trapped Indoor Physical Energy</h3>
+          <p class="text-base text-slate-700 leading-relaxed m-0">Cold mornings mean less running and climbing. Unspent physical energy turns directly into jumping on sofas, poking siblings, and irritability.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-brand-warm/30 shadow-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800 mb-1">Trigger 03</div>
+          <h3 class="winter-serif text-xl font-bold text-brand-navy mb-2">Disrupted Sleep &amp; Late Nights</h3>
+          <p class="text-base text-slate-700 leading-relaxed m-0">Even 45 minutes of lost sleep weakens a child's impulse control the next afternoon—making small disappointments feel enormous.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-brand-warm/30 shadow-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-trust mb-1">Trigger 04</div>
+          <h3 class="winter-serif text-xl font-bold text-brand-navy mb-2">Holiday Screen &amp; Social Fatigue</h3>
+          <p class="text-base text-slate-700 leading-relaxed m-0">More screens plus loud family visits drain emotional batteries quickly, especially for sensitive, autistic, or ADHD kids.</p>
+        </div>
+      </div>
+
+      <CalloutBox type="Clinical Insight" title="Behaviour Is Always Communication">
+        When your child snaps, whines, or throws a toy during winter break, pause for three seconds and ask: <em>"Is my child hungry, under-moved, over-screened, or unsure what comes next?"</em> Fixing the root need calms the room ten times faster than arguing.
+      </CalloutBox>
+
+      <!-- SECTION 3: INTERACTIVE SCENARIO TOGGLES -->
+      <h2 class="winter-serif text-2xl md:text-3xl font-bold text-brand-navy mt-12 mb-4">4 Common Winter Break Struggles (Tap Each to Open the Script)</h2>
+      <p>
+        Instead of long lectures that leave everyone exhausted, tap any situation below to see what is driving the behaviour and the exact calm phrase you can use right in the moment:
+      </p>
+
+      <div class="space-y-3.5 my-6 not-prose">
+        <details class="script-toggle-card" open>
+          <summary class="script-toggle-summary">
+            <span class="font-bold text-brand-navy text-lg">1. "I'm boooored!" whining every 10 minutes</span>
+            <span class="toggle-badge">Tap to Toggle ▾</span>
+          </summary>
+          <div class="script-toggle-content">
+            <p class="mb-3"><strong>Why it happens:</strong> Many kids struggle with <em>task initiation</em>—the blank space between finishing breakfast and starting play feels overwhelming without a starting spark.</p>
+            <p class="script-quote"><strong>Say this:</strong> "Your brain is looking for a fun mission! Go pick one slip from our Winter Boredom Jar, or choose between building a pillow tunnel or watercolor painting. I'll check on your creation in 10 minutes."</p>
+          </div>
+        </details>
+
+        <details class="script-toggle-card">
+          <summary class="script-toggle-summary">
+            <span class="font-bold text-brand-navy text-lg">2. Explosive tears when turning off the TV or tablet</span>
+            <span class="toggle-badge">Tap to Toggle ▾</span>
+          </summary>
+          <div class="script-toggle-content">
+            <p class="mb-3"><strong>Why it happens:</strong> Abrupt screen cutoffs create a sharp dopamine cliff and trigger time blindness (see our full <a href="/blog/screen-time-transitions-without-tears-adhd-autism/" class="text-brand-trust font-semibold underline">3-Step Screen Off-Ramp Protocol</a>).</p>
+            <p class="script-quote"><strong>Say this:</strong> "Two minutes left on the timer—tell me what your character is doing right now! When it chimes, you press pause, and then we're racing to the kitchen for warm toast and cinnamon."</p>
+          </div>
+        </details>
+
+        <details class="script-toggle-card">
+          <summary class="script-toggle-summary">
+            <span class="font-bold text-brand-navy text-lg">3. Non-stop sibling bickering &amp; roughhousing indoors</span>
+            <span class="toggle-badge">Tap to Toggle ▾</span>
+          </summary>
+          <div class="script-toggle-content">
+            <p class="mb-3"><strong>Why it happens:</strong> Siblings spend hours trapped in shared indoor rooms with unspent energy and competing needs for space and parent attention.</p>
+            <p class="script-quote"><strong>Say this:</strong> "Your bodies have too much indoor energy and not enough elbow room. Let's split into two cozy zones for 20 minutes—one gets the rug with LEGO, one gets the table with clay—then we'll do a 5-minute pillow-fort challenge together."</p>
+          </div>
+        </details>
+
+        <details class="script-toggle-card">
+          <summary class="script-toggle-summary">
+            <span class="font-bold text-brand-navy text-lg">4. Late-night hyperactivity &amp; bedtime battles</span>
+            <span class="toggle-badge">Tap to Toggle ▾</span>
+          </summary>
+          <div class="script-toggle-content">
+            <p class="mb-3"><strong>Why it happens:</strong> Irregular winter bedtimes plus blue light late in the evening push melatonin back, creating an overtired "second wind" right at bedtime.</p>
+            <p class="script-quote"><strong>Say this:</strong> "Let's keep our cozy winter wind-down: screens sleep in the hallway at 8:00, warm pajamas on, dim lamp, and two chapters of our story together."</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- SECTION 4: THE WINTER ANCHOR RHYTHM -->
+      <h2 class="winter-serif text-2xl md:text-3xl font-bold text-brand-navy mt-12 mb-4">Build a Gentle "Winter Anchor Rhythm" (Not a Rigid Timetable)</h2>
+      <p>
+        You do not need a color-coded spreadsheet to keep peace during the holidays. Children thrive on <strong>predictable sequence</strong>, not strict clock-watching.
+      </p>
+      <p>
+        Sketch or stick four simple picture blocks on the fridge so your child can literally <em>see</em> the flow of the day:
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 my-6 not-prose">
+        <div class="bg-brand-cream/60 border border-brand-warm/40 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-trust">Block 1 • Morning</div>
+          <div class="winter-serif text-lg font-bold text-brand-navy mt-1">Body &amp; Movement</div>
+          <p class="text-sm text-slate-700 mt-1.5 m-0">Short brisk walk, indoor obstacle course, dance freeze, or animal walks right after breakfast.</p>
+        </div>
+        <div class="bg-brand-cream/60 border border-brand-warm/40 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800">Block 2 • Late Morning</div>
+          <div class="winter-serif text-lg font-bold text-brand-navy mt-1">Hands-On Create</div>
+          <p class="text-sm text-slate-700 mt-1.5 m-0">Playdough, baking muffins, cardboard fort building, painting, puzzles, or LEGO missions.</p>
+        </div>
+        <div class="bg-brand-cream/60 border border-brand-warm/40 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-brand-trust">Block 3 • Afternoon</div>
+          <div class="winter-serif text-lg font-bold text-brand-navy mt-1">Cozy Quiet Reset</div>
+          <p class="text-sm text-slate-700 mt-1.5 m-0">30 minutes of audiobooks, coloring, picture books, or quiet rest under a warm blanket.</p>
+        </div>
+        <div class="bg-brand-cream/60 border border-brand-warm/40 rounded-2xl p-4">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-amber-800">Block 4 • Late Day</div>
+          <div class="winter-serif text-lg font-bold text-brand-navy mt-1">Play &amp; Family Time</div>
+          <p class="text-sm text-slate-700 mt-1.5 m-0">Planned screen window (with timer), board games, helping prep dinner, and calm wind-down.</p>
+        </div>
+      </div>
+
+      <div class="my-8 rounded-2xl overflow-hidden shadow-md border border-gray-200">
+        <Image
+          src={routineImage}
+          alt="A clean visual routine board with clear daily sequence icons helping children anticipate transitions calmly at home"
+          class="w-full h-auto object-cover"
+        />
+        <div class="p-3.5 text-sm text-slate-600 text-center bg-gray-50 border-t border-gray-100">
+          Visual Anchors Lower Resistance: When kids can see what comes next on the fridge, parents repeat themselves half as often.
+        </div>
+      </div>
+
+      <!-- SECTION 5: HOW TO KEEP KIDS ENGAGED (AGE TOGGLE TABS + PICTURE) -->
+      <h2 class="winter-serif text-2xl md:text-3xl font-bold text-brand-navy mt-12 mb-4">How to Keep Kids Happily Engaged Indoors (Age-by-Age Toggle)</h2>
+      <p>
+        The secret to peaceful winter engagement is <strong>low-prep, high-curiosity invitations</strong>—set out one simple tray or challenge instead of dumping every toy bin on the floor at once.
+      </p>
+
+      <div class="my-7 rounded-2xl overflow-hidden shadow-md border border-brand-warm/25">
+        <Image
+          src={indoorActivityImage}
+          alt="A low oak play table with a wooden sensory tray, pinecones, modeling clay, colorful wooden building blocks, a sand hourglass timer, and a woven basket of picture books in warm winter light"
+          class="w-full h-auto object-cover"
+        />
+        <div class="p-3.5 text-sm text-slate-600 text-center bg-white border-t border-gray-100">
+          One Invitation at a Time: A simple sensory tray, clay, blocks, and a sand timer spark deeper focus than a cluttered room of toys.
+        </div>
+      </div>
+
+      <!-- Interactive Age Switcher Toggles -->
+      <div class="my-8 bg-white border border-brand-warm/35 rounded-2xl p-5 md:p-6 shadow-sm not-prose">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-brand-trust">Interactive Activity Switcher</span>
+            <h3 class="winter-serif text-xl md:text-2xl font-bold text-brand-navy mt-0.5">Choose Your Child's Age Group</h3>
+          </div>
+          <div class="inline-flex flex-wrap gap-2" role="tablist" aria-label="Winter engagement ideas by age">
+            <button type="button" role="tab" aria-selected="true" data-age-tab="toddlers" class="age-tab-btn is-active px-4 py-2 rounded-full text-sm font-bold border border-brand-navy/20 bg-brand-navy text-white cursor-pointer transition">Toddlers (2–4 yrs)</button>
+            <button type="button" role="tab" aria-selected="false" data-age-tab="primary" class="age-tab-btn px-4 py-2 rounded-full text-sm font-bold border border-brand-navy/20 bg-brand-cream/60 text-brand-navy hover:bg-brand-cream cursor-pointer transition">Primary (5–8 yrs)</button>
+            <button type="button" role="tab" aria-selected="false" data-age-tab="tweens" class="age-tab-btn px-4 py-2 rounded-full text-sm font-bold border border-brand-navy/20 bg-brand-cream/60 text-brand-navy hover:bg-brand-cream cursor-pointer transition">Tweens (9–12 yrs)</button>
+          </div>
+        </div>
+
+        <div data-age-panel="toddlers" class="age-panel space-y-3">
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">🫧 Warm Water &amp; Foam Wash Station:</strong> Place plastic animals or toy cars in a towel-lined baking tray with warm soapy water and a soft toothbrush. Keeps little hands happily focused for 25+ minutes.
+          </div>
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">🛋️ Hallway Painter's-Tape Trail:</strong> Stick zig-zag tape lines on the floor for hopping, tiptoeing, or driving toy trucks—instant indoor gross-motor regulation.
+          </div>
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">🥣 Kitchen Helper Jobs:</strong> Stirring pancake batter, tearing lettuce leaves, or scooping dry oats with measuring cups gives toddlers proud, meaningful work.
+          </div>
+        </div>
+
+        <div data-age-panel="primary" class="age-panel hidden space-y-3">
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">📦 Cardboard Box Engineering Lab:</strong> Give them one delivery box, masking tape, and markers with a mission: build a winter animal shelter, robot helmet, or mini bakery counter.
+          </div>
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">🔎 Indoor Color &amp; Texture Scavenger Hunt:</strong> Challenge them to find 1 soft thing, 1 noisy thing, 1 shiny thing, and 1 thing shaped like a triangle before a 5-minute sand timer runs out.
+          </div>
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">🎧 Cozy Blanket Tent + Audiobooks:</strong> Drape a bedsheet over two chairs with cushions and a flashlight. Pair with an engaging kids' audiobook for restful, screen-free afternoon calm.
+          </div>
+        </div>
+
+        <div data-age-panel="tweens" class="age-panel hidden space-y-3">
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">👨‍🍳 Junior Chef Dinner Challenge:</strong> Let them choose one cozy winter recipe (soup, flatbread pizza, or hot cocoa bar), write the grocery list, and lead the cooking step-by-step with you as sous-chef.
+          </div>
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">🎨 Mini Project Sprints:</strong> Comic-strip drawing, stop-motion LEGO clips, origami challenges, or re-organizing/decorating a corner of their bedroom gives tweens real ownership.
+          </div>
+          <div class="p-4 rounded-xl bg-brand-cream/40 border border-brand-warm/25">
+            <strong class="text-brand-navy">🎲 Family Tournament Ladder:</strong> Run a week-long board game, card game, or chess ladder on a poster sheet—building excitement without needing constant screens.
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 6: PROTECTING PARENT ENERGY -->
+      <h2 class="winter-serif text-2xl md:text-3xl font-bold text-brand-navy mt-12 mb-4">The 10-Minute "Special Time" Secret (Less Entertaining, More Calm)</h2>
+      <p>
+        Many exhausted parents feel guilty if they aren't organizing Pinterest-worthy crafts all day. Yet clinical research consistently shows the opposite: <strong>kids don't need 8 hours of constant adult entertainment—they need 10 minutes of your undivided presence.</strong>
+      </p>
+      <p>
+        Put your phone in another room for just 10 focused minutes each morning and let your child lead the play—whether building a block tower, drawing monsters, or playing a card game. Once their emotional "connection cup" is full, they settle into independent play far more peacefully while you cook, work, or sip your tea warm.
+      </p>
+
+      <MythVsFact items={[
+        {
+          myth: "A good parent keeps children busy every minute of winter break so they never feel bored.",
+          fact: "Small doses of supported boredom are where creativity and independent play muscles grow. Offer a simple Boredom Jar, then step back and let them choose."
+        },
+        {
+          myth: "If my child melts down more during holidays, it means they are becoming spoiled or undisciplined.",
+          fact: "Holiday meltdowns are almost always a sign of routine loss, indoor energy buildup, sleep shifts, and sensory overload—not a sudden character flaw."
+        },
+        {
+          myth: "Keeping kids strictly indoors in winter is the only way to stay safe and warm.",
+          fact: "Even 15 minutes of bundled-up outdoor daylight—a brisk walk around the block or backyard leaf hunt—resets circadian sleep rhythms and lowers afternoon irritability dramatically."
+        }
+      ]} />
+
+      <ExpertTip>
+        "Your child will not remember whether your house stayed spotless or whether every craft looked perfect this winter break. They will remember the warmth of a predictable rhythm, a cozy blanket fort, and a parent who met big holiday feelings with steady calm."
+      </ExpertTip>
+
+      <p>
+        If winter break has revealed deeper, ongoing struggles with emotional dysregulation, sensory overwhelm, ADHD routines, or daily meltdowns that feel hard to manage alone, you don't have to guess in the dark. Explore our <a href="/blog/behaviour-is-communication/" class="text-brand-trust font-semibold hover:underline">Behaviour Is Communication Guide</a>, download our free <a href="/free-downloads/adhd-routine-planner/" class="text-brand-trust font-semibold hover:underline">Visual Routine Planner</a>, or <a href="/book/" class="text-brand-trust font-semibold hover:underline">book a 1-on-1 parent guidance consultation</a> for a personalized home plan.
+      </p>
+
+      <KeyTakeaways items={[
+        "Winter break behavioural spikes are driven by routine loss, trapped indoor physical energy, sleep shifts, and screen dopamine cliffs—not 'bad' children.",
+        "Use a gentle 4-Block Winter Anchor Rhythm (Movement → Create → Cozy Rest → Play) posted visually so your child knows what comes next.",
+        "Replace outdoor playground time with indoor 'heavy work' (dough kneading, cushion forts, tape trails) to calm restless nervous systems.",
+        "Keep a pre-made Winter Boredom Jar and set out one simple creative invitation at a time to spark independent engagement.",
+        "Fill your child's connection cup with 10 phone-free minutes of child-led Special Time each morning to unlock calmer solo play."
+      ]} />
+
+      <FAQAccordion faqs={faqs} />
+
+      <div class="mt-12">
+        <ArticleAuthor datePublished={publishedDate} dateModified={lastUpdated} readTime="6 min" />
+      </div>
+
+      <div class="mt-12">
+        <BlogCTA />
+      </div>
+    </article>
+  </div>
+
+  <style>
+    .winter-serif {
+      font-family: Georgia, 'Playfair Display', 'Times New Roman', serif;
+    }
+
+    .winter-prose {
+      font-size: 1.125rem;
+      line-height: 1.85;
+      color: #1e293b;
+      transition: font-size 0.2s ease;
+    }
+
+    .winter-prose.font-large {
+      font-size: 1.25rem;
+      line-height: 1.9;
+    }
+
+    .winter-prose.font-xlarge {
+      font-size: 1.375rem;
+      line-height: 1.95;
+    }
+
+    .winter-prose p {
+      margin-bottom: 1.35rem;
+      max-width: 72ch;
+    }
+
+    .winter-prose .lead-para {
+      font-size: 1.2em;
+      font-weight: 500;
+      color: #0f172a;
+      line-height: 1.75;
+    }
+
+    /* Interactive Toggle Words */
+    .toggle-words-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .toggle-word-card {
+      background: #ffffff;
+      border: 1.5px solid #e2d8c8;
+      border-radius: 1rem;
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .toggle-word-card[open] {
+      border-color: #2c5749;
+      box-shadow: 0 8px 20px rgba(15, 39, 66, 0.06);
+    }
+
+    .toggle-word-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.9rem 1.1rem;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0f2742;
+      cursor: pointer;
+      list-style: none;
+      background: #faf6f0;
+    }
+
+    .toggle-word-pill::-webkit-details-marker {
+      display: none;
+    }
+
+    .toggle-word-card[open] .toggle-chevron {
+      transform: rotate(180deg);
+    }
+
+    .toggle-chevron {
+      transition: transform 0.2s ease;
+      color: #2c5749;
+    }
+
+    .toggle-word-body {
+      padding: 0.95rem 1.1rem 1.1rem;
+      font-size: 0.96rem;
+      line-height: 1.68;
+      color: #334155;
+      border-top: 1px solid #ede6da;
+    }
+
+    /* Script Toggle Cards */
+    .script-toggle-card {
+      background: #ffffff;
+      border: 1.5px solid #e5dccf;
+      border-left: 6px solid #0f2742;
+      border-radius: 1rem;
+      overflow: hidden;
+    }
+
+    .script-toggle-card[open] {
+      border-left-color: #2c5749;
+      box-shadow: 0 6px 18px rgba(15, 39, 66, 0.06);
+    }
+
+    .script-toggle-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 1.1rem 1.25rem;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .script-toggle-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .toggle-badge {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #2c5749;
+      background: #eef6f3;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+    }
+
+    .script-toggle-content {
+      padding: 0 1.25rem 1.25rem;
+      font-size: 1rem;
+      line-height: 1.72;
+      color: #334155;
+      border-top: 1px solid #f1ece3;
+      padding-top: 1rem;
+    }
+
+    .script-quote {
+      background: #faf6f0;
+      border: 1px solid #e6dac8;
+      border-radius: 0.75rem;
+      padding: 0.9rem 1.1rem;
+      color: #1e293b;
+      margin: 0;
+    }
+  </style>
+
+  <script>
+    // Font-size comfort switcher
+    const articleBody = document.getElementById('winter-article-body');
+    const fontBtns = document.querySelectorAll('.font-toggle-btn');
+    fontBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const size = btn.getAttribute('data-font-size');
+        if (!articleBody) return;
+        articleBody.classList.remove('font-large', 'font-xlarge');
+        if (size === 'large') articleBody.classList.add('font-large');
+        if (size === 'xlarge') articleBody.classList.add('font-xlarge');
+        fontBtns.forEach(b => {
+          const active = b === btn;
+          b.classList.toggle('bg-brand-navy', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('bg-white', !active);
+          b.classList.toggle('text-brand-navy', !active);
+        });
+      });
+    });
+
+    // Age-by-age engagement toggle switcher
+    const ageBtns = document.querySelectorAll('.age-tab-btn');
+    const agePanels = document.querySelectorAll('.age-panel');
+    ageBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-age-tab');
+        ageBtns.forEach(b => {
+          const active = b === btn;
+          b.setAttribute('aria-selected', String(active));
+          b.classList.toggle('bg-brand-navy', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('bg-brand-cream/60', !active);
+          b.classList.toggle('text-brand-navy', !active);
+        });
+        agePanels.forEach(panel => {
+          panel.classList.toggle('hidden', panel.getAttribute('data-age-panel') !== target);
+        });
+      });
+    });
+  </script>
+</BaseLayout>

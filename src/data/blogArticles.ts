@@ -15,6 +15,18 @@ export interface BlogArticle {
 
 export const articles: BlogArticle[] = [
   {
+    title: "Child Behaviour Problems During Winter Break: Why Meltdowns Spike & How to Keep Kids Engaged",
+    excerpt: "Why do kids act out, fight, and melt down during winter school holidays? Discover the hidden triggers, interactive key concept toggles, word-for-word scripts, and age-by-age screen-free indoor activities.",
+    author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
+    date: "Dec 26, 2026",
+    categories: ["Behaviour", "Parent Guidance", "Routines"],
+    href: "/blog/child-behaviour-problems-during-winter-break-how-to-keep-kids-engaged/",
+    featured: true,
+    readTime: "6 min read",
+    targetKeywords: ["child behaviour problems winter break", "how to keep kids engaged winter holidays", "holiday meltdowns routine children", "indoor activities hyperactive kids winter"],
+    keyTakeaway: "Winter break behavioural spikes stem from routine loss, trapped indoor physical energy, and screen dopamine cliffs. Use a gentle 4-block Winter Anchor Rhythm, indoor heavy work, and 10 minutes of daily child-led Special Time."
+  },
+  {
     title: "When an Autistic Child Runs Into the Street Without Clothes: Understanding Autism Elopement, Clothing Sensory Pain & Our Community Duty",
     excerpt: "When a sensory-overloaded autistic child bolts into the street undressed and faces mocking or thrown stones, it is a community emergency. Learn the neuroscience of tactile pain, autism elopement, and the 5-step Bystander Dignity Protocol.",
     author: "Rabbia Ashraf, Clinical Psychologist & Certified ADOS-2 Practitioner",
